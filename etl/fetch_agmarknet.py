@@ -79,7 +79,7 @@ def main() -> int:
         )
         return 1
 
-    filters = {"State": args.state, "Commodity": args.commodity}
+    filters = {"state": args.state, "commodity": args.commodity}
     print(f"Fetching {args.commodity} prices for {args.state} ...")
     records = fetch(api_key, filters)
 
@@ -89,7 +89,7 @@ def main() -> int:
     out_path = RAW_DIR / f"agmarknet_{slug}_{stamp}.json"
     out_path.write_text(json.dumps(records, indent=2), encoding="utf-8")
 
-    markets = sorted({r.get("Market", "?") for r in records})
+    markets = sorted({r.get("market", r.get("Market", "?")) for r in records})
     print(f"Saved {len(records)} records to {out_path.relative_to(REPO_ROOT)}")
     print(f"Markets reporting ({len(markets)}): {', '.join(markets)}")
     return 0

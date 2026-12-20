@@ -63,6 +63,11 @@ def load_records(paths: list[Path]) -> pd.DataFrame:
         if isinstance(records, dict):  # tolerate a full API payload
             records = records.get("records", [])
         frame = pd.DataFrame(records)
+        # The live API returns lowercase keys (state, market, modal_price…);
+        # normalise to the documented Title_Case names.
+        frame = frame.rename(
+            columns={c: c.title() for c in frame.columns if c.islower()}
+        )
         frame["source_file"] = path.name
         frames.append(frame)
     if not frames:
