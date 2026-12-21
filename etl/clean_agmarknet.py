@@ -55,6 +55,14 @@ KEY_COLS = ["Arrival_Date", "Market", "Commodity", "Variety", "Grade"]
 # a data-entry error (e.g. min 300 vs max 2,500), not a real market range.
 WIDE_RANGE_MULTIPLE = 3.0
 
+# Modal prices below this (INR/quintal) are almost certainly recorded in
+# per-kg or per-bunch units (e.g. Onion Green at Rs 6/10/18), not per quintal.
+UNIT_SANITY_MIN_MODAL = 100
+
+# Varieties that must never enter hero-commodity analysis. Onion Green is a
+# different product (spring onion, often per-bunch pricing), not bulb onion.
+NON_HERO_VARIETIES = {"onion green"}
+
 
 def load_records(paths: list[Path]) -> pd.DataFrame:
     frames = []
@@ -114,9 +122,16 @@ def clean(df: pd.DataFrame) -> pd.DataFrame:
         & (df["Min_Price"] > 0)
     ).fillna(False)
     df["flag_duplicate_key"] = df.duplicated(subset=KEY_COLS, keep=False)
+    df["flag_unit_suspect"] = (df["Modal_Price"] < UNIT_SANITY_MIN_MODAL).fillna(False)
+    df["flag_non_hero_variety"] = (
+        df["Variety"].fillna("").str.lower().isin(NON_HERO_VARIETIES)
+        | df["Commodity"].fillna("").str.lower().isin(NON_HERO_VARIETIES)
+    )
+    # Hero analysis set: clean rows excluding non-hero varieties/unit suspects.
+    df["is_hero_clean"] = ~df[[c for c in df.columns if c.startswith("flag_")]].any(axis=1)
 
-    flag_cols = [c for c in df.columns if c.startswith("flag_")]
-    df["is_clean"] = ~df[flag_cols].any(axis=1)
+    quality_flags = [c for c in df.columns if c.startswith("flag_") and c != "flag_non_hero_variety"]
+    df["is_clean"] = ~df[quality_flags].any(axis=1)
     return df.sort_values(
         ["Arrival_Date", "Market", "Commodity", "Variety"]
     ).reset_index(drop=True)

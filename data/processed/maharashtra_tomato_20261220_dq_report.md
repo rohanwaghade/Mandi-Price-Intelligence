@@ -13,6 +13,8 @@
 - `flag_modal_outside_range`: 0 rows
 - `flag_wide_range`: 2 rows
 - `flag_duplicate_key`: 0 rows
+- `flag_unit_suspect`: 0 rows
+- `flag_non_hero_variety`: 0 rows
 
 ## Markets reporting per day
 

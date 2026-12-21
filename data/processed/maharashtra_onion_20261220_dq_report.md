@@ -1,6 +1,6 @@
 # Data-quality report — maharashtra_onion_20261220
 
-- Rows in: **21** · clean rows: **14** (66.7%)
+- Rows in: **21** · clean rows: **11** (52.4%)
 - Date range: 2026-12-20 to 2026-12-20
 - Markets reporting: **17** (focus mandis present: Ahilyanagar, Pune)
 - Commodities: Onion, Onion Green
@@ -13,6 +13,8 @@
 - `flag_modal_outside_range`: 0 rows
 - `flag_wide_range`: 7 rows
 - `flag_duplicate_key`: 0 rows
+- `flag_unit_suspect`: 3 rows
+- `flag_non_hero_variety`: 5 rows
 
 ## Markets reporting per day
 
