@@ -49,6 +49,9 @@ CREATE TABLE IF NOT EXISTS fact_prices (
     flag_modal_outside_range BOOLEAN NOT NULL DEFAULT FALSE,
     flag_wide_range          BOOLEAN NOT NULL DEFAULT FALSE,
     flag_duplicate_key       BOOLEAN NOT NULL DEFAULT FALSE,
+    flag_unit_suspect        BOOLEAN NOT NULL DEFAULT FALSE,
+    flag_non_hero_variety    BOOLEAN NOT NULL DEFAULT FALSE,
+    is_hero_clean   BOOLEAN NOT NULL DEFAULT TRUE,
     is_clean        BOOLEAN NOT NULL DEFAULT TRUE,
     source_file     TEXT,
     loaded_at       TIMESTAMPTZ NOT NULL DEFAULT now(),
@@ -82,4 +85,4 @@ SELECT
 FROM fact_prices f
 JOIN dim_market    m ON m.market_key    = f.market_key
 JOIN dim_commodity c ON c.commodity_key = f.commodity_key
-WHERE f.is_clean;
+WHERE f.is_hero_clean;

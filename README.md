@@ -2,7 +2,7 @@
 
 An end-to-end data analytics system that helps a Maharashtra farmer decide whether to **sell today, hold, or move produce to another mandi**, based on daily Agmarknet prices, price spreads, volatility, forecasts, and net realisation after transport and commission.
 
-> Status: Day 1 — repository scaffold and ingestion setup (20 Dec 2026). Findings will be added only from data actually pulled and validated.
+> Status: Day 2 — first Maharashtra data pulled, cleaned, loaded into the star schema (21 Dec 2026). Findings below are only from data actually pulled and validated.
 
 ## Why this project
 
@@ -63,7 +63,13 @@ PostgreSQL star schema (sql/)  fact_prices · dim_market · dim_commodity · dim
 
 ## Key findings
 
-Coming — after the first validated data pull.
+**First pull — 20 Dec 2026 (Sunday evening, thin reporting):** Onion 21 rows / 17 markets, Tomato 16 / 16, Soybean 0 reported.
+
+- Hero-clean onion (bulb onion only, unit-checked): **9 markets, median modal ₹2,200/quintal**, range ₹1,500 (Bhusaval) – ₹2,600 (Junnar Alephata).
+- **₹500/quintal spread inside Pune itself:** Khadiki ₹2,000 vs Pimpri ₹2,350 vs Manjri ₹2,500 — the first real "Move?" signal, before transport/commission.
+- Tomato hero-clean: 14 markets, median modal **₹1,200/quintal**.
+- Data-quality trap caught: 5 of 21 "onion" rows were Onion Green, three priced ₹6/₹10/₹18 (per-kg/bunch units, not per-quintal). Cleaning now flags non-hero varieties and unit-suspect prices, and analysis runs on `is_hero_clean` only.
+- Focus mandis Lasalgaon, Pimpalgaon, Nashik, Kopargaon, Mumbai and Solapur did not report in this pull; coverage is reported alongside every figure.
 
 ## Author
 
