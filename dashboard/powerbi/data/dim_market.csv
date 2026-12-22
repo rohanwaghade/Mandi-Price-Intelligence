@@ -1,0 +1,22 @@
+market_key,market_name,district,state,focus_mandi,is_focus_mandi
+1,APMC Bhusaval,Jalgaon,Maharashtra,,0
+3,APMC Chattrapati Sambhajinagar,Chattrapati Sambhajinagar,Maharashtra,,0
+4,APMC Kamthi,Nagpur,Maharashtra,,0
+5,APMC Mangal Wedha,Solapur,Maharashtra,,0
+6,APMC Parner,Ahilyanagar,Maharashtra,,0
+7,APMC Pune,Pune,Maharashtra,Pune,1
+9,APMC Rahata,Ahilyanagar,Maharashtra,,0
+10,APMC Ramtek,Nagpur,Maharashtra,,0
+11,APMC Satara,Satara,Maharashtra,,0
+12,Junnar(Alephata),Pune,Maharashtra,,0
+13,Junnar(Narayangaon),Pune,Maharashtra,,0
+14,Junnar(Otur),Pune,Maharashtra,,0
+15,"Omchatinya Multi State Agro Purpose Co-Op Society, Dist Ahilyanagar",Ahilyanagar,Maharashtra,Ahilyanagar,1
+16,Pune(Khadiki),Pune,Maharashtra,Pune,1
+17,Pune(Manjri),Pune,Maharashtra,Pune,1
+19,Pune(Moshi),Pune,Maharashtra,Pune,1
+21,Pune(Pimpri),Pune,Maharashtra,Pune,1
+24,APMC Islampur,Sangli,Maharashtra,,0
+27,APMC Panvel,Raigad,Maharashtra,,0
+30,APMC Rahuri,Ahilyanagar,Maharashtra,,0
+33,APMC Vai,Satara,Maharashtra,,0

@@ -1,0 +1,82 @@
+// Mandi Price Intelligence — Power BI measures
+// Paste each measure into the fact_prices table (Modeling > New measure).
+// Headline measures use the LATEST pull date only, matching etl/run_analytics.py.
+
+Latest Pull Date =
+MAX ( fact_prices[date_key] )
+
+Previous Pull Date =
+VAR Latest = [Latest Pull Date]
+RETURN
+    MAXX ( FILTER ( ALL ( fact_prices[date_key] ), fact_prices[date_key] < Latest ), fact_prices[date_key] )
+
+// Hero-clean rows on the latest pull date, for the selected commodity
+Median Modal Price (Latest) =
+VAR Latest = [Latest Pull Date]
+RETURN
+    CALCULATE (
+        MEDIAN ( fact_prices[modal_price] ),
+        fact_prices[date_key] = Latest,
+        fact_prices[is_hero_clean] = 1
+    )
+
+Markets Reporting (Latest) =
+VAR Latest = [Latest Pull Date]
+RETURN
+    CALCULATE (
+        DISTINCTCOUNT ( fact_prices[market_key] ),
+        fact_prices[date_key] = Latest,
+        fact_prices[is_hero_clean] = 1
+    )
+
+Best Modal Price (Latest) =
+VAR Latest = [Latest Pull Date]
+RETURN
+    CALCULATE (
+        MAX ( fact_prices[modal_price] ),
+        fact_prices[date_key] = Latest,
+        fact_prices[is_hero_clean] = 1
+    )
+
+Worst Modal Price (Latest) =
+VAR Latest = [Latest Pull Date]
+RETURN
+    CALCULATE (
+        MIN ( fact_prices[modal_price] ),
+        fact_prices[date_key] = Latest,
+        fact_prices[is_hero_clean] = 1
+    )
+
+Spread Best-Worst (Latest) =
+[Best Modal Price (Latest)] - [Worst Modal Price (Latest)]
+
+Median Modal Price (Previous) =
+VAR Prev = [Previous Pull Date]
+RETURN
+    IF (
+        NOT ISBLANK ( Prev ),
+        CALCULATE (
+            MEDIAN ( fact_prices[modal_price] ),
+            fact_prices[date_key] = Prev,
+            fact_prices[is_hero_clean] = 1
+        )
+    )
+
+Median Change vs Previous =
+IF (
+    NOT ISBLANK ( [Median Modal Price (Previous)] ),
+    [Median Modal Price (Latest)] - [Median Modal Price (Previous)]
+)
+
+Focus Mandis Reporting (Latest) =
+VAR Latest = [Latest Pull Date]
+RETURN
+    CALCULATE (
+        DISTINCTCOUNT ( dim_market[focus_mandi] ),
+        fact_prices[date_key] = Latest,
+        fact_prices[is_hero_clean] = 1,
+        dim_market[is_focus_mandi] = 1
+    )
+
+Focus Coverage =
+[Focus Mandis Reporting (Latest)] & " / 8"

@@ -1,0 +1,9 @@
+commodity_key,commodity,variety,grade,is_hero
+1,Onion,Red,Local,1
+2,Onion Green,Other,Local,0
+3,Onion,Other,Local,1
+5,Onion,Local,Local,1
+10,Onion,Unhali,Local,1
+12,Onion,Chinchwad,Local,1
+22,Tomato,Other,Local,0
+25,Tomato,Local,Local,0
