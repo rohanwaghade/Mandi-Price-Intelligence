@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Mandi Price Intelligence — Sell, Hold, or Move?</title>
+<style>body{font-family:system-ui,Arial,sans-serif;background:#0f172a;color:#e2e8f0;margin:0;padding:24px}h1{margin:0 0 4px}.sub{color:#94a3b8;margin-bottom:20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}.card{background:#1e293b;border-radius:14px;padding:18px}.k{font-size:13px;color:#94a3b8;text-transform:uppercase;letter-spacing:.05em}.v{font-size:30px;font-weight:700;margin:6px 0}.n{font-size:13px;color:#cbd5e1}table{width:100%;border-collapse:collapse;margin-top:12px}td,th{padding:8px;border-bottom:1px solid #334155;text-align:left}.bar{height:14px;background:#22c55e;border-radius:7px}</style></head>
+<body><h1>🧅 Mandi Price Intelligence</h1><div class="sub" id="sub">Loading…</div>
+<div class="grid" id="cards"></div>
+<div class="card" style="margin-top:16px"><div class="k">Onion — best-paying markets (hero-clean)</div><table id="t"></table></div>
+<div class="card" style="margin-top:16px"><div class="k">Coverage & honesty notes</div><p class="n" id="notes"></p></div>
+<script>
+fetch('dashboard_data.json').then(r=>r.json()).then(d=>{
+ document.getElementById('sub').textContent='Sell, Hold, or Move? · Data as of '+d.as_of+' · '+d.pull_days+' pull day(s) · Prices Rs/quintal';
+ const card=(k,v,n)=>`<div class="card"><div class="k">${k}</div><div class="v">${v}</div><div class="n">${n}</div></div>`;
+ document.getElementById('cards').innerHTML=
+  card('Onion median modal','₹'+d.onion.median_modal.toLocaleString('en-IN'),d.onion.markets_reporting+' markets reporting')+
+  card('Tomato median modal','₹'+d.tomato.median_modal.toLocaleString('en-IN'),d.tomato.markets_reporting+' markets reporting')+
+  card('Pune onion spread','₹'+d.pune_onion_spread.spread.toLocaleString('en-IN'),'Manjri ₹2,500 vs Khadiki ₹2,000')+
+  card('Best onion market',d.onion.best.market_name,'₹'+d.onion.best.modal_price.toLocaleString('en-IN')+'/quintal');
+ const max=d.onion.rows[0].modal_price;
+ document.getElementById('t').innerHTML='<tr><th>Market</th><th>Variety</th><th>Modal ₹/q</th><th></th></tr>'+
+  d.onion.rows.map(r=>`<tr><td>${r.market_name}</td><td>${r.variety}</td><td>₹${r.modal_price.toLocaleString('en-IN')}</td><td style="width:35%"><div class="bar" style="width:${100*r.modal_price/max}%"></div></td></tr>`).join('');
+ document.getElementById('notes').textContent='Focus mandis reported: '+d.focus_coverage.reported.join(', ')+' ('+d.focus_coverage.reported.length+'/'+d.focus_coverage.of+'). Missing: '+d.focus_coverage.missing.join(', ')+'. Soybean: '+d.soybean.note+'. Momentum/volatility: '+d.momentum_volatility+'.';
+});
+</script></body></html>

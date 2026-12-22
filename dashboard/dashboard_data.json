@@ -1,0 +1,312 @@
+{
+  "as_of": "2026-12-20",
+  "pull_days": 1,
+  "onion": {
+    "markets_reporting": 9,
+    "median_modal": 2200.0,
+    "best": {
+      "market_name": "Junnar(Alephata)",
+      "focus_mandi": null,
+      "variety": "Chinchwad",
+      "modal_price": 2600.0,
+      "min_price": 1200.0,
+      "max_price": 3050.0,
+      "date_key": "2026-12-20"
+    },
+    "worst": {
+      "market_name": "APMC Bhusaval",
+      "focus_mandi": null,
+      "variety": "Red",
+      "modal_price": 1500.0,
+      "min_price": 1200.0,
+      "max_price": 1800.0,
+      "date_key": "2026-12-20"
+    },
+    "spread_best_worst": 1100.0,
+    "rows": [
+      {
+        "market_name": "Junnar(Alephata)",
+        "focus_mandi": null,
+        "variety": "Chinchwad",
+        "modal_price": 2600.0,
+        "min_price": 1200.0,
+        "max_price": 3050.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "Pune(Manjri)",
+        "focus_mandi": "Pune",
+        "variety": "Local",
+        "modal_price": 2500.0,
+        "min_price": 1500.0,
+        "max_price": 3500.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "Pune(Pimpri)",
+        "focus_mandi": "Pune",
+        "variety": "Local",
+        "modal_price": 2350.0,
+        "min_price": 2200.0,
+        "max_price": 2500.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "APMC Rahata",
+        "focus_mandi": null,
+        "variety": "Other",
+        "modal_price": 2200.0,
+        "min_price": 1000.0,
+        "max_price": 3000.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "APMC Ramtek",
+        "focus_mandi": null,
+        "variety": "Unhali",
+        "modal_price": 2200.0,
+        "min_price": 2000.0,
+        "max_price": 2400.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "Pune(Khadiki)",
+        "focus_mandi": "Pune",
+        "variety": "Local",
+        "modal_price": 2000.0,
+        "min_price": 1200.0,
+        "max_price": 2800.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "APMC Chattrapati Sambhajinagar",
+        "focus_mandi": null,
+        "variety": "Other",
+        "modal_price": 1900.0,
+        "min_price": 1200.0,
+        "max_price": 2600.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "Junnar(Otur)",
+        "focus_mandi": null,
+        "variety": "Red",
+        "modal_price": 1900.0,
+        "min_price": 1000.0,
+        "max_price": 2800.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "APMC Bhusaval",
+        "focus_mandi": null,
+        "variety": "Red",
+        "modal_price": 1500.0,
+        "min_price": 1200.0,
+        "max_price": 1800.0,
+        "date_key": "2026-12-20"
+      }
+    ]
+  },
+  "tomato": {
+    "markets_reporting": 14,
+    "median_modal": 1200.0,
+    "best": {
+      "market_name": "APMC Panvel",
+      "focus_mandi": null,
+      "variety": "Other",
+      "modal_price": 2850.0,
+      "min_price": 2500.0,
+      "max_price": 3000.0,
+      "date_key": "2026-12-20"
+    },
+    "worst": {
+      "market_name": "APMC Chattrapati Sambhajinagar",
+      "focus_mandi": null,
+      "variety": "Other",
+      "modal_price": 500.0,
+      "min_price": 300.0,
+      "max_price": 700.0,
+      "date_key": "2026-12-20"
+    },
+    "rows": [
+      {
+        "market_name": "APMC Panvel",
+        "focus_mandi": null,
+        "variety": "Other",
+        "modal_price": 2850.0,
+        "min_price": 2500.0,
+        "max_price": 3000.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "APMC Bhusaval",
+        "focus_mandi": null,
+        "variety": "Other",
+        "modal_price": 1500.0,
+        "min_price": 1200.0,
+        "max_price": 2000.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "APMC Vai",
+        "focus_mandi": null,
+        "variety": "Local",
+        "modal_price": 1500.0,
+        "min_price": 1000.0,
+        "max_price": 2000.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "Pune(Manjri)",
+        "focus_mandi": "Pune",
+        "variety": "Other",
+        "modal_price": 1500.0,
+        "min_price": 1000.0,
+        "max_price": 2000.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "APMC Pune",
+        "focus_mandi": "Pune",
+        "variety": "Local",
+        "modal_price": 1400.0,
+        "min_price": 800.0,
+        "max_price": 2000.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "APMC Satara",
+        "focus_mandi": null,
+        "variety": "Other",
+        "modal_price": 1250.0,
+        "min_price": 1000.0,
+        "max_price": 1500.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "APMC Islampur",
+        "focus_mandi": null,
+        "variety": "Other",
+        "modal_price": 1200.0,
+        "min_price": 1000.0,
+        "max_price": 1600.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "Pune(Pimpri)",
+        "focus_mandi": "Pune",
+        "variety": "Local",
+        "modal_price": 1200.0,
+        "min_price": 800.0,
+        "max_price": 1600.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "APMC Kamthi",
+        "focus_mandi": null,
+        "variety": "Local",
+        "modal_price": 950.0,
+        "min_price": 900.0,
+        "max_price": 1000.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "Pune(Khadiki)",
+        "focus_mandi": "Pune",
+        "variety": "Local",
+        "modal_price": 950.0,
+        "min_price": 600.0,
+        "max_price": 1300.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "APMC Rahuri",
+        "focus_mandi": null,
+        "variety": "Other",
+        "modal_price": 850.0,
+        "min_price": 500.0,
+        "max_price": 1200.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "Pune(Moshi)",
+        "focus_mandi": "Pune",
+        "variety": "Local",
+        "modal_price": 825.0,
+        "min_price": 500.0,
+        "max_price": 1150.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "APMC Ramtek",
+        "focus_mandi": null,
+        "variety": "Other",
+        "modal_price": 700.0,
+        "min_price": 600.0,
+        "max_price": 800.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "APMC Chattrapati Sambhajinagar",
+        "focus_mandi": null,
+        "variety": "Other",
+        "modal_price": 500.0,
+        "min_price": 300.0,
+        "max_price": 700.0,
+        "date_key": "2026-12-20"
+      }
+    ]
+  },
+  "soybean": {
+    "markets_reporting": 0,
+    "note": "0 rows in 20 Dec pull; recheck in 22 Dec evening pull"
+  },
+  "pune_onion_spread": {
+    "markets": [
+      {
+        "market_name": "Pune(Manjri)",
+        "focus_mandi": "Pune",
+        "variety": "Local",
+        "modal_price": 2500.0,
+        "min_price": 1500.0,
+        "max_price": 3500.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "Pune(Pimpri)",
+        "focus_mandi": "Pune",
+        "variety": "Local",
+        "modal_price": 2350.0,
+        "min_price": 2200.0,
+        "max_price": 2500.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "Pune(Khadiki)",
+        "focus_mandi": "Pune",
+        "variety": "Local",
+        "modal_price": 2000.0,
+        "min_price": 1200.0,
+        "max_price": 2800.0,
+        "date_key": "2026-12-20"
+      }
+    ],
+    "spread": 500.0
+  },
+  "focus_coverage": {
+    "reported": [
+      "Pune"
+    ],
+    "missing": [
+      "Lasalgaon",
+      "Pimpalgaon Baswant",
+      "Nashik",
+      "Ahilyanagar",
+      "Kopargaon",
+      "Mumbai",
+      "Solapur"
+    ],
+    "of": 8
+  },
+  "momentum_volatility": "needs more pulls \u2014 only 1 pull day(s) so far; no trend claimed"
+}
