@@ -5,8 +5,8 @@ Hero-clean only (Onion Green / unit-suspect excluded). Headline figures are late
 - Onion median modal: Rs 1,800/quintal across 26 markets. Best APMC Hingna Rs 3,000; worst APMC Akola Rs 900; spread Rs 2,100.
 - Pune internal onion spread: Rs 750 (Pune(Pimpri) Rs 2,250, Pune(Manjri) Rs 2,200, Pune(Moshi) Rs 1,500).
 - Tomato median modal: Rs 1,250/quintal across 25 markets. Best Pune(Manjri) Rs 2,000; worst APMC Chattrapati Sambhajinagar Rs 450; spread Rs 1,550.
-- Soybean: 0 hero-clean rows on 2026-12-22; recheck next pull.
-- Focus mandi coverage: 5/8 reported (Lasalgaon, Mumbai, Nashik, Pimpalgaon, Pune); missing Ahilyanagar, Kopargaon, Solapur.
+- Soybean: 87 hero-clean row(s) across 84 markets on 2026-12-22, median modal Rs 7,250/quintal.
+- Focus mandi coverage: 7/8 reported (Kopargaon, Lasalgaon, Mumbai, Nashik, Pimpalgaon, Pune, Solapur); missing Ahilyanagar.
 
 ## Vs previous pull (2026-12-20)
 - Onion median Rs 2,200 (9 markets) -> Rs 1,800 (26 markets), change Rs -400 (-18.2%). Like-for-like on 5 matched market(s): median change Rs -300.

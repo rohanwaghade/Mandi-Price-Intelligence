@@ -102,7 +102,9 @@ data = {
     'soybean': {
         'markets_reporting': len(soy),
         'median_modal': med(soy),
-        'note': (f"{len(soy)} hero-clean market(s) on {latest_date}" if soy
+        'note': (f"{len(soy)} hero-clean row(s) across "
+                 f"{len({r['market_name'] for r in soy})} markets on {latest_date}, "
+                 f"median modal Rs {med(soy):,.0f}/quintal" if soy
                  else f"0 hero-clean rows on {latest_date}; recheck next pull"),
         'rows': soy,
     },

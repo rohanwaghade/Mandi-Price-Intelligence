@@ -67,6 +67,11 @@ UNIT_SANITY_MIN_MODAL = 100
 # different product (spring onion, often per-bunch pricing), not bulb onion.
 NON_HERO_VARIETIES = {"onion green"}
 
+# Commodity spellings in the feed, normalised to the canonical project name.
+# Agmarknet calls soybean "Soyabean" — filtering on "Soybean" returns zero
+# rows, which is why the 20 and 22 Dec pulls reported no soybean.
+COMMODITY_ALIASES = {"soyabean": "Soybean"}
+
 
 def load_records(paths: list[Path]) -> pd.DataFrame:
     frames = []
@@ -103,6 +108,9 @@ def clean(df: pd.DataFrame) -> pd.DataFrame:
         df[col] = (
             df[col].astype("string").str.strip().str.replace(r"\s+", " ", regex=True)
         )
+    df["Commodity"] = df["Commodity"].map(
+        lambda c: COMMODITY_ALIASES.get(str(c).strip().lower(), c)
+    )
     df["Arrival_Date"] = pd.to_datetime(
         df["Arrival_Date"], format="%d/%m/%Y", errors="coerce"
     )

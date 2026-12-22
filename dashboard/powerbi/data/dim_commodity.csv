@@ -11,3 +11,7 @@ commodity_key,commodity,variety,grade,is_hero
 75,Onion,Fursungi,Local,1
 84,Onion,White,Local,1
 86,Onion,Pole,Local,1
+346,Soybean,Other,Local,0
+347,Soybean,Yellow,FAQ,0
+359,Soybean,Yellow,Non-FAQ,0
+430,Soybean,Yellow,Local,0
