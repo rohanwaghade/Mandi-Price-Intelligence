@@ -2,7 +2,7 @@
 
 An end-to-end data analytics system that helps a Maharashtra farmer decide whether to **sell today, hold, or move produce to another mandi**, based on daily Agmarknet prices, price spreads, volatility, forecasts, and net realisation after transport and commission.
 
-> Status: Day 2 — first Maharashtra data pulled, cleaned, loaded into the star schema (21 Dec 2026). Findings below are only from data actually pulled and validated.
+> Status: Day 3 — second Maharashtra pull loaded into the star schema, with analytics and Power BI CSVs refreshed (22 Dec 2026). Findings below are only from data actually pulled and validated.
 
 ## Why this project
 
@@ -70,6 +70,14 @@ PostgreSQL star schema (sql/)  fact_prices · dim_market · dim_commodity · dim
 - Tomato hero-clean: 14 markets, median modal **₹1,200/quintal**.
 - Data-quality trap caught: 5 of 21 "onion" rows were Onion Green, three priced ₹6/₹10/₹18 (per-kg/bunch units, not per-quintal). Cleaning now flags non-hero varieties and unit-suspect prices, and analysis runs on `is_hero_clean` only.
 - Focus mandis Lasalgaon, Pimpalgaon, Nashik, Kopargaon, Mumbai and Solapur did not report in this pull; coverage is reported alongside every figure.
+
+**Second pull — 22 Dec 2026 (evening):** Onion 51 rows / 43 markets, Tomato 30 rows / 29 markets, Soybean 0 rows after one retry.
+
+- Hero-clean onion: **26 markets, median modal ₹1,800/quintal**, range ₹900 (APMC Akola) – ₹3,000 (APMC Hingna), a ₹2,100/quintal best–worst spread before transport/commission.
+- Vs the 20 Dec pull, the onion median moved ₹2,200/quintal (9 markets) → ₹1,800/quintal (26 markets); like-for-like across 5 matched markets, the median change was −₹300/quintal. Coverage differs sharply between pulls, and with only 2 pull days no trend is claimed.
+- Hero-clean tomato: **25 markets, median modal ₹1,250/quintal**, vs ₹1,200/quintal (14 markets) on 20 Dec; like-for-like across 12 matched markets, the median change was +₹25/quintal.
+- Pune internal onion spread (hero-clean): ₹750/quintal — Pimpri ₹2,250, Manjri ₹2,200, Moshi ₹1,500.
+- Data-quality flags on 22 Dec: onion 17 wide-range rows, 8 non-hero (Onion Green) rows and 3 unit-suspect rows; tomato 5 wide-range rows. Headline figures use hero-clean rows only.
 
 ## Author
 

@@ -20,3 +20,40 @@ market_key,market_name,district,state,focus_mandi,is_focus_mandi
 27,APMC Panvel,Raigad,Maharashtra,,0
 30,APMC Rahuri,Ahilyanagar,Maharashtra,,0
 33,APMC Vai,Satara,Maharashtra,,0
+59,APMC Akola,Akola,Maharashtra,,0
+60,APMC Akole,Ahilyanagar,Maharashtra,,0
+63,APMC Chandwad,Nashik,Maharashtra,,0
+65,APMC Devala,Nashik,Maharashtra,,0
+66,APMC Dhule,Dhule,Maharashtra,,0
+67,APMC Hingna,Nagpur,Maharashtra,,0
+69,APMC Jalgaon,Jalgaon,Maharashtra,,0
+70,APMC Kalvan,Nashik,Maharashtra,,0
+73,APMC Karad,Satara,Maharashtra,,0
+74,APMC Karjat,Ahilyanagar,Maharashtra,,0
+75,APMC Khed,Pune,Maharashtra,,0
+76,APMC Kolhapur,Kolhapur,Maharashtra,,0
+77,APMC Kopargaon,Ahilyanagar,Maharashtra,Kopargaon,1
+79,APMC Lasalgaon,Nashik,Maharashtra,Lasalgaon,1
+80,APMC Malkapur,Buldhana,Maharashtra,,0
+81,APMC Manmad,Nashik,Maharashtra,,0
+82,APMC Mumbai,Mumbai,Maharashtra,Mumbai,1
+83,APMC Nagpur,Nagpur,Maharashtra,,0
+85,APMC Nampur,Nashik,Maharashtra,,0
+86,APMC Nasik,Nashik,Maharashtra,,0
+87,APMC Navapur,Nandurbar,Maharashtra,,0
+88,APMC Pimpalgaon Baswant,Nashik,Maharashtra,Pimpalgaon,1
+94,APMC Sinner,Nashik,Maharashtra,,0
+95,APMC Solapur,Solapur,Maharashtra,Solapur,1
+96,Amrawati(Frui & Veg. Market),Amarawati,Maharashtra,,0
+97,Chandrapur(Ganjwad),Chandrapur,Maharashtra,,0
+98,Khed(Chakan),Pune,Maharashtra,,0
+99,Lasalgaon(Niphad),Nashik,Maharashtra,Lasalgaon,1
+100,Lasalgaon(Vinchur),Nashik,Maharashtra,Lasalgaon,1
+101,Mumbai-Onion & Potato Market,Mumbai,Maharashtra,Mumbai,1
+102,Pimpalgaon Baswant(Saykheda),Nashik,Maharashtra,Pimpalgaon,1
+109,"Sangli(Phale, Bhajipala Market)",Sangli,Maharashtra,,0
+126,APMC Ahilyanagar,Ahilyanagar,Maharashtra,Ahilyanagar,1
+131,APMC Kalmeshwar,Nagpur,Maharashtra,,0
+140,APMC Pandharpur,Solapur,Maharashtra,,0
+142,APMC Patan,Satara,Maharashtra,,0
+149,APMC Vita,Sangli,Maharashtra,,0
