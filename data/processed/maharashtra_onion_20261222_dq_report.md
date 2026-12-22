@@ -2,7 +2,7 @@
 
 - Rows in: **51** · clean rows: **31** (60.8%)
 - Date range: 2026-12-22 to 2026-12-22
-- Markets reporting: **43** (focus mandis present: Kopargaon, Lasalgaon, Mumbai, Pimpalgaon, Pune, Solapur)
+- Markets reporting: **43** (focus mandis present: Kopargaon, Lasalgaon, Mumbai, Nashik, Pimpalgaon, Pune, Solapur)
 - Commodities: Onion, Onion Green
 - Varieties: Fursungi, Halva, Local, Other, Pole, Red, Unhali, White
 
@@ -20,6 +20,6 @@
 
 | Date | Markets | Focus mandis |
 |---|---|---|
-| 2026-12-22 | 43 | 6 |
+| 2026-12-22 | 43 | 7 |
 
 Reminder: never average modal prices across varieties/grades, and always show the reporting-market count next to any average. This feed has no arrivals quantity (v2 enrichment).

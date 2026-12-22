@@ -6,7 +6,7 @@ Hero-clean only (Onion Green / unit-suspect excluded). Headline figures are late
 - Pune internal onion spread: Rs 750 (Pune(Pimpri) Rs 2,250, Pune(Manjri) Rs 2,200, Pune(Moshi) Rs 1,500).
 - Tomato median modal: Rs 1,250/quintal across 25 markets. Best Pune(Manjri) Rs 2,000; worst APMC Chattrapati Sambhajinagar Rs 450; spread Rs 1,550.
 - Soybean: 0 hero-clean rows on 2026-12-22; recheck next pull.
-- Focus mandi coverage: 4/8 reported (Lasalgaon, Mumbai, Pimpalgaon, Pune); missing Pimpalgaon Baswant, Nashik, Ahilyanagar, Kopargaon, Solapur.
+- Focus mandi coverage: 5/8 reported (Lasalgaon, Mumbai, Nashik, Pimpalgaon, Pune); missing Ahilyanagar, Kopargaon, Solapur.
 
 ## Vs previous pull (2026-12-20)
 - Onion median Rs 2,200 (9 markets) -> Rs 1,800 (26 markets), change Rs -400 (-18.2%). Like-for-like on 5 matched market(s): median change Rs -300.

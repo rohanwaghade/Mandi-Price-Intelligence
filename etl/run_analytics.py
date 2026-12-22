@@ -86,7 +86,9 @@ soy = rows_for('Soybean', latest_date)
 prev_onion = rows_for('Onion', previous_date)
 prev_tomato = rows_for('Tomato', previous_date)
 
-focus_all = ['Lasalgaon', 'Pimpalgaon Baswant', 'Nashik', 'Ahilyanagar',
+# Canonical focus names as written by clean_agmarknet.py (Pimpalgaon
+# Baswant -> Pimpalgaon, APMC Nasik -> Nashik).
+focus_all = ['Lasalgaon', 'Pimpalgaon', 'Nashik', 'Ahilyanagar',
              'Kopargaon', 'Pune', 'Mumbai', 'Solapur']
 reported = sorted({r['focus_mandi'] for r in onion + tomato + soy if r['focus_mandi']})
 pune = [r for r in onion if r['focus_mandi'] == 'Pune']

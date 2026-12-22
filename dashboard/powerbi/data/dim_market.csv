@@ -39,7 +39,7 @@ market_key,market_name,district,state,focus_mandi,is_focus_mandi
 82,APMC Mumbai,Mumbai,Maharashtra,Mumbai,1
 83,APMC Nagpur,Nagpur,Maharashtra,,0
 85,APMC Nampur,Nashik,Maharashtra,,0
-86,APMC Nasik,Nashik,Maharashtra,,0
+86,APMC Nasik,Nashik,Maharashtra,Nashik,1
 87,APMC Navapur,Nandurbar,Maharashtra,,0
 88,APMC Pimpalgaon Baswant,Nashik,Maharashtra,Pimpalgaon,1
 94,APMC Sinner,Nashik,Maharashtra,,0

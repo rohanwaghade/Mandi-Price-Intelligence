@@ -32,7 +32,9 @@ def main():
         for _,r in df.iterrows():
             d=r.Arrival_Date
             con.execute("INSERT OR IGNORE INTO dim_date VALUES (?,?,?,?,?,?,?,?)",(d.strftime("%Y-%m-%d"),d.day,d.month,d.strftime("%B"),d.year,int(d.strftime("%U")),d.weekday(),int(d.weekday()>=5)))
-            con.execute("INSERT OR IGNORE INTO dim_market(market_name,district,state,focus_mandi,is_focus_mandi) VALUES (?,?,?,?,?)",(r.Market,r.District,r.State,None if pd.isna(r.focus_mandi) else r.focus_mandi,int(r.is_focus_mandi)))
+            # Upsert so a corrected focus-mandi mapping (e.g. APMC Nasik ->
+            # Nashik) updates markets already loaded with a null focus.
+            con.execute("INSERT INTO dim_market(market_name,district,state,focus_mandi,is_focus_mandi) VALUES (?,?,?,?,?) ON CONFLICT(market_name,district,state) DO UPDATE SET focus_mandi=excluded.focus_mandi, is_focus_mandi=excluded.is_focus_mandi",(r.Market,r.District,r.State,None if pd.isna(r.focus_mandi) else r.focus_mandi,int(r.is_focus_mandi)))
             mk=con.execute("SELECT market_key FROM dim_market WHERE market_name=? AND district=? AND state=?",(r.Market,r.District,r.State)).fetchone()[0]
             con.execute("INSERT OR IGNORE INTO dim_commodity(commodity,variety,grade,is_hero) VALUES (?,?,?,?)",(r.Commodity,r.Variety,r.Grade,int(str(r.Commodity).lower()=="onion")))
             ck=con.execute("SELECT commodity_key FROM dim_commodity WHERE commodity=? AND variety=? AND grade=?",(r.Commodity,r.Variety,r.Grade)).fetchone()[0]

@@ -78,6 +78,7 @@ PostgreSQL star schema (sql/)  fact_prices · dim_market · dim_commodity · dim
 - Hero-clean tomato: **25 markets, median modal ₹1,250/quintal**, vs ₹1,200/quintal (14 markets) on 20 Dec; like-for-like across 12 matched markets, the median change was +₹25/quintal.
 - Pune internal onion spread (hero-clean): ₹750/quintal — Pimpri ₹2,250, Manjri ₹2,200, Moshi ₹1,500.
 - Data-quality flags on 22 Dec: onion 17 wide-range rows, 8 non-hero (Onion Green) rows and 3 unit-suspect rows; tomato 5 wide-range rows. Headline figures use hero-clean rows only.
+- Focus-mandi coverage (hero-clean): **5/8** — Lasalgaon, Mumbai, Nashik, Pimpalgaon and Pune reported; Ahilyanagar, Kopargaon and Solapur missing. The feed's "APMC Nasik" spelling is now mapped to Nashik in the cleaner.
 
 ## Author
 

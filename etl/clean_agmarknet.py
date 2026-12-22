@@ -45,7 +45,11 @@ FOCUS_MANDIS = [
     "Solapur",
 ]
 # Older spellings seen in Agmarknet feeds for the same places.
-ALIASES = {"Ahmednagar": "Ahilyanagar", "Pimpalgaon Baswant": "Pimpalgaon"}
+ALIASES = {
+    "Ahmednagar": "Ahilyanagar",
+    "Pimpalgaon Baswant": "Pimpalgaon",
+    "Nasik": "Nashik",  # feed spells it "APMC Nasik"
+}
 
 TEXT_COLS = ["State", "District", "Market", "Commodity", "Variety", "Grade"]
 PRICE_COLS = ["Min_Price", "Max_Price", "Modal_Price"]

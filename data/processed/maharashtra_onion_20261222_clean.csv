@@ -26,7 +26,7 @@ Maharashtra,Mumbai,APMC Mumbai,Onion Green,Other,Local,2026-12-22,1000,1200,1100
 Maharashtra,Nagpur,APMC Nagpur,Onion,Red,Local,2026-12-22,2000,3000,2750,agmarknet_maharashtra_onion_20261222.json,,False,1000,36.4,False,False,False,False,False,False,False,True,True
 Maharashtra,Nagpur,APMC Nagpur,Onion,White,Local,2026-12-22,1500,2500,2250,agmarknet_maharashtra_onion_20261222.json,,False,1000,44.4,False,False,False,False,False,False,False,True,True
 Maharashtra,Nashik,APMC Nampur,Onion,Red,Local,2026-12-22,300,1800,1550,agmarknet_maharashtra_onion_20261222.json,,False,1500,96.8,False,False,False,True,False,False,False,False,False
-Maharashtra,Nashik,APMC Nasik,Onion,Pole,Local,2026-12-22,1050,2200,1800,agmarknet_maharashtra_onion_20261222.json,,False,1150,63.9,False,False,False,False,False,False,False,True,True
+Maharashtra,Nashik,APMC Nasik,Onion,Pole,Local,2026-12-22,1050,2200,1800,agmarknet_maharashtra_onion_20261222.json,Nashik,True,1150,63.9,False,False,False,False,False,False,False,True,True
 Maharashtra,Nandurbar,APMC Navapur,Onion,Other,Local,2026-12-22,700,1500,1169,agmarknet_maharashtra_onion_20261222.json,,False,800,68.4,False,False,False,False,False,False,False,True,True
 Maharashtra,Nashik,APMC Pimpalgaon Baswant,Onion,Pole,Local,2026-12-22,700,2380,1700,agmarknet_maharashtra_onion_20261222.json,Pimpalgaon,True,1680,98.8,False,False,False,True,False,False,False,False,False
 Maharashtra,Pune,APMC Pune,Onion,Local,Local,2026-12-22,1000,3300,2150,agmarknet_maharashtra_onion_20261222.json,Pune,True,2300,107.0,False,False,False,True,False,False,False,False,False

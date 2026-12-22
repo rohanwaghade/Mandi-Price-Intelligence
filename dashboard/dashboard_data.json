@@ -144,7 +144,7 @@
       },
       {
         "market_name": "APMC Nasik",
-        "focus_mandi": null,
+        "focus_mandi": "Nashik",
         "variety": "Pole",
         "modal_price": 1800.0,
         "min_price": 1050.0,
@@ -553,12 +553,11 @@
     "reported": [
       "Lasalgaon",
       "Mumbai",
+      "Nashik",
       "Pimpalgaon",
       "Pune"
     ],
     "missing": [
-      "Pimpalgaon Baswant",
-      "Nashik",
       "Ahilyanagar",
       "Kopargaon",
       "Solapur"
