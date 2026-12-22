@@ -47,4 +47,6 @@ previous-pull comparison fixed on 22 Dec.
 ## 6. Save and share
 File > Save As > `Mandi_Price_Intelligence.pbix`, then it can be
 committed to the GitHub repo under `dashboard/` and shown to recruiters.
-Refresh = replace the CSVs after each 8 pm pull and click Refresh.
+Refresh: the every-2-days 8 pm pull re-exports these CSVs automatically
+(`etl/export_powerbi_csvs.py`, wired into the pull job) and pushes them,
+so in Power BI Desktop you only pull the repo and click Refresh.
