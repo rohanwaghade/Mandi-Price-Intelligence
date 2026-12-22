@@ -1,5 +1,6 @@
 {
   "as_of": "2026-12-20",
+  "previous_pull_date": null,
   "pull_days": 1,
   "onion": {
     "markets_reporting": 9,
@@ -128,6 +129,7 @@
       "max_price": 700.0,
       "date_key": "2026-12-20"
     },
+    "spread_best_worst": 2350.0,
     "rows": [
       {
         "market_name": "APMC Panvel",
@@ -148,18 +150,18 @@
         "date_key": "2026-12-20"
       },
       {
-        "market_name": "APMC Vai",
-        "focus_mandi": null,
-        "variety": "Local",
+        "market_name": "Pune(Manjri)",
+        "focus_mandi": "Pune",
+        "variety": "Other",
         "modal_price": 1500.0,
         "min_price": 1000.0,
         "max_price": 2000.0,
         "date_key": "2026-12-20"
       },
       {
-        "market_name": "Pune(Manjri)",
-        "focus_mandi": "Pune",
-        "variety": "Other",
+        "market_name": "APMC Vai",
+        "focus_mandi": null,
+        "variety": "Local",
         "modal_price": 1500.0,
         "min_price": 1000.0,
         "max_price": 2000.0,
@@ -184,20 +186,20 @@
         "date_key": "2026-12-20"
       },
       {
-        "market_name": "APMC Islampur",
-        "focus_mandi": null,
-        "variety": "Other",
-        "modal_price": 1200.0,
-        "min_price": 1000.0,
-        "max_price": 1600.0,
-        "date_key": "2026-12-20"
-      },
-      {
         "market_name": "Pune(Pimpri)",
         "focus_mandi": "Pune",
         "variety": "Local",
         "modal_price": 1200.0,
         "min_price": 800.0,
+        "max_price": 1600.0,
+        "date_key": "2026-12-20"
+      },
+      {
+        "market_name": "APMC Islampur",
+        "focus_mandi": null,
+        "variety": "Other",
+        "modal_price": 1200.0,
+        "min_price": 1000.0,
         "max_price": 1600.0,
         "date_key": "2026-12-20"
       },
@@ -259,7 +261,9 @@
   },
   "soybean": {
     "markets_reporting": 0,
-    "note": "0 rows in 20 Dec pull; recheck in 22 Dec evening pull"
+    "median_modal": null,
+    "note": "0 hero-clean rows on 2026-12-20; recheck next pull",
+    "rows": []
   },
   "pune_onion_spread": {
     "markets": [
@@ -308,5 +312,6 @@
     ],
     "of": 8
   },
+  "previous_comparison": null,
   "momentum_volatility": "needs more pulls \u2014 only 1 pull day(s) so far; no trend claimed"
 }
