@@ -12,15 +12,19 @@ fetch('dashboard_data.json').then(r=>r.json()).then(d=>{
  const puneNote=pune.length?pune[0].market_name+' ₹'+pune[0].modal_price.toLocaleString('en-IN')+' vs '+pune[pune.length-1].market_name+' ₹'+pune[pune.length-1].modal_price.toLocaleString('en-IN'):'No Pune onion markets reported';
  const cmp=d.previous_comparison&&d.previous_comparison.onion;
  const cmpCard=cmp?card('Onion vs '+d.previous_comparison.previous_date,(cmp.median_change>=0?'+':'−')+'₹'+Math.abs(cmp.median_change).toLocaleString('en-IN'),cmp.median_change_pct.toFixed(1)+'% median · '+cmp.matched_markets+' matched markets, median '+(cmp.matched_median_change>=0?'+':'−')+'₹'+Math.abs(cmp.matched_median_change).toLocaleString('en-IN')):'';
+ const soyCard=d.soybean.median_modal?card('Soybean median modal','₹'+d.soybean.median_modal.toLocaleString('en-IN'),d.soybean.markets_reporting+' markets · '+d.soybean.rows_reporting+' rows reporting'):card('Soybean','No data',d.soybean.note);
+ const focusCard=card('Focus mandi coverage',d.focus_coverage.reported.length+'/'+d.focus_coverage.of,d.focus_coverage.reported.join(', ')+(d.focus_coverage.missing.length?' · Missing: '+d.focus_coverage.missing.join(', '):''));
  document.getElementById('cards').innerHTML=
-  card('Onion median modal','₹'+d.onion.median_modal.toLocaleString('en-IN'),d.onion.markets_reporting+' markets reporting')+
-  card('Tomato median modal','₹'+d.tomato.median_modal.toLocaleString('en-IN'),d.tomato.markets_reporting+' markets reporting')+
+  card('Onion median modal','₹'+d.onion.median_modal.toLocaleString('en-IN'),d.onion.markets_reporting+' markets · '+d.onion.rows_reporting+' rows reporting')+
+  card('Tomato median modal','₹'+d.tomato.median_modal.toLocaleString('en-IN'),d.tomato.markets_reporting+' markets · '+d.tomato.rows_reporting+' rows reporting')+
+  soyCard+
+  focusCard+
   card('Pune onion spread','₹'+d.pune_onion_spread.spread.toLocaleString('en-IN'),puneNote)+
   card('Best onion market',d.onion.best.market_name,'₹'+d.onion.best.modal_price.toLocaleString('en-IN')+'/quintal')+
   cmpCard;
  const max=d.onion.rows[0].modal_price;
  document.getElementById('t').innerHTML='<tr><th>Market</th><th>Variety</th><th>Modal ₹/q</th><th></th></tr>'+
   d.onion.rows.map(r=>`<tr><td>${r.market_name}</td><td>${r.variety}</td><td>₹${r.modal_price.toLocaleString('en-IN')}</td><td style="width:35%"><div class="bar" style="width:${100*r.modal_price/max}%"></div></td></tr>`).join('');
- document.getElementById('notes').textContent='Focus mandis reported: '+d.focus_coverage.reported.join(', ')+' ('+d.focus_coverage.reported.length+'/'+d.focus_coverage.of+'). Missing: '+d.focus_coverage.missing.join(', ')+'. Soybean: '+d.soybean.note+'. Momentum/volatility: '+d.momentum_volatility+'.';
+ document.getElementById('notes').textContent='Focus mandis reported: '+d.focus_coverage.reported.join(', ')+' ('+d.focus_coverage.reported.length+'/'+d.focus_coverage.of+'). Missing: '+d.focus_coverage.missing.join(', ')+'. Momentum/volatility: '+d.momentum_volatility+'.';
 });
 </script></body></html>

@@ -3,7 +3,8 @@
   "previous_pull_date": "2026-12-20",
   "pull_days": 2,
   "onion": {
-    "markets_reporting": 26,
+    "markets_reporting": 25,
+    "rows_reporting": 26,
     "median_modal": 1800.0,
     "best": {
       "market_name": "APMC Hingna",
@@ -262,7 +263,8 @@
     ]
   },
   "tomato": {
-    "markets_reporting": 25,
+    "markets_reporting": 24,
+    "rows_reporting": 25,
     "median_modal": 1250.0,
     "best": {
       "market_name": "Pune(Manjri)",
@@ -512,9 +514,28 @@
     ]
   },
   "soybean": {
-    "markets_reporting": 87,
+    "markets_reporting": 84,
+    "rows_reporting": 87,
     "median_modal": 7250.0,
-    "note": "87 hero-clean row(s) across 84 markets on 2026-12-22, median modal Rs 7,250/quintal",
+    "best": {
+      "market_name": "APMC Palam",
+      "focus_mandi": null,
+      "variety": "Yellow",
+      "modal_price": 7500.0,
+      "min_price": 7500.0,
+      "max_price": 7500.0,
+      "date_key": "2026-12-22"
+    },
+    "worst": {
+      "market_name": "APMC Baramati",
+      "focus_mandi": null,
+      "variety": "Yellow",
+      "modal_price": 5701.0,
+      "min_price": 5701.0,
+      "max_price": 5701.0,
+      "date_key": "2026-12-22"
+    },
+    "spread_best_worst": 1799.0,
     "rows": [
       {
         "market_name": "APMC Palam",
@@ -1299,7 +1320,8 @@
         "max_price": 5701.0,
         "date_key": "2026-12-22"
       }
-    ]
+    ],
+    "note": "87 hero-clean row(s) across 84 markets on 2026-12-22, median modal Rs 7,250/quintal"
   },
   "pune_onion_spread": {
     "markets": [
@@ -1352,7 +1374,7 @@
     "previous_date": "2026-12-20",
     "latest_date": "2026-12-22",
     "onion": {
-      "latest_markets_reporting": 26,
+      "latest_markets_reporting": 25,
       "previous_markets_reporting": 9,
       "latest_median_modal": 1800.0,
       "previous_median_modal": 2200.0,
@@ -1399,7 +1421,7 @@
       ]
     },
     "tomato": {
-      "latest_markets_reporting": 25,
+      "latest_markets_reporting": 24,
       "previous_markets_reporting": 14,
       "latest_median_modal": 1250.0,
       "previous_median_modal": 1200.0,
@@ -1493,7 +1515,8 @@
           "change": -1100.0
         }
       ]
-    }
+    },
+    "soybean": null
   },
   "momentum_volatility": "needs more pulls \u2014 only 2 pull day(s) so far; no trend claimed"
 }

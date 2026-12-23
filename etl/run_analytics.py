@@ -34,7 +34,9 @@ def med(rows):
 
 def summarise(rows):
     return {
-        'markets_reporting': len(rows),
+        # Distinct markets, not rows: a market can report several varieties.
+        'markets_reporting': len({r['market_name'] for r in rows}),
+        'rows_reporting': len(rows),
         'median_modal': med(rows),
         'best': rows[0] if rows else None,
         'worst': rows[-1] if rows else None,
@@ -62,8 +64,8 @@ def compare(latest_rows, previous_rows):
     ]
     latest_median, previous_median = med(latest_rows), med(previous_rows)
     return {
-        'latest_markets_reporting': len(latest_rows),
-        'previous_markets_reporting': len(previous_rows),
+        'latest_markets_reporting': len({r['market_name'] for r in latest_rows}),
+        'previous_markets_reporting': len({r['market_name'] for r in previous_rows}),
         'latest_median_modal': latest_median,
         'previous_median_modal': previous_median,
         'median_change': latest_median - previous_median,
@@ -100,13 +102,11 @@ data = {
     'onion': summarise(onion),
     'tomato': summarise(tomato),
     'soybean': {
-        'markets_reporting': len(soy),
-        'median_modal': med(soy),
+        **summarise(soy),
         'note': (f"{len(soy)} hero-clean row(s) across "
                  f"{len({r['market_name'] for r in soy})} markets on {latest_date}, "
                  f"median modal Rs {med(soy):,.0f}/quintal" if soy
                  else f"0 hero-clean rows on {latest_date}; recheck next pull"),
-        'rows': soy,
     },
     'pune_onion_spread': {
         'markets': pune,
@@ -123,6 +123,7 @@ data = {
         'latest_date': latest_date,
         'onion': compare(onion, prev_onion),
         'tomato': compare(tomato, prev_tomato),
+        'soybean': compare(soy, rows_for('Soybean', previous_date)),
     } if previous_date else None,
     'momentum_volatility': (
         'needs more pulls — only %d pull day(s) so far; no trend claimed' % len(dates)

@@ -47,7 +47,8 @@ PostgreSQL star schema (sql/)  fact_prices · dim_market · dim_commodity · dim
 | `sql/` | Schema and analytics queries |
 | `models/` | Forecasting and decision-engine code |
 | `dashboard/` | Power BI files and screenshots |
-| `app/` | Streamlit app |
+| `app/` | Streamlit app (`streamlit run app/streamlit_app.py`) |
+| `tests/` | Cleaner regression tests (`python -m unittest discover -s tests`) |
 | `data/raw/` | Untouched API pulls (git-ignored) |
 | `data/processed/` | Cleaned datasets |
 | `docs/` | Data dictionary and notes |
@@ -55,7 +56,7 @@ PostgreSQL star schema (sql/)  fact_prices · dim_market · dim_commodity · dim
 ## Roadmap (10–14 days)
 
 - Days 1–2: ingestion, cleaning, PostgreSQL star schema
-- Days 3–4: SQL analytics
+- Days 3–4: SQL analytics, dashboard v1 (soybean + focus-coverage cards), Streamlit skeleton, cleaner regression tests
 - Days 5–7: forecasting with honest baselines
 - Days 8–9: sell/hold/move decision engine
 - Days 10–12: Power BI dashboard + Streamlit app
@@ -73,9 +74,9 @@ PostgreSQL star schema (sql/)  fact_prices · dim_market · dim_commodity · dim
 
 **Second pull — 22 Dec 2026 (evening):** Onion 51 rows / 43 markets, Tomato 30 rows / 29 markets, Soybean 87 rows / 84 markets (recovered the same evening once the feed's "Soyabean" spelling was found; the cleaner now normalises it to Soybean).
 
-- Hero-clean onion: **26 markets, median modal ₹1,800/quintal**, range ₹900 (APMC Akola) – ₹3,000 (APMC Hingna), a ₹2,100/quintal best–worst spread before transport/commission.
-- Vs the 20 Dec pull, the onion median moved ₹2,200/quintal (9 markets) → ₹1,800/quintal (26 markets); like-for-like across 5 matched markets, the median change was −₹300/quintal. Coverage differs sharply between pulls, and with only 2 pull days no trend is claimed.
-- Hero-clean tomato: **25 markets, median modal ₹1,250/quintal**, vs ₹1,200/quintal (14 markets) on 20 Dec; like-for-like across 12 matched markets, the median change was +₹25/quintal.
+- Hero-clean onion: **26 rows / 25 markets, median modal ₹1,800/quintal**, range ₹900 (APMC Akola) – ₹3,000 (APMC Hingna), a ₹2,100/quintal best–worst spread before transport/commission.
+- Vs the 20 Dec pull, the onion median moved ₹2,200/quintal (9 markets) → ₹1,800/quintal (25 markets); like-for-like across 5 matched markets, the median change was −₹300/quintal. Coverage differs sharply between pulls, and with only 2 pull days no trend is claimed.
+- Hero-clean tomato: **25 rows / 24 markets, median modal ₹1,250/quintal**, vs ₹1,200/quintal (14 markets) on 20 Dec; like-for-like across 12 matched markets, the median change was +₹25/quintal.
 - Pune internal onion spread (hero-clean): ₹750/quintal — Pimpri ₹2,250, Manjri ₹2,200, Moshi ₹1,500.
 - Hero-clean soybean: **87 rows across 84 markets, median modal ₹7,250/quintal** (Yellow/FAQ median ₹7,250 across 53 rows; Other/Local ₹7,271 across 32), including Kopargaon ₹7,278, Lasalgaon ₹7,340 and Solapur ₹7,000. No data-quality flags on the soybean rows.
 - Data-quality flags on 22 Dec: onion 17 wide-range rows, 8 non-hero (Onion Green) rows and 3 unit-suspect rows; tomato 5 wide-range rows. Headline figures use hero-clean rows only.
