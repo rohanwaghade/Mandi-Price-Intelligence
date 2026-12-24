@@ -81,3 +81,38 @@ FROM vw_clean_prices
 WHERE commodity IN ('Tomato', 'Soybean')
 GROUP BY commodity, date_key
 ORDER BY commodity, date_key;
+
+-- 6) Day 5: soybean premium over MSP (latest pull)
+-- MSP Soybean (Yellow), Kharif Marketing Season 2026-27: Rs 5,708/quintal
+-- (CCEA/PIB, 13 May 2026). Modal price is not net realisation.
+WITH latest AS (SELECT MAX(date_key) AS d FROM vw_clean_prices WHERE commodity = 'Soybean')
+SELECT
+    COUNT(*) AS rows_reporting,
+    COUNT(DISTINCT market_name) AS markets_reporting,
+    PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY modal_price) AS median_modal,
+    ROUND(100.0 * (PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY modal_price) - 5708) / 5708, 1) AS premium_over_msp_pct,
+    SUM(CASE WHEN modal_price > 5708 THEN 1 ELSE 0 END) AS rows_above_msp
+FROM vw_clean_prices, latest
+WHERE commodity = 'Soybean' AND date_key = latest.d;
+
+-- 7) Day 5: focus-mandi table (latest pull, median modal per crop)
+WITH latest AS (SELECT MAX(date_key) AS d FROM vw_clean_prices)
+SELECT focus_mandi, commodity,
+       COUNT(DISTINCT market_name) AS markets_reporting,
+       PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY modal_price) AS median_modal
+FROM vw_clean_prices, latest
+WHERE is_focus_mandi AND date_key = latest.d
+GROUP BY focus_mandi, commodity
+ORDER BY focus_mandi, commodity;
+
+-- 8) Day 5: variety comparison (latest pull; varieties never merged)
+WITH latest AS (SELECT MAX(date_key) AS d FROM vw_clean_prices)
+SELECT commodity, variety,
+       COUNT(DISTINCT market_name) AS markets_reporting,
+       COUNT(*) AS rows_reporting,
+       PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY modal_price) AS median_modal,
+       MIN(modal_price) AS min_modal, MAX(modal_price) AS max_modal
+FROM vw_clean_prices, latest
+WHERE commodity IN ('Onion', 'Soybean') AND date_key = latest.d
+GROUP BY commodity, variety
+ORDER BY commodity, median_modal DESC;

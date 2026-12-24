@@ -1370,6 +1370,263 @@
     ],
     "of": 8
   },
+  "soybean_msp_benchmark": {
+    "commodity": "Soybean",
+    "variety": "Soybean (Yellow)",
+    "msp_rs_per_quintal": 5708,
+    "season": "Kharif Marketing Season 2026-27",
+    "source": "CCEA/PIB release, 13 May 2026",
+    "unit": "Rs/quintal",
+    "rows": 87,
+    "markets": 84,
+    "median_modal": 7250.0,
+    "premium_rs": 1542.0,
+    "premium_pct": 27.0,
+    "rows_above_msp": 86,
+    "markets_above_msp": 84,
+    "share_rows_above_msp_pct": 98.9,
+    "focus_mandis": [
+      {
+        "focus_mandi": "Kopargaon",
+        "markets": 1,
+        "rows": 1,
+        "median_modal": 7278.0,
+        "premium_rs": 1570.0,
+        "premium_pct": 27.5
+      },
+      {
+        "focus_mandi": "Lasalgaon",
+        "markets": 3,
+        "rows": 3,
+        "median_modal": 7340.0,
+        "premium_rs": 1632.0,
+        "premium_pct": 28.6
+      },
+      {
+        "focus_mandi": "Solapur",
+        "markets": 1,
+        "rows": 1,
+        "median_modal": 7000.0,
+        "premium_rs": 1292.0,
+        "premium_pct": 22.6
+      }
+    ],
+    "caveat": "Modal price is not net realisation after moisture, transport and commission."
+  },
+  "focus_mandi_table": [
+    {
+      "focus_mandi": "Lasalgaon",
+      "onion": {
+        "markets": 2,
+        "rows": 2,
+        "median_modal": 1687.5,
+        "market_names": [
+          "Lasalgaon(Niphad)",
+          "Lasalgaon(Vinchur)"
+        ]
+      },
+      "tomato": null,
+      "soybean": {
+        "markets": 3,
+        "rows": 3,
+        "median_modal": 7340.0,
+        "market_names": [
+          "APMC Lasalgaon",
+          "Lasalgaon(Niphad)",
+          "Lasalgaon(Vinchur)"
+        ]
+      }
+    },
+    {
+      "focus_mandi": "Pimpalgaon",
+      "onion": {
+        "markets": 1,
+        "rows": 1,
+        "median_modal": 1620.0,
+        "market_names": [
+          "Pimpalgaon Baswant(Saykheda)"
+        ]
+      },
+      "tomato": null,
+      "soybean": null
+    },
+    {
+      "focus_mandi": "Nashik",
+      "onion": {
+        "markets": 1,
+        "rows": 1,
+        "median_modal": 1800.0,
+        "market_names": [
+          "APMC Nasik"
+        ]
+      },
+      "tomato": null,
+      "soybean": null
+    },
+    {
+      "focus_mandi": "Ahilyanagar",
+      "onion": null,
+      "tomato": null,
+      "soybean": null
+    },
+    {
+      "focus_mandi": "Kopargaon",
+      "onion": null,
+      "tomato": null,
+      "soybean": {
+        "markets": 1,
+        "rows": 1,
+        "median_modal": 7278.0,
+        "market_names": [
+          "APMC Kopargaon"
+        ]
+      }
+    },
+    {
+      "focus_mandi": "Pune",
+      "onion": {
+        "markets": 3,
+        "rows": 3,
+        "median_modal": 2200.0,
+        "market_names": [
+          "Pune(Manjri)",
+          "Pune(Moshi)",
+          "Pune(Pimpri)"
+        ]
+      },
+      "tomato": {
+        "markets": 4,
+        "rows": 4,
+        "median_modal": 1325.0,
+        "market_names": [
+          "Pune(Khadiki)",
+          "Pune(Manjri)",
+          "Pune(Moshi)",
+          "Pune(Pimpri)"
+        ]
+      },
+      "soybean": null
+    },
+    {
+      "focus_mandi": "Mumbai",
+      "onion": {
+        "markets": 1,
+        "rows": 1,
+        "median_modal": 2500.0,
+        "market_names": [
+          "Mumbai-Onion & Potato Market"
+        ]
+      },
+      "tomato": {
+        "markets": 1,
+        "rows": 1,
+        "median_modal": 1500.0,
+        "market_names": [
+          "APMC Mumbai"
+        ]
+      },
+      "soybean": null
+    },
+    {
+      "focus_mandi": "Solapur",
+      "onion": null,
+      "tomato": null,
+      "soybean": {
+        "markets": 1,
+        "rows": 1,
+        "median_modal": 7000.0,
+        "market_names": [
+          "APMC Solapur"
+        ]
+      }
+    }
+  ],
+  "variety_comparison": {
+    "onion": [
+      {
+        "variety": "Halva",
+        "markets": 1,
+        "rows": 1,
+        "median_modal": 3000.0,
+        "min_modal": 3000.0,
+        "max_modal": 3000.0
+      },
+      {
+        "variety": "White",
+        "markets": 1,
+        "rows": 1,
+        "median_modal": 2250.0,
+        "min_modal": 2250.0,
+        "max_modal": 2250.0
+      },
+      {
+        "variety": "Unhali",
+        "markets": 1,
+        "rows": 1,
+        "median_modal": 2200.0,
+        "min_modal": 2200.0,
+        "max_modal": 2200.0
+      },
+      {
+        "variety": "Local",
+        "markets": 6,
+        "rows": 6,
+        "median_modal": 2100.0,
+        "min_modal": 1500.0,
+        "max_modal": 2750.0
+      },
+      {
+        "variety": "Fursungi",
+        "markets": 1,
+        "rows": 1,
+        "median_modal": 1800.0,
+        "min_modal": 1800.0,
+        "max_modal": 1800.0
+      },
+      {
+        "variety": "Pole",
+        "markets": 1,
+        "rows": 1,
+        "median_modal": 1800.0,
+        "min_modal": 1800.0,
+        "max_modal": 1800.0
+      },
+      {
+        "variety": "Red",
+        "markets": 9,
+        "rows": 9,
+        "median_modal": 1675.0,
+        "min_modal": 1200.0,
+        "max_modal": 3000.0
+      },
+      {
+        "variety": "Other",
+        "markets": 6,
+        "rows": 6,
+        "median_modal": 1450.0,
+        "min_modal": 900.0,
+        "max_modal": 2500.0
+      }
+    ],
+    "soybean": [
+      {
+        "variety": "Other",
+        "markets": 32,
+        "rows": 32,
+        "median_modal": 7270.5,
+        "min_modal": 6900.0,
+        "max_modal": 7500.0
+      },
+      {
+        "variety": "Yellow",
+        "markets": 54,
+        "rows": 55,
+        "median_modal": 7231.0,
+        "min_modal": 5701.0,
+        "max_modal": 7500.0
+      }
+    ]
+  },
   "previous_comparison": {
     "previous_date": "2026-12-20",
     "latest_date": "2026-12-22",

@@ -2,7 +2,7 @@
 
 An end-to-end data analytics system that helps a Maharashtra farmer decide whether to **sell today, hold, or move produce to another mandi**, based on daily Agmarknet prices, price spreads, volatility, forecasts, and net realisation after transport and commission.
 
-> Status: Day 3 — second Maharashtra pull loaded into the star schema, with analytics and Power BI CSVs refreshed (22 Dec 2026). Findings below are only from data actually pulled and validated.
+> Status: Day 5 — MSP benchmark, focus-mandi table and variety comparison added (24 Dec 2026), on the 22 Dec pull; pull #3 lands 24 Dec evening. Findings below are only from data actually pulled and validated.
 
 ## Why this project
 
@@ -48,7 +48,7 @@ PostgreSQL star schema (sql/)  fact_prices · dim_market · dim_commodity · dim
 | `models/` | Forecasting and decision-engine code |
 | `dashboard/` | Power BI files and screenshots |
 | `app/` | Streamlit app (`streamlit run app/streamlit_app.py`) |
-| `tests/` | Cleaner regression tests (`python -m unittest discover -s tests`) |
+| `tests/` | Cleaner + MSP benchmark regression tests (`python -m unittest discover -s tests`) |
 | `data/raw/` | Untouched API pulls (git-ignored) |
 | `data/processed/` | Cleaned datasets |
 | `docs/` | Data dictionary and notes |
@@ -57,7 +57,8 @@ PostgreSQL star schema (sql/)  fact_prices · dim_market · dim_commodity · dim
 
 - Days 1–2: ingestion, cleaning, PostgreSQL star schema
 - Days 3–4: SQL analytics, dashboard v1 (soybean + focus-coverage cards), Streamlit skeleton, cleaner regression tests
-- Days 5–7: forecasting with honest baselines
+- Day 5: soybean MSP benchmark, SQL analytics v2 (focus-mandi table, variety comparison), dashboard v2
+- Days 6–7: forecasting with honest baselines (once 5+ pull days exist)
 - Days 8–9: sell/hold/move decision engine
 - Days 10–12: Power BI dashboard + Streamlit app
 - Days 13–14: README polish, screenshots, decision memo
@@ -78,7 +79,8 @@ PostgreSQL star schema (sql/)  fact_prices · dim_market · dim_commodity · dim
 - Vs the 20 Dec pull, the onion median moved ₹2,200/quintal (9 markets) → ₹1,800/quintal (25 markets); like-for-like across 5 matched markets, the median change was −₹300/quintal. Coverage differs sharply between pulls, and with only 2 pull days no trend is claimed.
 - Hero-clean tomato: **25 rows / 24 markets, median modal ₹1,250/quintal**, vs ₹1,200/quintal (14 markets) on 20 Dec; like-for-like across 12 matched markets, the median change was +₹25/quintal.
 - Pune internal onion spread (hero-clean): ₹750/quintal — Pimpri ₹2,250, Manjri ₹2,200, Moshi ₹1,500.
-- Hero-clean soybean: **87 rows across 84 markets, median modal ₹7,250/quintal** (Yellow/FAQ median ₹7,250 across 53 rows; Other/Local ₹7,271 across 32), including Kopargaon ₹7,278, Lasalgaon ₹7,340 and Solapur ₹7,000. No data-quality flags on the soybean rows.
+- Hero-clean soybean: **87 rows across 84 markets, median modal ₹7,250/quintal** (hero-clean variety medians: Yellow ₹7,231 across 54 markets/55 rows; Other ₹7,270 across 32 markets), including Kopargaon ₹7,278, Lasalgaon ₹7,340 and Solapur ₹7,000. No data-quality flags on the soybean rows.
+- **Soybean vs MSP (Day 5 benchmark):** MSP for Soybean (Yellow), Kharif Marketing Season 2026–27, is ₹5,708/quintal (CCEA/PIB, 13 May 2026). The 22 Dec median ₹7,250/quintal sits **₹1,542 (+27.0%) above MSP**, with 86/87 rows (98.9%) above the floor; focus mandis Lasalgaon +28.6%, Kopargaon +27.5%, Solapur +22.6%. Modal price is not net realisation after moisture, transport and commission, and one pull day is not a trend.
 - Data-quality flags on 22 Dec: onion 17 wide-range rows, 8 non-hero (Onion Green) rows and 3 unit-suspect rows; tomato 5 wide-range rows. Headline figures use hero-clean rows only.
 - Focus-mandi coverage (hero-clean, across onion/tomato/soybean): **7/8** — Kopargaon, Lasalgaon, Mumbai, Nashik, Pimpalgaon, Pune and Solapur reported; Ahilyanagar missing (its tomato row was wide-range flagged). The feed's "APMC Nasik" spelling is mapped to Nashik in the cleaner.
 

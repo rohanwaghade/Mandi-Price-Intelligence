@@ -1,4 +1,4 @@
-"""SQL analytics v1 against local star schema (SQLite mirror of PostgreSQL).
+"""SQL analytics v2 (Day 5: MSP benchmark, focus table, varieties) against local star schema (SQLite mirror of PostgreSQL).
 
 Outputs dashboard/dashboard_data.json + docs/day3_analytics.md.
 Headline figures use the LATEST pull date only; the previous pull date is
@@ -7,7 +7,9 @@ markets and blur price movement, so every query below is date-scoped.
 Every figure carries reporting-market coverage. Momentum/volatility stay
 labelled needs-more-pulls until enough pull days accumulate.
 """
-import sqlite3, json, statistics, pathlib
+import sqlite3, json, statistics, pathlib, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from benchmarks import premium_over_msp
 
 root = pathlib.Path(__file__).resolve().parent.parent
 con = sqlite3.connect(root / 'data/mandi.db')
@@ -77,6 +79,40 @@ def compare(latest_rows, previous_rows):
     }
 
 
+def focus_table(all_rows, focus_all):
+    """Latest-pull price per focus mandi x commodity (median of its rows)."""
+    table = []
+    for focus in focus_all:
+        entry = {'focus_mandi': focus}
+        for commodity in ('Onion', 'Tomato', 'Soybean'):
+            rows = [r for r in all_rows[commodity] if r['focus_mandi'] == focus]
+            entry[commodity.lower()] = {
+                'markets': len({r['market_name'] for r in rows}),
+                'rows': len(rows),
+                'median_modal': med(rows),
+                'market_names': sorted({r['market_name'] for r in rows}),
+            } if rows else None
+        table.append(entry)
+    return table
+
+
+def variety_comparison(rows):
+    """Median modal by variety; varieties are never merged."""
+    out = []
+    for variety in sorted({r['variety'] for r in rows}):
+        vrows = [r for r in rows if r['variety'] == variety]
+        out.append({
+            'variety': variety,
+            'markets': len({r['market_name'] for r in vrows}),
+            'rows': len(vrows),
+            'median_modal': med(vrows),
+            'min_modal': min(r['modal_price'] for r in vrows),
+            'max_modal': max(r['modal_price'] for r in vrows),
+        })
+    return sorted(out, key=lambda v: v['median_modal'], reverse=True)
+
+
+
 dates = [r['date_key'] for r in q(
     "SELECT DISTINCT date_key FROM vw_clean_prices ORDER BY date_key")]
 latest_date = dates[-1] if dates else None
@@ -118,6 +154,13 @@ data = {
         'missing': [f for f in focus_all if f not in reported],
         'of': len(focus_all),
     },
+    'soybean_msp_benchmark': premium_over_msp(soy),
+    'focus_mandi_table': focus_table(
+        {'Onion': onion, 'Tomato': tomato, 'Soybean': soy}, focus_all),
+    'variety_comparison': {
+        'onion': variety_comparison(onion),
+        'soybean': variety_comparison(soy),
+    },
     'previous_comparison': {
         'previous_date': previous_date,
         'latest_date': latest_date,
@@ -150,7 +193,7 @@ def commodity_line(name, summary):
 
 
 lines = [
-    f"# Analytics v1 — {latest_date}",
+    f"# Analytics v2 — {latest_date}",
     "",
     "Hero-clean only (Onion Green / unit-suspect excluded). Headline figures are "
     "latest pull date only; coverage stated beside every figure.",
@@ -166,9 +209,37 @@ lines = [
      f"{', '.join(data['focus_coverage']['missing']) or 'none'}."),
 ]
 
+msp = data['soybean_msp_benchmark']
+if msp['rows']:
+    lines.append(
+        f"- Soybean vs MSP: median {money(msp['median_modal'])}/quintal is "
+        f"{money(msp['premium_rs'])} ({msp['premium_pct']:+.1f}%) vs MSP "
+        f"{money(msp['msp_rs_per_quintal'])}/quintal ({msp['variety']}, "
+        f"{msp['season']}, {msp['source']}); {msp['rows_above_msp']}/{msp['rows']} rows "
+        f"({msp['share_rows_above_msp_pct']:.1f}%) above MSP. {msp['caveat']}")
+    for f in msp['focus_mandis']:
+        lines.append(
+            f"  - {f['focus_mandi']} soybean median {money(f['median_modal'])}/quintal "
+            f"({f['markets']} market(s)), {f['premium_pct']:+.1f}% vs MSP.")
+lines += ["", "## Focus mandi table (latest pull, hero-clean median modal Rs/quintal)", "",
+          "| Focus mandi | Onion | Tomato | Soybean |", "|---|---:|---:|---:|"]
+for entry in data['focus_mandi_table']:
+    cells = []
+    for commodity in ('onion', 'tomato', 'soybean'):
+        cell = entry[commodity]
+        cells.append(f"{cell['median_modal']:,.0f} ({cell['markets']} mkt)" if cell else "—")
+    lines.append(f"| {entry['focus_mandi']} | {' | '.join(cells)} |")
+lines += ["", "## Variety comparison (latest pull, hero-clean; varieties never merged)"]
+for commodity in ('onion', 'soybean'):
+    for v in data['variety_comparison'][commodity]:
+        lines.append(
+            f"- {commodity.capitalize()} / {v['variety']}: median "
+            f"{money(v['median_modal'])}/quintal across {v['markets']} markets "
+            f"({v['rows']} rows), range {money(v['min_modal'])}-{money(v['max_modal'])}.")
+
 if data['previous_comparison']:
     lines += ["", f"## Vs previous pull ({previous_date})"]
-    for name in ('onion', 'tomato'):
+    for name in ('onion', 'tomato', 'soybean'):
         c = data['previous_comparison'][name]
         if c:
             lines.append(
