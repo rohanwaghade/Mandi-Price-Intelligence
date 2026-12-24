@@ -1,0 +1,64 @@
+State,District,Market,Commodity,Variety,Grade,Arrival_Date,Min_Price,Max_Price,Modal_Price,source_file,focus_mandi,is_focus_mandi,price_range,spread_pct_of_modal,flag_missing_price,flag_bad_date,flag_modal_outside_range,flag_wide_range,flag_duplicate_key,flag_unit_suspect,flag_non_hero_variety,is_hero_clean,is_clean
+Maharashtra,Jalgaon,APMC Bhusaval,Onion,Red,Local,2026-12-24,1000,1800,1500,agmarknet_maharashtra_onion_20261224.json,,False,800,53.3,False,False,False,False,False,False,False,True,True
+Maharashtra,Jalgaon,APMC Bhusaval,Onion Green,Other,Local,2026-12-24,2500,2500,2500,agmarknet_maharashtra_onion_20261224.json,,False,0,0.0,False,False,False,False,False,False,True,False,True
+Maharashtra,Nashik,APMC Chandwad,Onion,Red,Local,2026-12-24,500,1900,1550,agmarknet_maharashtra_onion_20261224.json,,False,1400,90.3,False,False,False,True,False,False,False,False,False
+Maharashtra,Chattrapati Sambhajinagar,APMC Chattrapati Sambhajinagar,Onion,Other,Local,2026-12-24,600,2000,1300,agmarknet_maharashtra_onion_20261224.json,,False,1400,107.7,False,False,False,True,False,False,False,False,False
+Maharashtra,Nashik,APMC Devala,Onion,Red,Local,2026-12-24,400,1705,1490,agmarknet_maharashtra_onion_20261224.json,,False,1305,87.6,False,False,False,True,False,False,False,False,False
+Maharashtra,Dharashiv,APMC Dharashiv,Onion,Red,Local,2026-12-24,500,3500,2000,agmarknet_maharashtra_onion_20261224.json,,False,3000,150.0,False,False,False,True,False,False,False,False,False
+Maharashtra,Dharashiv,APMC Dharashiv,Onion Green,Other,Local,2026-12-24,400,1000,700,agmarknet_maharashtra_onion_20261224.json,,False,600,85.7,False,False,False,False,False,False,True,False,True
+Maharashtra,Dhule,APMC Dhule,Onion,Red,Local,2026-12-24,450,1300,900,agmarknet_maharashtra_onion_20261224.json,,False,850,94.4,False,False,False,False,False,False,False,True,True
+Maharashtra,Chattrapati Sambhajinagar,APMC Gangapur,Onion,Red,Local,2026-12-24,700,2050,1600,agmarknet_maharashtra_onion_20261224.json,,False,1350,84.4,False,False,False,False,False,False,False,True,True
+Maharashtra,Chattrapati Sambhajinagar,APMC Gangapur,Onion,Unhali,Local,2026-12-24,1185,1880,1412,agmarknet_maharashtra_onion_20261224.json,,False,695,49.2,False,False,False,False,False,False,False,True,True
+Maharashtra,Nagpur,APMC Hingna,Onion,Red,Local,2026-12-24,3000,3000,3000,agmarknet_maharashtra_onion_20261224.json,,False,0,0.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Nagpur,APMC Hingna,Onion,White,Local,2026-12-24,2000,2000,2000,agmarknet_maharashtra_onion_20261224.json,,False,0,0.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Nagpur,APMC Hingna,Onion Green,Other,Local,2026-12-24,2500,4000,3428,agmarknet_maharashtra_onion_20261224.json,,False,1500,43.8,False,False,False,False,False,False,True,False,True
+Maharashtra,Jalgaon,APMC Jalgaon,Onion Green,Other,Local,2026-12-24,3000,3000,3000,agmarknet_maharashtra_onion_20261224.json,,False,0,0.0,False,False,False,False,False,False,True,False,True
+Maharashtra,Pune,APMC Junnar,Onion,Chinchwad,Local,2026-12-24,400,1900,1500,agmarknet_maharashtra_onion_20261224.json,,False,1500,100.0,False,False,False,True,False,False,False,False,False
+Maharashtra,Nashik,APMC Kalvan,Onion,Red,Local,2026-12-24,750,1705,1250,agmarknet_maharashtra_onion_20261224.json,,False,955,76.4,False,False,False,False,False,False,False,True,True
+Maharashtra,Nagpur,APMC Kamthi,Onion,Local,Local,2026-12-24,2000,2500,2350,agmarknet_maharashtra_onion_20261224.json,,False,500,21.3,False,False,False,False,False,False,False,True,True
+Maharashtra,Pune,APMC Khed,Onion,Fursungi,Local,2026-12-24,900,2000,1500,agmarknet_maharashtra_onion_20261224.json,,False,1100,73.3,False,False,False,False,False,False,False,True,True
+Maharashtra,Kolhapur,APMC Kolhapur,Onion,Other,Local,2026-12-24,700,2600,2000,agmarknet_maharashtra_onion_20261224.json,,False,1900,95.0,False,False,False,True,False,False,False,False,False
+Maharashtra,Ahilyanagar,APMC Kopargaon,Onion,Red,Local,2026-12-24,700,1619,1450,agmarknet_maharashtra_onion_20261224.json,Kopargaon,True,919,63.4,False,False,False,False,False,False,False,True,True
+Maharashtra,Ahilyanagar,APMC Kopargaon,Onion,Unhali,Local,2026-12-24,500,1350,1000,agmarknet_maharashtra_onion_20261224.json,Kopargaon,True,850,85.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Satara,APMC Lonand,Onion,Red,Local,2026-12-24,500,1800,900,agmarknet_maharashtra_onion_20261224.json,,False,1300,144.4,False,False,False,True,False,False,False,False,False
+Maharashtra,Satara,APMC Lonand,Onion,Unhali,Local,2026-12-24,500,2100,1600,agmarknet_maharashtra_onion_20261224.json,,False,1600,100.0,False,False,False,True,False,False,False,False,False
+Maharashtra,Buldhana,APMC Malkapur,Onion,Local,Local,2026-12-24,1000,1500,1200,agmarknet_maharashtra_onion_20261224.json,,False,500,41.7,False,False,False,False,False,False,False,True,True
+Maharashtra,Solapur,APMC Mangal Wedha,Onion,Local,Local,2026-12-24,200,2500,1800,agmarknet_maharashtra_onion_20261224.json,,False,2300,127.8,False,False,False,True,False,False,False,False,False
+Maharashtra,Nashik,APMC Manmad,Onion,Red,Local,2026-12-24,700,1525,1300,agmarknet_maharashtra_onion_20261224.json,,False,825,63.5,False,False,False,False,False,False,False,True,True
+Maharashtra,Mumbai,APMC Mumbai,Onion Green,Other,Local,2026-12-24,500,1200,850,agmarknet_maharashtra_onion_20261224.json,Mumbai,True,700,82.4,False,False,False,False,False,False,True,False,True
+Maharashtra,Nagpur,APMC Nagpur,Onion,Red,Local,2026-12-24,2000,3000,2750,agmarknet_maharashtra_onion_20261224.json,,False,1000,36.4,False,False,False,False,False,False,False,True,True
+Maharashtra,Nagpur,APMC Nagpur,Onion,White,Local,2026-12-24,1500,2500,2250,agmarknet_maharashtra_onion_20261224.json,,False,1000,44.4,False,False,False,False,False,False,False,True,True
+Maharashtra,Nashik,APMC Nampur,Onion,Red,Local,2026-12-24,300,1705,1500,agmarknet_maharashtra_onion_20261224.json,,False,1405,93.7,False,False,False,True,False,False,False,False,False
+Maharashtra,Nashik,APMC Nasik,Onion,Pole,Local,2026-12-24,850,1950,1650,agmarknet_maharashtra_onion_20261224.json,Nashik,True,1100,66.7,False,False,False,False,False,False,False,True,True
+Maharashtra,Dharashiv,APMC Paranda,Onion,Red,Local,2026-12-24,1000,2500,1800,agmarknet_maharashtra_onion_20261224.json,,False,1500,83.3,False,False,False,False,True,False,False,False,False
+Maharashtra,Dharashiv,APMC Paranda,Onion,Red,Local,2026-12-24,1000,2500,1800,agmarknet_maharashtra_onion_20261224.json,,False,1500,83.3,False,False,False,False,True,False,False,False,False
+Maharashtra,Nashik,APMC Pimpalgaon Baswant,Onion,Pole,Local,2026-12-24,600,2200,1550,agmarknet_maharashtra_onion_20261224.json,Pimpalgaon,True,1600,103.2,False,False,False,True,False,False,False,False,False
+Maharashtra,Pune,APMC Pune,Onion,Local,Local,2026-12-24,1000,2800,1900,agmarknet_maharashtra_onion_20261224.json,Pune,True,1800,94.7,False,False,False,False,False,False,False,True,True
+Maharashtra,Pune,APMC Pune,Onion Green,Other,Local,2026-12-24,5,12,8,agmarknet_maharashtra_onion_20261224.json,Pune,True,7,87.5,False,False,False,False,False,True,True,False,False
+Maharashtra,Ahilyanagar,APMC Sangamner,Onion,Red,Local,2026-12-24,300,2300,1300,agmarknet_maharashtra_onion_20261224.json,,False,2000,153.8,False,False,False,True,False,False,False,False,False
+Maharashtra,Nashik,APMC Satana,Onion,Red,Local,2026-12-24,200,1740,1435,agmarknet_maharashtra_onion_20261224.json,,False,1540,107.3,False,False,False,True,False,False,False,False,False
+Maharashtra,Nashik,APMC Satana,Onion,Unhali,Local,2026-12-24,600,2300,1675,agmarknet_maharashtra_onion_20261224.json,,False,1700,101.5,False,False,False,True,False,False,False,False,False
+Maharashtra,Satara,APMC Satara,Onion,Other,Local,2026-12-24,1000,4000,2500,agmarknet_maharashtra_onion_20261224.json,,False,3000,120.0,False,False,False,True,False,False,False,False,False
+Maharashtra,Nashik,APMC Sinner,Onion,Red,Local,2026-12-24,500,1616,1500,agmarknet_maharashtra_onion_20261224.json,,False,1116,74.4,False,False,False,True,False,False,False,False,False
+Maharashtra,Solapur,APMC Solapur,Onion,Red,Local,2026-12-24,200,3000,1500,agmarknet_maharashtra_onion_20261224.json,Solapur,True,2800,186.7,False,False,False,True,False,False,False,False,False
+Maharashtra,Nashik,APMC Umrane,Onion,Red,Local,2026-12-24,500,2225,1500,agmarknet_maharashtra_onion_20261224.json,,False,1725,115.0,False,False,False,True,False,False,False,False,False
+Maharashtra,Kolhapur,APMC Vadgaonpeth,Onion,Local,Local,2026-12-24,2500,4000,3200,agmarknet_maharashtra_onion_20261224.json,,False,1500,46.9,False,False,False,False,True,False,False,False,False
+Maharashtra,Kolhapur,APMC Vadgaonpeth,Onion,Local,Local,2026-12-24,2500,4000,3200,agmarknet_maharashtra_onion_20261224.json,,False,1500,46.9,False,False,False,False,True,False,False,False,False
+Maharashtra,Satara,APMC Vai,Onion,Local,Local,2026-12-24,1500,3500,2500,agmarknet_maharashtra_onion_20261224.json,,False,2000,80.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Sangli,APMC Vita,Onion,Other,Local,2026-12-24,1000,3000,2500,agmarknet_maharashtra_onion_20261224.json,,False,2000,80.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Jalgaon,APMC Yawal,Onion,Red,Local,2026-12-24,2000,2540,2300,agmarknet_maharashtra_onion_20261224.json,,False,540,23.5,False,False,False,False,False,False,False,True,True
+Maharashtra,Nashik,APMC Yeola,Onion,Red,Local,2026-12-24,201,1641,1475,agmarknet_maharashtra_onion_20261224.json,,False,1440,97.6,False,False,False,True,False,False,False,False,False
+Maharashtra,Chandrapur,Chandrapur(Ganjwad),Onion,Other,Local,2026-12-24,1900,3000,2100,agmarknet_maharashtra_onion_20261224.json,,False,1100,52.4,False,False,False,False,False,False,False,True,True
+Maharashtra,Pune,Junnar(Narayangaon),Onion,Chinchwad,Local,2026-12-24,300,2500,1400,agmarknet_maharashtra_onion_20261224.json,,False,2200,157.1,False,False,False,True,False,False,False,False,False
+Maharashtra,Pune,Khed(Chakan),Onion,Other,Local,2026-12-24,1200,2000,1600,agmarknet_maharashtra_onion_20261224.json,,False,800,50.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Nashik,Lasalgaon(Niphad),Onion,Red,Local,2026-12-24,691,1715,1575,agmarknet_maharashtra_onion_20261224.json,Lasalgaon,True,1024,65.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Nashik,Lasalgaon(Vinchur),Onion,Red,Local,2026-12-24,500,1820,1575,agmarknet_maharashtra_onion_20261224.json,Lasalgaon,True,1320,83.8,False,False,False,True,False,False,False,False,False
+Maharashtra,Mumbai,Mumbai-Onion & Potato Market,Onion,Other,Local,2026-12-24,1300,2300,1800,agmarknet_maharashtra_onion_20261224.json,Mumbai,True,1000,55.6,False,False,False,False,False,False,False,True,True
+Maharashtra,Nashik,Pimpalgaon Baswant(Saykheda),Onion,Red,Local,2026-12-24,1240,1612,1481,agmarknet_maharashtra_onion_20261224.json,Pimpalgaon,True,372,25.1,False,False,False,False,False,False,False,True,True
+Maharashtra,Pune,Pune(Manjri),Onion,Local,Local,2026-12-24,1500,2500,2000,agmarknet_maharashtra_onion_20261224.json,Pune,True,1000,50.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Pune,Pune(Manjri),Onion Green,Other,Local,2026-12-24,5,13,10,agmarknet_maharashtra_onion_20261224.json,Pune,True,8,80.0,False,False,False,False,False,True,True,False,False
+Maharashtra,Pune,Pune(Moshi),Onion,Local,Local,2026-12-24,500,3000,1750,agmarknet_maharashtra_onion_20261224.json,Pune,True,2500,142.9,False,False,False,True,False,False,False,False,False
+Maharashtra,Pune,Pune(Moshi),Onion Green,Other,Local,2026-12-24,10,15,13,agmarknet_maharashtra_onion_20261224.json,Pune,True,5,38.5,False,False,False,False,False,True,True,False,False
+Maharashtra,Pune,Pune(Pimpri),Onion,Local,Local,2026-12-24,1200,2500,1850,agmarknet_maharashtra_onion_20261224.json,Pune,True,1300,70.3,False,False,False,False,False,False,False,True,True
+Maharashtra,Ahilyanagar,Rahuri(Vambori),Onion,Red,Local,2026-12-24,200,2300,1500,agmarknet_maharashtra_onion_20261224.json,,False,2100,140.0,False,False,False,True,False,False,False,False,False
+Maharashtra,Sangli,"Sangli(Phale, Bhajipala Market)",Onion,Local,Local,2026-12-24,1000,2300,1650,agmarknet_maharashtra_onion_20261224.json,,False,1300,78.8,False,False,False,False,False,False,False,True,True

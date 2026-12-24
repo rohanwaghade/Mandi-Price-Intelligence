@@ -1,0 +1,84 @@
+State,District,Market,Commodity,Variety,Grade,Arrival_Date,Min_Price,Max_Price,Modal_Price,source_file,focus_mandi,is_focus_mandi,price_range,spread_pct_of_modal,flag_missing_price,flag_bad_date,flag_modal_outside_range,flag_wide_range,flag_duplicate_key,flag_unit_suspect,flag_non_hero_variety,is_hero_clean,is_clean
+Maharashtra,Washim,AGRICALTUR PRODUCE MARKET COMMITEE SUB YARD ANSING,Soybean,Yellow,FAQ,2026-12-24,7050,7350,7150,agmarknet_maharashtra_soybean_20261224.json,,False,300,4.2,False,False,False,False,False,False,False,True,True
+Maharashtra,Latur,APMC Ahmedpur,Soybean,Yellow,FAQ,2026-12-24,7200,7485,7422,agmarknet_maharashtra_soybean_20261224.json,,False,285,3.8,False,False,False,False,False,False,False,True,True
+Maharashtra,Akola,APMC Akola,Soybean,Yellow,FAQ,2026-12-24,6325,7330,7255,agmarknet_maharashtra_soybean_20261224.json,,False,1005,13.9,False,False,False,False,False,False,False,True,True
+Maharashtra,Jalgaon,APMC Amalner,Soybean,Other,Local,2026-12-24,6500,6900,6900,agmarknet_maharashtra_soybean_20261224.json,,False,400,5.8,False,False,False,False,False,False,False,True,True
+Maharashtra,Amarawati,APMC Amarawati,Soybean,Other,Local,2026-12-24,6800,7302,7051,agmarknet_maharashtra_soybean_20261224.json,,False,502,7.1,False,False,False,False,False,False,False,True,True
+Maharashtra,Jalna,APMC Ambad (Vadigodri),Soybean,Other,Local,2026-12-24,6601,7231,6801,agmarknet_maharashtra_soybean_20261224.json,,False,630,9.3,False,False,False,False,False,False,False,True,True
+Maharashtra,Beed,APMC Ambejogai,Soybean,Yellow,FAQ,2026-12-24,7350,7391,7350,agmarknet_maharashtra_soybean_20261224.json,,False,41,0.6,False,False,False,False,False,False,False,True,True
+Maharashtra,Wardha,APMC Ashti,Soybean,Yellow,FAQ,2026-12-24,7285,7285,7285,agmarknet_maharashtra_soybean_20261224.json,,False,0,0.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Latur,APMC Aurad Shahajani,Soybean,Yellow,FAQ,2026-12-24,7351,7451,7401,agmarknet_maharashtra_soybean_20261224.json,,False,100,1.4,False,False,False,False,False,False,False,True,True
+Maharashtra,Solapur,APMC Barshi,Soybean,Other,Local,2026-12-24,7350,7400,7350,agmarknet_maharashtra_soybean_20261224.json,,False,50,0.7,False,False,False,False,False,False,False,True,True
+Maharashtra,Nanded,APMC Bhokar,Soybean,Yellow,FAQ,2026-12-24,7155,7382,7268,agmarknet_maharashtra_soybean_20261224.json,,False,227,3.1,False,False,False,False,False,False,False,True,True
+Maharashtra,Latur,APMC Chakur,Soybean,Yellow,FAQ,2026-12-24,7300,7360,7342,agmarknet_maharashtra_soybean_20261224.json,,False,60,0.8,False,False,False,False,False,False,False,True,True
+Maharashtra,Chandrapur,APMC Chandrapur,Soybean,Other,Local,2026-12-24,7000,7140,7100,agmarknet_maharashtra_soybean_20261224.json,,False,140,2.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Buldhana,APMC Chikali,Soybean,Yellow,FAQ,2026-12-24,6500,7621,7060,agmarknet_maharashtra_soybean_20261224.json,,False,1121,15.9,False,False,False,False,False,False,False,True,True
+Maharashtra,Jalgaon,APMC Chopda,Soybean,Other,Local,2026-12-24,7051,7051,7051,agmarknet_maharashtra_soybean_20261224.json,,False,0,0.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Latur,APMC Devani,Soybean,Yellow,FAQ,2026-12-24,7440,7492,7466,agmarknet_maharashtra_soybean_20261224.json,,False,52,0.7,False,False,False,False,False,False,False,True,True
+Maharashtra,Yavatmal,APMC Digras,Soybean,Yellow,FAQ,2026-12-24,7045,7475,7395,agmarknet_maharashtra_soybean_20261224.json,,False,430,5.8,False,False,False,False,False,False,False,True,True
+Maharashtra,Chattrapati Sambhajinagar,APMC Gangapur,Soybean,Yellow,FAQ,2026-12-24,7071,7185,7141,agmarknet_maharashtra_soybean_20261224.json,,False,114,1.6,False,False,False,False,False,False,False,True,True
+Maharashtra,Jalna,APMC Ghansawangi,Soybean,Yellow,FAQ,2026-12-24,7000,7500,7300,agmarknet_maharashtra_soybean_20261224.json,,False,500,6.8,False,False,False,False,False,False,False,True,True
+Maharashtra,Yavatmal,APMC Ghatanji,Soybean,Yellow,FAQ,2026-12-24,7100,7330,7250,agmarknet_maharashtra_soybean_20261224.json,,False,230,3.2,False,False,False,False,False,False,False,True,True
+Maharashtra,Wardha,APMC Hinganghat,Soybean,Yellow,FAQ,2026-12-24,6450,7460,6900,agmarknet_maharashtra_soybean_20261224.json,,False,1010,14.6,False,False,False,False,False,False,False,True,True
+Maharashtra,Hingoli,APMC Hingoli,Soybean,Other,Local,2026-12-24,6745,7300,7022,agmarknet_maharashtra_soybean_20261224.json,,False,555,7.9,False,False,False,False,False,False,False,True,True
+Maharashtra,Jalna,APMC Jalana,Soybean,Yellow,FAQ,2026-12-24,6700,7500,7300,agmarknet_maharashtra_soybean_20261224.json,,False,800,11.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Jalgaon,APMC Jalgaon,Soybean,Other,Local,2026-12-24,6850,7195,7000,agmarknet_maharashtra_soybean_20261224.json,,False,345,4.9,False,False,False,False,False,False,False,True,True
+Maharashtra,Ahilyanagar,APMC Jamkhed,Soybean,Yellow,FAQ,2026-12-24,6700,7300,7000,agmarknet_maharashtra_soybean_20261224.json,,False,600,8.6,False,False,False,False,False,False,False,True,True
+Maharashtra,Parbhani,APMC Jintur,Soybean,Yellow,FAQ,2026-12-24,7300,7455,7350,agmarknet_maharashtra_soybean_20261224.json,,False,155,2.1,False,False,False,False,False,False,False,True,True
+Maharashtra,Washim,APMC Karanja,Soybean,Other,Local,2026-12-24,6990,7400,7280,agmarknet_maharashtra_soybean_20261224.json,,False,410,5.6,False,False,False,False,False,False,False,True,True
+Maharashtra,Nagpur,APMC Katol,Soybean,Yellow,FAQ,2026-12-24,7000,7376,7100,agmarknet_maharashtra_soybean_20261224.json,,False,376,5.3,False,False,False,False,False,False,False,True,True
+Maharashtra,Buldhana,APMC Khamgaon,Soybean,Yellow,FAQ,2026-12-24,6600,7400,7000,agmarknet_maharashtra_soybean_20261224.json,,False,800,11.4,False,False,False,False,False,False,False,True,True
+Maharashtra,Nanded,APMC Kinwat,Soybean,Yellow,FAQ,2026-12-24,7020,7280,7160,agmarknet_maharashtra_soybean_20261224.json,,False,260,3.6,False,False,False,False,False,False,False,True,True
+Maharashtra,Ahilyanagar,APMC Kopargaon,Soybean,Other,Local,2026-12-24,6700,7272,7111,agmarknet_maharashtra_soybean_20261224.json,Kopargaon,True,572,8.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Latur,APMC Latur,Soybean,Yellow,FAQ,2026-12-24,7281,7480,7400,agmarknet_maharashtra_soybean_20261224.json,,False,199,2.7,False,False,False,False,False,False,False,True,True
+Maharashtra,Nanded,APMC Loha,Soybean,Other,Local,2026-12-24,7400,7521,7501,agmarknet_maharashtra_soybean_20261224.json,,False,121,1.6,False,False,False,False,False,False,False,True,True
+Maharashtra,Yavatmal,APMC Mahagaon,Soybean,Other,Local,2026-12-24,7000,7500,7200,agmarknet_maharashtra_soybean_20261224.json,,False,500,6.9,False,False,False,False,False,False,False,True,True
+Maharashtra,Nashik,APMC Malegaon,Soybean,Yellow,FAQ,2026-12-24,6400,6903,6701,agmarknet_maharashtra_soybean_20261224.json,,False,503,7.5,False,False,False,False,False,False,False,True,True
+Maharashtra,Washim,APMC Malegaon(Washim),Soybean,Other,FAQ,2026-12-24,6800,7600,7450,agmarknet_maharashtra_soybean_20261224.json,,False,800,10.7,False,False,False,False,False,False,False,True,True
+Maharashtra,Buldhana,APMC Malkapur,Soybean,Yellow,FAQ,2026-12-24,6000,7390,7270,agmarknet_maharashtra_soybean_20261224.json,,False,1390,19.1,False,False,False,False,False,False,False,True,True
+Maharashtra,Washim,APMC Mangrulpeer,Soybean,Yellow,FAQ,2026-12-24,6500,7570,7125,agmarknet_maharashtra_soybean_20261224.json,,False,1070,15.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Washim,APMC Manora,Soybean,Other,FAQ,2026-12-24,6999,7391,7195,agmarknet_maharashtra_soybean_20261224.json,,False,392,5.4,False,False,False,False,False,False,False,True,True
+Maharashtra,Buldhana,APMC Mehekar,Soybean,Other,Local,2026-12-24,6800,7455,7300,agmarknet_maharashtra_soybean_20261224.json,,False,655,9.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Amarawati,APMC Morshi,Soybean,Other,Local,2026-12-24,7000,7285,7143,agmarknet_maharashtra_soybean_20261224.json,,False,285,4.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Akola,APMC Murtizapur,Soybean,Yellow,FAQ,2026-12-24,6800,7435,7120,agmarknet_maharashtra_soybean_20261224.json,,False,635,8.9,False,False,False,False,False,False,False,True,True
+Maharashtra,Dharashiv,APMC Murum,Soybean,Yellow,FAQ,2026-12-24,6890,7200,7100,agmarknet_maharashtra_soybean_20261224.json,,False,310,4.4,False,False,False,False,False,False,False,True,True
+Maharashtra,Nagpur,APMC Nagpur,Soybean,Other,Local,2026-12-24,7000,7350,7262,agmarknet_maharashtra_soybean_20261224.json,,False,350,4.8,False,False,False,False,False,False,False,True,True
+Maharashtra,Nanded,APMC Naigaon,Soybean,Yellow,FAQ,2026-12-24,7050,7500,7200,agmarknet_maharashtra_soybean_20261224.json,,False,450,6.2,False,False,False,False,False,False,False,True,True
+Maharashtra,Amarawati,APMC Nandgaon Khandeshwar,Soybean,Yellow,FAQ,2026-12-24,7050,7300,7250,agmarknet_maharashtra_soybean_20261224.json,,False,250,3.4,False,False,False,False,False,False,False,True,True
+Maharashtra,Jalgaon,APMC Pachora,Soybean,Other,Local,2026-12-24,6900,7158,7000,agmarknet_maharashtra_soybean_20261224.json,,False,258,3.7,False,False,False,False,False,False,False,True,True
+Maharashtra,Chattrapati Sambhajinagar,APMC Paithan,Soybean,Yellow,FAQ,2026-12-24,7000,7000,7000,agmarknet_maharashtra_soybean_20261224.json,,False,0,0.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Parbhani,APMC Pathari,Soybean,Yellow,FAQ,2026-12-24,6900,7400,7200,agmarknet_maharashtra_soybean_20261224.json,,False,500,6.9,False,False,False,False,False,False,False,True,True
+Maharashtra,Wardha,APMC Pulgaon,Soybean,Yellow,FAQ,2026-12-24,6600,7465,7380,agmarknet_maharashtra_soybean_20261224.json,,False,865,11.7,False,False,False,False,False,False,False,True,True
+Maharashtra,Chandrapur,APMC Rajura,Soybean,Yellow,FAQ,2026-12-24,7245,7245,7245,agmarknet_maharashtra_soybean_20261224.json,,False,0,0.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Nagpur,APMC Savner,Soybean,Yellow,FAQ,2026-12-24,7025,7350,7225,agmarknet_maharashtra_soybean_20261224.json,,False,325,4.5,False,False,False,False,False,False,False,True,True
+Maharashtra,Hingoli,APMC Sengoan,Soybean,Yellow,FAQ,2026-12-24,7100,7400,7300,agmarknet_maharashtra_soybean_20261224.json,,False,300,4.1,False,False,False,False,False,False,False,True,True
+Maharashtra,Buldhana,APMC Shegaon,Soybean,Yellow,FAQ,2026-12-24,6400,7350,7060,agmarknet_maharashtra_soybean_20261224.json,,False,950,13.5,False,False,False,False,False,False,False,True,True
+Maharashtra,Pune,APMC Shirur,Soybean,Other,Local,2026-12-24,6900,7200,7150,agmarknet_maharashtra_soybean_20261224.json,,False,300,4.2,False,False,False,False,False,False,False,True,True
+Maharashtra,Chattrapati Sambhajinagar,APMC Sillod,Soybean,Other,Local,2026-12-24,7100,7300,7200,agmarknet_maharashtra_soybean_20261224.json,,False,200,2.8,False,False,False,False,False,False,False,True,True
+Maharashtra,Buldhana,APMC Sindkhed Raja,Soybean,Yellow,FAQ,2026-12-24,6800,7350,7200,agmarknet_maharashtra_soybean_20261224.json,,False,550,7.6,False,False,False,False,False,False,False,True,True
+Maharashtra,Nashik,APMC Sinner,Soybean,Other,Local,2026-12-24,6500,7300,7280,agmarknet_maharashtra_soybean_20261224.json,,False,800,11.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Solapur,APMC Solapur,Soybean,Other,Local,2026-12-24,7075,7350,7140,agmarknet_maharashtra_soybean_20261224.json,Solapur,True,275,3.9,False,False,False,False,False,False,False,True,True
+Maharashtra,Akola,APMC Telhara,Soybean,Yellow,FAQ,2026-12-24,6900,7300,7220,agmarknet_maharashtra_soybean_20261224.json,,False,400,5.5,False,False,False,False,False,False,False,True,True
+Maharashtra,Dharashiv,APMC Tuljapur,Soybean,Other,Local,2026-12-24,7000,7355,7300,agmarknet_maharashtra_soybean_20261224.json,,False,355,4.9,False,False,False,False,False,False,False,True,True
+Maharashtra,Latur,APMC Udgir,Soybean,Other,Local,2026-12-24,7390,7452,7421,agmarknet_maharashtra_soybean_20261224.json,,False,62,0.8,False,False,False,False,False,False,False,True,True
+Maharashtra,Nagpur,APMC Umared,Soybean,Yellow,FAQ,2026-12-24,6800,7380,7150,agmarknet_maharashtra_soybean_20261224.json,,False,580,8.1,False,False,False,False,False,False,False,True,True
+Maharashtra,Yavatmal,APMC Umarkhed,Soybean,Yellow,FAQ,2026-12-24,6900,7100,7000,agmarknet_maharashtra_soybean_20261224.json,,False,200,2.9,False,False,False,False,False,False,False,True,True
+Maharashtra,Chattrapati Sambhajinagar,APMC Vaijpur,Soybean,Other,Local,2026-12-24,6705,7095,7000,agmarknet_maharashtra_soybean_20261224.json,,False,390,5.6,False,False,False,False,False,False,False,True,True
+Maharashtra,Yavatmal,APMC Vani,Soybean,Yellow,FAQ,2026-12-24,7300,7360,7320,agmarknet_maharashtra_soybean_20261224.json,,False,60,0.8,False,False,False,False,False,False,False,True,True
+Maharashtra,Yavatmal,APMC Yavatmal,Soybean,Yellow,FAQ,2026-12-24,6900,7380,7140,agmarknet_maharashtra_soybean_20261224.json,,False,480,6.7,False,False,False,False,False,False,False,True,True
+Maharashtra,Washim,Agriculture Produce Market Committee Washim,Soybean,Yellow,FAQ,2026-12-24,7000,7800,7200,agmarknet_maharashtra_soybean_20261224.json,,False,800,11.1,False,False,False,False,False,False,False,True,True
+Maharashtra,Wardha,Ashti(Karanja),Soybean,Yellow,FAQ,2026-12-24,7100,7350,7200,agmarknet_maharashtra_soybean_20261224.json,,False,250,3.5,False,False,False,False,False,False,False,True,True
+Maharashtra,Buldhana,Buldhana(Dhad),Soybean,Yellow,FAQ,2026-12-24,7000,7450,7250,agmarknet_maharashtra_soybean_20261224.json,,False,450,6.2,False,False,False,False,False,False,False,True,True
+Maharashtra,Hingoli,Hingoli(Kanegoan Naka),Soybean,Yellow,FAQ,2026-12-24,7200,7500,7350,agmarknet_maharashtra_soybean_20261224.json,,False,300,4.1,False,False,False,False,False,False,False,True,True
+Maharashtra,Yavatmal,KISAN MARKET YARD,Soybean,Other,Local,2026-12-24,7200,7400,7375,agmarknet_maharashtra_soybean_20261224.json,,False,200,2.7,False,False,False,False,False,False,False,True,True
+Maharashtra,Nashik,Lasalgaon(Niphad),Soybean,Other,Local,2026-12-24,5701,7381,7331,agmarknet_maharashtra_soybean_20261224.json,Lasalgaon,True,1680,22.9,False,False,False,False,False,False,False,True,True
+Maharashtra,Nashik,Lasalgaon(Vinchur),Soybean,Other,Local,2026-12-24,5000,7488,7400,agmarknet_maharashtra_soybean_20261224.json,Lasalgaon,True,2488,33.6,False,False,False,False,False,False,False,True,True
+Maharashtra,Buldhana,"Maharaja Agresen Pvt Krushi Utappan Bazar Samati, Dist Buldhana",Soybean,Other,Local,2026-12-24,7000,7400,7080,agmarknet_maharashtra_soybean_20261224.json,,False,400,5.6,False,False,False,False,False,False,False,True,True
+Maharashtra,Yavatmal,"Mahavira Agricare Pvt Ltd, Lalguda, Wani, Dist Yevatmal",Soybean,Yellow,Local,2026-12-24,7265,7340,7320,agmarknet_maharashtra_soybean_20261224.json,,False,75,1.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Yavatmal,"Mahesh Krushi Utpanna Bazar, Digras, Dist Yeotmal",Soybean,Other,Local,2026-12-24,7100,7375,7241,agmarknet_maharashtra_soybean_20261224.json,,False,275,3.8,False,False,False,False,False,False,False,True,True
+Maharashtra,Nanded,Naigaon(Kuntur),Soybean,Yellow,FAQ,2026-12-24,7000,7400,7200,agmarknet_maharashtra_soybean_20261224.json,,False,400,5.6,False,False,False,False,False,False,False,True,True
+Maharashtra,Ahilyanagar,Rahuri(Vambori),Soybean,Other,Local,2026-12-24,7200,7212,7203,agmarknet_maharashtra_soybean_20261224.json,,False,12,0.2,False,False,False,False,False,False,False,True,True
+Maharashtra,Yavatmal,"Shekari Krushi Khajgi Bazar, Arni, Dist Yavatmal",Soybean,Yellow,Local,2026-12-24,7000,7381,7200,agmarknet_maharashtra_soybean_20261224.json,,False,381,5.3,False,False,False,False,False,False,False,True,True
+Maharashtra,Nashik,Shivsiddha Govind Producer Company Ltd Sanchalit Khajgi Krushi Utpann Bajar Samati-Abhona-Kalwan,Soybean,Other,Local,2026-12-24,7200,7250,7225,agmarknet_maharashtra_soybean_20261224.json,,False,50,0.7,False,False,False,False,False,False,False,True,True
+Maharashtra,Wardha,Sindi (Selu),Soybean,Yellow,FAQ,2026-12-24,7250,7400,7325,agmarknet_maharashtra_soybean_20261224.json,,False,150,2.0,False,False,False,False,False,False,False,True,True
+Maharashtra,Yavatmal,Umarked(Danki),Soybean,Yellow,FAQ,2026-12-24,6900,7100,7000,agmarknet_maharashtra_soybean_20261224.json,,False,200,2.9,False,False,False,False,False,False,False,True,True

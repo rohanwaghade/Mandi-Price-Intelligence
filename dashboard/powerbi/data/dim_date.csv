@@ -1,3 +1,4 @@
 date_key,day,month,month_name,year,week_of_year,day_of_week,is_weekend
 2026-12-20,20,12,December,2026,51,6,1
 2026-12-22,22,12,December,2026,51,1,0
+2026-12-24,24,12,December,2026,51,3,0
