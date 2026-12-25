@@ -1,4 +1,4 @@
-"""SQL analytics v2 (Day 5: MSP benchmark, focus table, varieties) against local star schema (SQLite mirror of PostgreSQL).
+"""SQL analytics v3 (Day 6: price history + reporting reliability; Day 5: MSP benchmark, focus table, varieties) against local star schema (SQLite mirror of PostgreSQL).
 
 Outputs dashboard/dashboard_data.json + docs/day3_analytics.md.
 Headline figures use the LATEST pull date only; the previous pull date is
@@ -10,6 +10,7 @@ labelled needs-more-pulls until enough pull days accumulate.
 import sqlite3, json, statistics, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from benchmarks import premium_over_msp
+from history import price_history, reporting_reliability
 
 root = pathlib.Path(__file__).resolve().parent.parent
 con = sqlite3.connect(root / 'data/mandi.db')
@@ -131,6 +132,11 @@ focus_all = ['Lasalgaon', 'Pimpalgaon', 'Nashik', 'Ahilyanagar',
 reported = sorted({r['focus_mandi'] for r in onion + tomato + soy if r['focus_mandi']})
 pune = [r for r in onion if r['focus_mandi'] == 'Pune']
 
+rows_by_date = {
+    d: {c: rows_for(c, d) for c in ('Onion', 'Tomato', 'Soybean')}
+    for d in dates
+}
+
 data = {
     'as_of': latest_date,
     'previous_pull_date': previous_date,
@@ -168,6 +174,8 @@ data = {
         'tomato': compare(tomato, prev_tomato),
         'soybean': compare(soy, rows_for('Soybean', previous_date)),
     } if previous_date else None,
+    'price_history': price_history(rows_by_date),
+    'reporting_reliability': reporting_reliability(rows_by_date),
     'momentum_volatility': (
         'needs more pulls — only %d pull day(s) so far; no trend claimed' % len(dates)
         if len(dates) < 5 else
@@ -193,7 +201,7 @@ def commodity_line(name, summary):
 
 
 lines = [
-    f"# Analytics v2 — {latest_date}",
+    f"# Analytics v3 — {latest_date}",
     "",
     "Hero-clean only (Onion Green / unit-suspect excluded). Headline figures are "
     "latest pull date only; coverage stated beside every figure.",
@@ -252,6 +260,22 @@ if data['previous_comparison']:
         else:
             lines.append(f"- {name.capitalize()}: no comparison — missing on one of the two dates.")
 
+lines += ["", "## Price history (hero-clean median modal Rs/quintal; descriptive only, no trend claimed)", "",
+          "| Pull date | Onion | Tomato | Soybean |", "|---|---:|---:|---:|"]
+for i, d in enumerate(dates):
+    cells = []
+    for c in ('onion', 'tomato', 'soybean'):
+        pt = data['price_history'][c][i]
+        cells.append(f"{pt['median_modal']:,.0f} ({pt['markets']} mkt)"
+                     if pt['median_modal'] is not None else "— (no data)")
+    lines.append(f"| {d} | {' | '.join(cells)} |")
+lines += ["", "## Focus-mandi reporting reliability", "",
+          "| Focus mandi | Days reported | Onion | Tomato | Soybean |",
+          "|---|---:|---:|---:|---:|"]
+for r in data['reporting_reliability']:
+    lines.append(f"| {r['focus_mandi']} | {r['days_reported']}/{r['pull_days']} "
+                 f"({r['reliability_pct']:.0f}%) | {r['onion_days']} | "
+                 f"{r['tomato_days']} | {r['soybean_days']} |")
 lines.append(f"- Momentum/volatility: {data['momentum_volatility']}.")
 md = "\n".join(lines) + "\n"
 (root / 'docs/day3_analytics.md').write_text(md)

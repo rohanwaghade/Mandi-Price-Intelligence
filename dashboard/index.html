@@ -5,6 +5,8 @@
 <div class="card" style="margin-top:16px"><div class="k">Onion — best-paying markets (hero-clean)</div><table id="t"></table></div>
 <div class="card" style="margin-top:16px"><div class="k">Focus mandi table — median modal ₹/quintal (markets)</div><table id="focus"></table></div>
 <div class="card" style="margin-top:16px"><div class="k">Variety comparison — varieties never merged</div><table id="variety"></table></div>
+<div class="card" style="margin-top:16px"><div class="k">Price history — median modal ₹/quintal (markets) · descriptive only, no trend claimed</div><table id="history"></table></div>
+<div class="card" style="margin-top:16px"><div class="k">Focus-mandi reporting reliability</div><table id="reliability"></table></div>
 <div class="card" style="margin-top:16px"><div class="k">Coverage & honesty notes</div><p class="n" id="notes"></p></div>
 <script>
 fetch('dashboard_data.json').then(r=>r.json()).then(d=>{
@@ -35,6 +37,11 @@ fetch('dashboard_data.json').then(r=>r.json()).then(d=>{
   d.focus_mandi_table.map(e=>`<tr><td>${e.focus_mandi}</td><td>${cell(e.onion)}</td><td>${cell(e.tomato)}</td><td>${cell(e.soybean)}</td></tr>`).join('');
  document.getElementById('variety').innerHTML='<tr><th>Crop / variety</th><th>Median ₹/q</th><th>Markets</th><th>Range ₹/q</th></tr>'+
   ['onion','soybean'].flatMap(c=>d.variety_comparison[c].map(v=>`<tr><td>${c} / ${v.variety}</td><td>₹${v.median_modal.toLocaleString('en-IN')}</td><td>${v.markets}</td><td>₹${v.min_modal.toLocaleString('en-IN')}–₹${v.max_modal.toLocaleString('en-IN')}</td></tr>`)).join('');
+ const hcell=pt=>pt.median_modal!=null?'₹'+pt.median_modal.toLocaleString('en-IN')+' ('+pt.markets+')':'— (no data)';
+ document.getElementById('history').innerHTML='<tr><th>Pull date</th><th>Onion</th><th>Tomato</th><th>Soybean</th></tr>'+
+  d.price_history.onion.map((pt,i)=>`<tr><td>${pt.date}</td><td>${hcell(pt)}</td><td>${hcell(d.price_history.tomato[i])}</td><td>${hcell(d.price_history.soybean[i])}</td></tr>`).join('');
+ document.getElementById('reliability').innerHTML='<tr><th>Focus mandi</th><th>Days reported</th><th>Onion</th><th>Tomato</th><th>Soybean</th></tr>'+
+  d.reporting_reliability.map(r=>`<tr><td>${r.focus_mandi}</td><td>${r.days_reported}/${r.pull_days} (${r.reliability_pct.toFixed(0)}%)</td><td>${r.onion_days}</td><td>${r.tomato_days}</td><td>${r.soybean_days}</td></tr>`).join('');
  document.getElementById('notes').textContent='Focus mandis reported: '+d.focus_coverage.reported.join(', ')+' ('+d.focus_coverage.reported.length+'/'+d.focus_coverage.of+'). Missing: '+d.focus_coverage.missing.join(', ')+'. '+(msp&&msp.rows?'MSP source: '+msp.source+', '+msp.season+'. '+msp.caveat+' ':'')+'Momentum/volatility: '+d.momentum_volatility+'.';
 });
 </script></body></html>

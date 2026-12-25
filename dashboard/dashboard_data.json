@@ -2319,5 +2319,141 @@
       ]
     }
   },
+  "price_history": {
+    "onion": [
+      {
+        "date": "2026-12-20",
+        "median_modal": 2200.0,
+        "markets": 9,
+        "rows": 9
+      },
+      {
+        "date": "2026-12-22",
+        "median_modal": 1800.0,
+        "markets": 25,
+        "rows": 26
+      },
+      {
+        "date": "2026-12-24",
+        "median_modal": 1650.0,
+        "markets": 24,
+        "rows": 28
+      }
+    ],
+    "tomato": [
+      {
+        "date": "2026-12-20",
+        "median_modal": 1200.0,
+        "markets": 14,
+        "rows": 14
+      },
+      {
+        "date": "2026-12-22",
+        "median_modal": 1250.0,
+        "markets": 24,
+        "rows": 25
+      },
+      {
+        "date": "2026-12-24",
+        "median_modal": 1100.0,
+        "markets": 25,
+        "rows": 26
+      }
+    ],
+    "soybean": [
+      {
+        "date": "2026-12-20",
+        "median_modal": null,
+        "markets": 0,
+        "rows": 0
+      },
+      {
+        "date": "2026-12-22",
+        "median_modal": 7250.0,
+        "markets": 84,
+        "rows": 87
+      },
+      {
+        "date": "2026-12-24",
+        "median_modal": 7200.0,
+        "markets": 83,
+        "rows": 83
+      }
+    ]
+  },
+  "reporting_reliability": [
+    {
+      "focus_mandi": "Pune",
+      "pull_days": 3,
+      "onion_days": 3,
+      "tomato_days": 3,
+      "soybean_days": 0,
+      "days_reported": 3,
+      "reliability_pct": 100.0
+    },
+    {
+      "focus_mandi": "Kopargaon",
+      "pull_days": 3,
+      "onion_days": 1,
+      "tomato_days": 0,
+      "soybean_days": 2,
+      "days_reported": 2,
+      "reliability_pct": 66.7
+    },
+    {
+      "focus_mandi": "Lasalgaon",
+      "pull_days": 3,
+      "onion_days": 2,
+      "tomato_days": 0,
+      "soybean_days": 2,
+      "days_reported": 2,
+      "reliability_pct": 66.7
+    },
+    {
+      "focus_mandi": "Mumbai",
+      "pull_days": 3,
+      "onion_days": 2,
+      "tomato_days": 2,
+      "soybean_days": 0,
+      "days_reported": 2,
+      "reliability_pct": 66.7
+    },
+    {
+      "focus_mandi": "Nashik",
+      "pull_days": 3,
+      "onion_days": 2,
+      "tomato_days": 0,
+      "soybean_days": 0,
+      "days_reported": 2,
+      "reliability_pct": 66.7
+    },
+    {
+      "focus_mandi": "Pimpalgaon",
+      "pull_days": 3,
+      "onion_days": 2,
+      "tomato_days": 0,
+      "soybean_days": 0,
+      "days_reported": 2,
+      "reliability_pct": 66.7
+    },
+    {
+      "focus_mandi": "Solapur",
+      "pull_days": 3,
+      "onion_days": 0,
+      "tomato_days": 0,
+      "soybean_days": 2,
+      "days_reported": 2,
+      "reliability_pct": 66.7
+    },
+    {
+      "focus_mandi": "Ahilyanagar",
+      "pull_days": 3,
+      "onion_days": 0,
+      "tomato_days": 0,
+      "soybean_days": 0,
+      "days_reported": 0,
+      "reliability_pct": 0.0
+    }
+  ],
   "momentum_volatility": "needs more pulls \u2014 only 3 pull day(s) so far; no trend claimed"
 }

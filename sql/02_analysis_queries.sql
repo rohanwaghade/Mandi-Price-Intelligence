@@ -116,3 +116,17 @@ FROM vw_clean_prices, latest
 WHERE commodity IN ('Onion', 'Soybean') AND date_key = latest.d
 GROUP BY commodity, variety
 ORDER BY commodity, median_modal DESC;
+
+-- 9. Price history per pull date (descriptive only; coverage beside median)
+SELECT date_key, commodity, COUNT(DISTINCT market_name) AS markets,
+       COUNT(*) AS rows_reporting
+FROM vw_clean_prices
+GROUP BY date_key, commodity
+ORDER BY date_key, commodity;
+
+-- 10. Focus-mandi reporting reliability (distinct pull days reported)
+SELECT focus_mandi, commodity, COUNT(DISTINCT date_key) AS days_reported
+FROM vw_clean_prices
+WHERE focus_mandi IS NOT NULL
+GROUP BY focus_mandi, commodity
+ORDER BY focus_mandi, commodity;

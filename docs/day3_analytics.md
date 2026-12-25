@@ -1,4 +1,4 @@
-# Analytics v2 — 2026-12-24
+# Analytics v3 — 2026-12-24
 
 Hero-clean only (Onion Green / unit-suspect excluded). Headline figures are latest pull date only; coverage stated beside every figure.
 
@@ -40,4 +40,25 @@ Hero-clean only (Onion Green / unit-suspect excluded). Headline figures are late
 - Onion median Rs 1,800 (25 markets) -> Rs 1,650 (24 markets), change Rs -150 (-8.3%). Like-for-like on 18 matched market(s): median change Rs -175.
 - Tomato median Rs 1,250 (24 markets) -> Rs 1,100 (25 markets), change Rs -150 (-12.0%). Like-for-like on 18 matched market(s): median change Rs 0.
 - Soybean median Rs 7,250 (84 markets) -> Rs 7,200 (83 markets), change Rs -50 (-0.7%). Like-for-like on 59 matched market(s): median change Rs -5.
+
+## Price history (hero-clean median modal Rs/quintal; descriptive only, no trend claimed)
+
+| Pull date | Onion | Tomato | Soybean |
+|---|---:|---:|---:|
+| 2026-12-20 | 2,200 (9 mkt) | 1,200 (14 mkt) | — (no data) |
+| 2026-12-22 | 1,800 (25 mkt) | 1,250 (24 mkt) | 7,250 (84 mkt) |
+| 2026-12-24 | 1,650 (24 mkt) | 1,100 (25 mkt) | 7,200 (83 mkt) |
+
+## Focus-mandi reporting reliability
+
+| Focus mandi | Days reported | Onion | Tomato | Soybean |
+|---|---:|---:|---:|---:|
+| Pune | 3/3 (100%) | 3 | 3 | 0 |
+| Kopargaon | 2/3 (67%) | 1 | 0 | 2 |
+| Lasalgaon | 2/3 (67%) | 2 | 0 | 2 |
+| Mumbai | 2/3 (67%) | 2 | 2 | 0 |
+| Nashik | 2/3 (67%) | 2 | 0 | 0 |
+| Pimpalgaon | 2/3 (67%) | 2 | 0 | 0 |
+| Solapur | 2/3 (67%) | 0 | 0 | 2 |
+| Ahilyanagar | 0/3 (0%) | 0 | 0 | 0 |
 - Momentum/volatility: needs more pulls — only 3 pull day(s) so far; no trend claimed.
