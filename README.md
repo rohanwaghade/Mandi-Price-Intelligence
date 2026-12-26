@@ -2,6 +2,8 @@
 
 An end-to-end data analytics system that helps a Maharashtra farmer decide whether to **sell today, hold, or move produce to another mandi**, based on daily Agmarknet prices, price spreads, volatility, forecasts, and net realisation after transport and commission.
 
+> **Live dashboard:** https://rohanwaghade.github.io/Mandi-Price-Intelligence/ (auto-updates after every pull)
+>
 > Status: Pull #3 landed 24 Dec 2026 (evening); MSP benchmark, focus-mandi table and variety comparison refreshed on it. Findings below are only from data actually pulled and validated.
 
 ## Why this project
