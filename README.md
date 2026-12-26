@@ -59,6 +59,7 @@ PostgreSQL star schema (sql/)  fact_prices · dim_market · dim_commodity · dim
 - Days 3–4: SQL analytics, dashboard v1 (soybean + focus-coverage cards), Streamlit skeleton, cleaner regression tests
 - Day 5: soybean MSP benchmark, SQL analytics v2 (focus-mandi table, variety comparison), dashboard v2
 - Day 6: price-history table across pull days (descriptive only, gaps shown, no trend claimed), focus-mandi reporting-reliability score, dashboard v3, analytics v3, 18 tests
+- Day 7: net-realisation calculator (`etl/net_realisation.py`) — transport/commission/deduction-adjusted net price, MOVE/STAY verdict and break-even modal price, wired into the Streamlit app; 24 tests
 - Days 6–7: forecasting with honest baselines (once 5+ pull days exist)
 - Days 8–9: sell/hold/move decision engine
 - Days 10–12: Power BI dashboard + Streamlit app

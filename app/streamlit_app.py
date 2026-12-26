@@ -14,9 +14,13 @@ pulls of history exist.
 """
 
 import json
+import sys
 from pathlib import Path
 
 import streamlit as st
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "etl"))
+from net_realisation import break_even_modal, compare_markets, net_price
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_PATH = REPO_ROOT / "dashboard" / "dashboard_data.json"
@@ -106,6 +110,44 @@ def main() -> None:
         f"Best reported market is **{best['market_name']}** at "
         f"₹{best['modal_price']:,.0f}/q (**₹{best_value:,.0f}**, "
         f"₹{best_value - here_value:+,.0f} before transport/commission)."
+    )
+
+    st.subheader("Net realisation — does moving actually pay?")
+    st.caption(
+        "Cost defaults below are illustrative placeholders — replace them "
+        "with your own transport, commission and deduction figures."
+    )
+    other_market = st.selectbox(
+        "Compare with mandi",
+        [m for m in markets if m != market] or markets,
+    )
+    other_rows = [r for r in rows if r["market_name"] == other_market]
+    other = max(other_rows, key=lambda r: r["modal_price"])
+    transport = st.number_input(
+        "Transport to other mandi (₹/quintal)", min_value=0.0, value=150.0, step=10.0)
+    commission = st.number_input(
+        "Commission (%)", min_value=0.0, max_value=20.0, value=2.0, step=0.5)
+    deduction = st.number_input(
+        "Moisture/quality deduction at other mandi (%)",
+        min_value=0.0, max_value=50.0, value=0.0, step=0.5)
+    local_net = net_price(chosen["modal_price"], commission_pct=commission)
+    other_net = net_price(
+        other["modal_price"], transport_rs_per_quintal=transport,
+        commission_pct=commission, deduction_pct=deduction)
+    verdict = compare_markets(local_net, other_net, quantity_quintals=quantity)
+    needed = break_even_modal(
+        local_net["net_rs_per_quintal"], transport_rs_per_quintal=transport,
+        commission_pct=commission, deduction_pct=deduction)
+    ncol1, ncol2, ncol3 = st.columns(3)
+    ncol1.metric(f"{market} net", f"₹{local_net['net_rs_per_quintal']:,.0f}/q")
+    ncol2.metric(f"{other_market} net", f"₹{other_net['net_rs_per_quintal']:,.0f}/q",
+                 f"modal ₹{other['modal_price']:,.0f}/q")
+    ncol3.metric("Gain from moving", f"₹{verdict['gain_total_rs']:+,.0f}",
+                 f"{verdict['gain_rs_per_quintal']:+,.0f} ₹/q · {verdict['verdict']}")
+    st.write(
+        f"Break-even: **{other_market}** must pay at least "
+        f"**₹{needed:,.0f}/q** modal to match selling at {market} "
+        f"after these costs. It currently pays ₹{other['modal_price']:,.0f}/q."
     )
 
     st.subheader("Sell, Hold, or Move?")
