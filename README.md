@@ -4,7 +4,7 @@ An end-to-end data analytics system that helps a Maharashtra farmer decide wheth
 
 > **Live dashboard:** https://rohanwaghade.github.io/Mandi-Price-Intelligence/ (auto-updates after every pull)
 >
-> Status: Pull #3 landed 24 Dec 2026 (evening); MSP benchmark, focus-mandi table and variety comparison refreshed on it. Findings below are only from data actually pulled and validated.
+> Status: Pull #4 landed 26 Dec 2026 (evening); MSP benchmark, focus-mandi table, variety comparison, price history and reporting reliability refreshed on it. Findings below are only from data actually pulled and validated.
 
 ## Why this project
 
@@ -97,6 +97,15 @@ PostgreSQL star schema (sql/)  fact_prices · dim_market · dim_commodity · dim
 - **Soybean vs MSP:** the 24 Dec median ₹7,200/quintal sits **₹1,492 (+26.1%) above MSP** of ₹5,708/quintal (Soybean Yellow, Kharif Marketing Season 2026–27, CCEA/PIB, 13 May 2026), with 83/83 rows (100.0%) above the floor; focus mandis Lasalgaon +29.0% (2 markets), Solapur +25.1% (1 market), Kopargaon +24.6% (1 market). Modal price is not net realisation after moisture, transport and commission.
 - Data-quality flags on 24 Dec: onion 23 wide-range rows, 8 non-hero (Onion Green) rows, 4 duplicate-key rows and 3 unit-suspect rows; tomato 5 wide-range rows. Headline figures use hero-clean rows only.
 - Focus-mandi coverage (hero-clean, across onion/tomato/soybean): **7/8** — Kopargaon, Lasalgaon, Mumbai, Nashik, Pimpalgaon, Pune and Solapur reported; Ahilyanagar missing.
+
+**Fourth pull — 26 Dec 2026 (evening):** Onion 32 rows / 27 markets, Tomato 22 rows / 21 markets, Soybean 60 rows / 60 markets.
+
+- Hero-clean onion: **18 rows / 16 markets, median modal ₹1,675/quintal**, range ₹900 (APMC Dhule) – ₹3,000 (APMC Vaduj), a ₹2,100/quintal best–worst spread before transport/commission. Vs 24 Dec, the median moved ₹1,650/quintal (24 markets) → ₹1,675/quintal (16 markets), +₹25 (+1.5%); like-for-like across 14 matched markets, the median change was ₹0/quintal. With only 4 pull days, no trend is claimed.
+- Hero-clean tomato: **22 rows / 21 markets, median modal ₹1,250/quintal**, vs ₹1,100/quintal (25 markets) on 24 Dec, +₹150 (+13.6%); like-for-like across 17 matched markets, the median change was ₹0/quintal, so the headline move reflects which markets reported, not a matched-market rise.
+- Hero-clean soybean: **60 rows across 60 markets, median modal ₹7,250/quintal** (Yellow ₹7,265 across 36 markets; Other ₹7,250 across 24 markets), vs ₹7,200/quintal (83 markets) on 24 Dec, +₹50 (+0.7%); like-for-like across 42 matched markets, the median change was +₹50/quintal. No data-quality flags on the soybean or tomato rows.
+- **Soybean vs MSP:** the 26 Dec median ₹7,250/quintal sits **₹1,542 (+27.0%) above MSP** of ₹5,708/quintal (Soybean Yellow, Kharif Marketing Season 2026–27, CCEA/PIB, 13 May 2026), with 60/60 rows (100.0%) above the floor; Kopargaon, the only focus mandi with hero-clean soybean in this pull, was +26.9% (1 market). Modal price is not net realisation after moisture, transport and commission.
+- Data-quality flags on 26 Dec: onion 10 wide-range rows, 4 non-hero (Onion Green) rows and 1 unit-suspect row. Headline figures use hero-clean rows only.
+- Focus-mandi coverage (hero-clean, across onion/tomato/soybean): **5/8** — Kopargaon, Lasalgaon, Mumbai, Nashik and Pune reported; Pimpalgaon, Ahilyanagar and Solapur missing from hero-clean (Pimpalgaon and Solapur onion rows were present in the raw pull but wide-range flagged). Reporting reliability across 4 pull days: Pune 4/4; Kopargaon, Lasalgaon, Mumbai and Nashik 3/4; Pimpalgaon and Solapur 2/4; Ahilyanagar 0/4.
 
 ## Author
 
