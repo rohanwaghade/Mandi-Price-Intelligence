@@ -7,6 +7,7 @@
 <div class="card" style="margin-top:16px"><div class="k">Variety comparison — varieties never merged</div><table id="variety"></table></div>
 <div class="card" style="margin-top:16px"><div class="k">Price history — median modal ₹/quintal (markets) · descriptive only, no trend claimed</div><table id="history"></table></div>
 <div class="card" style="margin-top:16px"><div class="k">Focus-mandi reporting reliability</div><table id="reliability"></table></div>
+<div class="card" style="margin-top:16px"><div class="k">Momentum — matched-market (activates at 5+ pull days)</div><table id="momentum"></table></div>
 <div class="card" style="margin-top:16px"><div class="k">Coverage & honesty notes</div><p class="n" id="notes"></p></div>
 <script>
 fetch('dashboard_data.json').then(r=>r.json()).then(d=>{
@@ -42,6 +43,8 @@ fetch('dashboard_data.json').then(r=>r.json()).then(d=>{
   d.price_history.onion.map((pt,i)=>`<tr><td>${pt.date}</td><td>${hcell(pt)}</td><td>${hcell(d.price_history.tomato[i])}</td><td>${hcell(d.price_history.soybean[i])}</td></tr>`).join('');
  document.getElementById('reliability').innerHTML='<tr><th>Focus mandi</th><th>Days reported</th><th>Onion</th><th>Tomato</th><th>Soybean</th></tr>'+
   d.reporting_reliability.map(r=>`<tr><td>${r.focus_mandi}</td><td>${r.days_reported}/${r.pull_days} (${r.reliability_pct.toFixed(0)}%)</td><td>${r.onion_days}</td><td>${r.tomato_days}</td><td>${r.soybean_days}</td></tr>`).join('');
+ document.getElementById('momentum').innerHTML='<tr><th>Crop</th><th>Direction</th><th>Latest matched change ₹/q</th><th>Two-pull momentum ₹/q</th><th>Volatility ₹/q</th></tr>'+
+  ['onion','tomato','soybean'].map(c=>{const m=d.momentum[c];return m.status==='ok'?`<tr><td>${c}</td><td>${m.direction}</td><td>₹${m.latest_matched_change_rs.toLocaleString('en-IN')}</td><td>₹${m.two_pull_momentum_rs.toLocaleString('en-IN')}</td><td>₹${m.volatility_rs.toLocaleString('en-IN')}</td></tr>`:`<tr><td>${c}</td><td colspan="4">${m.note}</td></tr>`}).join('');
  document.getElementById('notes').textContent='Focus mandis reported: '+d.focus_coverage.reported.join(', ')+' ('+d.focus_coverage.reported.length+'/'+d.focus_coverage.of+'). Missing: '+d.focus_coverage.missing.join(', ')+'. '+(msp&&msp.rows?'MSP source: '+msp.source+', '+msp.season+'. '+msp.caveat+' ':'')+'Momentum/volatility: '+d.momentum_volatility+'.';
 });
 </script></body></html>

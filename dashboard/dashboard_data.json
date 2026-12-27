@@ -1913,5 +1913,25 @@
       "reliability_pct": 0.0
     }
   ],
+  "momentum": {
+    "onion": {
+      "status": "insufficient_history",
+      "pull_days": 4,
+      "needed": 5,
+      "note": "No momentum claimed from 4 pull day(s); needs 5+."
+    },
+    "tomato": {
+      "status": "insufficient_history",
+      "pull_days": 4,
+      "needed": 5,
+      "note": "No momentum claimed from 4 pull day(s); needs 5+."
+    },
+    "soybean": {
+      "status": "insufficient_history",
+      "pull_days": 4,
+      "needed": 5,
+      "note": "No momentum claimed from 4 pull day(s); needs 5+."
+    }
+  },
   "momentum_volatility": "needs more pulls \u2014 only 4 pull day(s) so far; no trend claimed"
 }

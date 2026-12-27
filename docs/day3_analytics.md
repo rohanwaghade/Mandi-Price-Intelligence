@@ -59,4 +59,9 @@ Hero-clean only (Onion Green / unit-suspect excluded). Headline figures are late
 | Pimpalgaon | 2/4 (50%) | 2 | 0 | 0 |
 | Solapur | 2/4 (50%) | 0 | 0 | 2 |
 | Ahilyanagar | 0/4 (0%) | 0 | 0 | 0 |
+
+## Momentum (matched-market, guarded at 5+ pull days)
+- Onion: No momentum claimed from 4 pull day(s); needs 5+.
+- Tomato: No momentum claimed from 4 pull day(s); needs 5+.
+- Soybean: No momentum claimed from 4 pull day(s); needs 5+.
 - Momentum/volatility: needs more pulls — only 4 pull day(s) so far; no trend claimed.

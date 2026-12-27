@@ -11,6 +11,7 @@ import sqlite3, json, statistics, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from benchmarks import premium_over_msp
 from history import price_history, reporting_reliability
+from momentum import momentum as momentum_for
 
 root = pathlib.Path(__file__).resolve().parent.parent
 con = sqlite3.connect(root / 'data/mandi.db')
@@ -176,6 +177,8 @@ data = {
     } if previous_date else None,
     'price_history': price_history(rows_by_date),
     'reporting_reliability': reporting_reliability(rows_by_date),
+    'momentum': {c.lower(): momentum_for(rows_by_date, c)
+                 for c in ('Onion', 'Tomato', 'Soybean')},
     'momentum_volatility': (
         'needs more pulls — only %d pull day(s) so far; no trend claimed' % len(dates)
         if len(dates) < 5 else
@@ -276,6 +279,17 @@ for r in data['reporting_reliability']:
     lines.append(f"| {r['focus_mandi']} | {r['days_reported']}/{r['pull_days']} "
                  f"({r['reliability_pct']:.0f}%) | {r['onion_days']} | "
                  f"{r['tomato_days']} | {r['soybean_days']} |")
+lines += ["", "## Momentum (matched-market, guarded at 5+ pull days)"]
+for c in ('onion', 'tomato', 'soybean'):
+    m = data['momentum'][c]
+    if m['status'] == 'ok':
+        lines.append(
+            f"- {c.capitalize()}: {m['direction']}, latest matched change "
+            f"{money(m['latest_matched_change_rs'])}/quintal, two-pull "
+            f"momentum {money(m['two_pull_momentum_rs'])}, volatility "
+            f"{money(m['volatility_rs'])}. {m['note']}")
+    else:
+        lines.append(f"- {c.capitalize()}: {m['note']}")
 lines.append(f"- Momentum/volatility: {data['momentum_volatility']}.")
 md = "\n".join(lines) + "\n"
 (root / 'docs/day3_analytics.md').write_text(md)
