@@ -1933,5 +1933,67 @@
       "note": "No momentum claimed from 4 pull day(s); needs 5+."
     }
   },
+  "forecast_baselines": {
+    "onion": {
+      "status": "ok",
+      "points": 4,
+      "methods": {
+        "naive": {
+          "next_pull_baseline_rs": 1675.0,
+          "backtest_mae_rs": 191.67
+        },
+        "moving_average_3": {
+          "next_pull_baseline_rs": 1708.33,
+          "backtest_mae_rs": 319.44
+        },
+        "linear_trend": {
+          "next_pull_baseline_rs": 1400.0,
+          "backtest_mae_rs": 330.56
+        }
+      },
+      "best_backtest_method": "naive",
+      "note": "Baselines on hero-clean medians across pull days; few points, coverage varies \u2014 reference only, not a price prediction."
+    },
+    "tomato": {
+      "status": "ok",
+      "points": 4,
+      "methods": {
+        "naive": {
+          "next_pull_baseline_rs": 1250.0,
+          "backtest_mae_rs": 116.67
+        },
+        "moving_average_3": {
+          "next_pull_baseline_rs": 1200.0,
+          "backtest_mae_rs": 80.56
+        },
+        "linear_trend": {
+          "next_pull_baseline_rs": 1200.0,
+          "backtest_mae_rs": 138.89
+        }
+      },
+      "best_backtest_method": "moving_average_3",
+      "note": "Baselines on hero-clean medians across pull days; few points, coverage varies \u2014 reference only, not a price prediction."
+    },
+    "soybean": {
+      "status": "ok",
+      "points": 3,
+      "methods": {
+        "naive": {
+          "next_pull_baseline_rs": 7250.5,
+          "backtest_mae_rs": 50.25
+        },
+        "moving_average_3": {
+          "next_pull_baseline_rs": 7233.5,
+          "backtest_mae_rs": 37.75
+        },
+        "linear_trend": {
+          "next_pull_baseline_rs": 7234.0,
+          "backtest_mae_rs": 75.25
+        }
+      },
+      "best_backtest_method": "moving_average_3",
+      "note": "Baselines on hero-clean medians across pull days; few points, coverage varies \u2014 reference only, not a price prediction."
+    }
+  },
   "momentum_volatility": "needs more pulls \u2014 only 4 pull day(s) so far; no trend claimed"
 }

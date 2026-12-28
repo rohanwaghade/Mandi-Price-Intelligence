@@ -12,6 +12,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from benchmarks import premium_over_msp
 from history import price_history, reporting_reliability
 from momentum import momentum as momentum_for
+from forecast import forecast_baselines
 
 root = pathlib.Path(__file__).resolve().parent.parent
 con = sqlite3.connect(root / 'data/mandi.db')
@@ -179,6 +180,10 @@ data = {
     'reporting_reliability': reporting_reliability(rows_by_date),
     'momentum': {c.lower(): momentum_for(rows_by_date, c)
                  for c in ('Onion', 'Tomato', 'Soybean')},
+    'forecast_baselines': {
+        c: forecast_baselines(
+            [pt['median_modal'] for pt in price_history(rows_by_date)[c]])
+        for c in ('onion', 'tomato', 'soybean')},
     'momentum_volatility': (
         'needs more pulls — only %d pull day(s) so far; no trend claimed' % len(dates)
         if len(dates) < 5 else
@@ -290,6 +295,18 @@ for c in ('onion', 'tomato', 'soybean'):
             f"{money(m['volatility_rs'])}. {m['note']}")
     else:
         lines.append(f"- {c.capitalize()}: {m['note']}")
+lines += ["", "## Forecast baselines (next pull, reference only)"]
+for c in ('onion', 'tomato', 'soybean'):
+    f = data['forecast_baselines'][c]
+    if f['status'] == 'ok':
+        parts = ', '.join(
+            f"{name} {money(m['next_pull_baseline_rs'])} "
+            f"(backtest MAE {money(m['backtest_mae_rs'])})"
+            for name, m in f['methods'].items())
+        lines.append(f"- {c.capitalize()} ({f['points']} points): {parts}. "
+                     f"Best backtest: {f['best_backtest_method']}. {f['note']}")
+    else:
+        lines.append(f"- {c.capitalize()}: {f['note']}")
 lines.append(f"- Momentum/volatility: {data['momentum_volatility']}.")
 md = "\n".join(lines) + "\n"
 (root / 'docs/day3_analytics.md').write_text(md)

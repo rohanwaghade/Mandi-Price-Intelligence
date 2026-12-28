@@ -20,6 +20,7 @@ from pathlib import Path
 import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "etl"))
+from momentum import sell_hold_move
 from net_realisation import break_even_modal, compare_markets, net_price
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -151,7 +152,13 @@ def main() -> None:
     )
 
     st.subheader("Sell, Hold, or Move?")
-    st.info(indicative_signal(gap_pct, data["pull_days"]))
+    signal = sell_hold_move(
+        gap_pct,
+        data.get("momentum", {}).get(crop_name.lower(), {}),
+        net_gain_rs_per_quintal=verdict["gain_rs_per_quintal"],
+    )
+    st.info(f"{signal['signal']}: {signal['reason']} "
+            "(Indicative decision support, not advice.)")
 
     coverage = data["focus_coverage"]
     st.caption(

@@ -64,4 +64,9 @@ Hero-clean only (Onion Green / unit-suspect excluded). Headline figures are late
 - Onion: No momentum claimed from 4 pull day(s); needs 5+.
 - Tomato: No momentum claimed from 4 pull day(s); needs 5+.
 - Soybean: No momentum claimed from 4 pull day(s); needs 5+.
+
+## Forecast baselines (next pull, reference only)
+- Onion (4 points): naive Rs 1,675 (backtest MAE Rs 192), moving_average_3 Rs 1,708 (backtest MAE Rs 319), linear_trend Rs 1,400 (backtest MAE Rs 331). Best backtest: naive. Baselines on hero-clean medians across pull days; few points, coverage varies — reference only, not a price prediction.
+- Tomato (4 points): naive Rs 1,250 (backtest MAE Rs 117), moving_average_3 Rs 1,200 (backtest MAE Rs 81), linear_trend Rs 1,200 (backtest MAE Rs 139). Best backtest: moving_average_3. Baselines on hero-clean medians across pull days; few points, coverage varies — reference only, not a price prediction.
+- Soybean (3 points): naive Rs 7,250 (backtest MAE Rs 50), moving_average_3 Rs 7,234 (backtest MAE Rs 38), linear_trend Rs 7,234 (backtest MAE Rs 75). Best backtest: moving_average_3. Baselines on hero-clean medians across pull days; few points, coverage varies — reference only, not a price prediction.
 - Momentum/volatility: needs more pulls — only 4 pull day(s) so far; no trend claimed.
