@@ -1,42 +1,44 @@
-# Analytics v3 — 2026-12-26
+# Analytics v3 — 2026-12-28
 
 Hero-clean only (Onion Green / unit-suspect excluded). Headline figures are latest pull date only; coverage stated beside every figure.
 
-- Onion median modal: Rs 1,675/quintal across 16 markets. Best APMC Vaduj Rs 3,000; worst APMC Dhule Rs 900; spread Rs 2,100.
-- Pune internal onion spread: Rs 0 (Pune(Pimpri) Rs 1,550).
-- Tomato median modal: Rs 1,250/quintal across 21 markets. Best Pune(Manjri) Rs 2,000; worst APMC Kalmeshwar Rs 650; spread Rs 1,350.
-- Soybean: 60 hero-clean row(s) across 60 markets on 2026-12-26, median modal Rs 7,250/quintal.
-- Focus mandi coverage: 5/8 reported (Kopargaon, Lasalgaon, Mumbai, Nashik, Pune); missing Pimpalgaon, Ahilyanagar, Solapur.
-- Soybean vs MSP: median Rs 7,250/quintal is Rs 1,542 (+27.0%) vs MSP Rs 5,708/quintal (Soybean (Yellow), Kharif Marketing Season 2026-27, CCEA/PIB release, 13 May 2026); 60/60 rows (100.0%) above MSP. Modal price is not net realisation after moisture, transport and commission.
-  - Kopargaon soybean median Rs 7,241/quintal (1 market(s)), +26.9% vs MSP.
+- Onion median modal: Rs 1,825/quintal across 22 markets. Best APMC Karad Rs 4,000; worst APMC Chattrapati Sambhajinagar Rs 1,150; spread Rs 2,850.
+- Pune internal onion spread: Rs 500 (Pune(Manjri) Rs 2,000, Pune(Pimpri) Rs 2,000, Pune(Moshi) Rs 1,500).
+- Tomato median modal: Rs 1,200/quintal across 19 markets. Best Pune(Manjri) Rs 2,000; worst Chandrapur(Ganjwad) Rs 600; spread Rs 1,400.
+- Soybean: 78 hero-clean row(s) across 77 markets on 2026-12-28, median modal Rs 7,312/quintal.
+- Focus mandi coverage: 6/8 reported (Lasalgaon, Mumbai, Nashik, Pimpalgaon, Pune, Solapur); missing Ahilyanagar, Kopargaon.
+- Soybean vs MSP: median Rs 7,312/quintal is Rs 1,604 (+28.1%) vs MSP Rs 5,708/quintal (Soybean (Yellow), Kharif Marketing Season 2026-27, CCEA/PIB release, 13 May 2026); 77/78 rows (98.7%) above MSP. Modal price is not net realisation after moisture, transport and commission.
+  - Lasalgaon soybean median Rs 7,500/quintal (3 market(s)), +31.4% vs MSP.
+  - Solapur soybean median Rs 7,350/quintal (1 market(s)), +28.8% vs MSP.
 
 ## Focus mandi table (latest pull, hero-clean median modal Rs/quintal)
 
 | Focus mandi | Onion | Tomato | Soybean |
 |---|---:|---:|---:|
-| Lasalgaon | 1,650 (1 mkt) | — | — |
-| Pimpalgaon | — | — | — |
-| Nashik | 1,650 (1 mkt) | — | — |
+| Lasalgaon | 1,838 (2 mkt) | — | 7,500 (3 mkt) |
+| Pimpalgaon | 1,750 (1 mkt) | — | — |
+| Nashik | 2,100 (1 mkt) | — | — |
 | Ahilyanagar | — | — | — |
-| Kopargaon | 1,305 (1 mkt) | — | 7,241 (1 mkt) |
-| Pune | 1,550 (1 mkt) | 1,650 (3 mkt) | — |
-| Mumbai | 1,750 (1 mkt) | — | — |
-| Solapur | — | — | — |
+| Kopargaon | — | — | — |
+| Pune | 2,000 (3 mkt) | 1,400 (3 mkt) | — |
+| Mumbai | 1,650 (1 mkt) | 1,800 (1 mkt) | — |
+| Solapur | — | — | 7,350 (1 mkt) |
 
 ## Variety comparison (latest pull, hero-clean; varieties never merged)
-- Onion / Local: median Rs 2,350/quintal across 3 markets (3 rows), range Rs 1,550-Rs 3,000.
+- Onion / Halva: median Rs 4,000/quintal across 1 markets (1 rows), range Rs 4,000-Rs 4,000.
 - Onion / White: median Rs 2,250/quintal across 1 markets (1 rows), range Rs 2,250-Rs 2,250.
-- Onion / Other: median Rs 1,700/quintal across 3 markets (3 rows), range Rs 1,400-Rs 1,750.
-- Onion / Pole: median Rs 1,650/quintal across 1 markets (1 rows), range Rs 1,650-Rs 1,650.
-- Onion / Red: median Rs 1,650/quintal across 9 markets (9 rows), range Rs 900-Rs 2,750.
-- Onion / Unhali: median Rs 1,010/quintal across 1 markets (1 rows), range Rs 1,010-Rs 1,010.
-- Soybean / Yellow: median Rs 7,265/quintal across 36 markets (36 rows), range Rs 6,100-Rs 7,500.
-- Soybean / Other: median Rs 7,250/quintal across 24 markets (24 rows), range Rs 6,855-Rs 7,400.
+- Onion / Pole: median Rs 2,100/quintal across 1 markets (1 rows), range Rs 2,100-Rs 2,100.
+- Onion / Local: median Rs 2,000/quintal across 4 markets (4 rows), range Rs 1,500-Rs 2,500.
+- Onion / Red: median Rs 1,812/quintal across 10 markets (10 rows), range Rs 1,312-Rs 2,750.
+- Onion / Other: median Rs 1,650/quintal across 5 markets (5 rows), range Rs 1,150-Rs 2,500.
+- Onion / Fursungi: median Rs 1,400/quintal across 1 markets (1 rows), range Rs 1,400-Rs 1,400.
+- Soybean / Yellow: median Rs 7,325/quintal across 52 markets (53 rows), range Rs 5,600-Rs 7,600.
+- Soybean / Other: median Rs 7,284/quintal across 25 markets (25 rows), range Rs 6,850-Rs 8,100.
 
-## Vs previous pull (2026-12-24)
-- Onion median Rs 1,650 (24 markets) -> Rs 1,675 (16 markets), change Rs 25 (+1.5%). Like-for-like on 14 matched market(s): median change Rs 0.
-- Tomato median Rs 1,100 (25 markets) -> Rs 1,250 (21 markets), change Rs 150 (+13.6%). Like-for-like on 17 matched market(s): median change Rs 0.
-- Soybean median Rs 7,200 (83 markets) -> Rs 7,250 (60 markets), change Rs 50 (+0.7%). Like-for-like on 42 matched market(s): median change Rs 50.
+## Vs previous pull (2026-12-26)
+- Onion median Rs 1,675 (16 markets) -> Rs 1,825 (22 markets), change Rs 150 (+9.0%). Like-for-like on 11 matched market(s): median change Rs 0.
+- Tomato median Rs 1,250 (21 markets) -> Rs 1,200 (19 markets), change Rs -50 (-4.0%). Like-for-like on 15 matched market(s): median change Rs 0.
+- Soybean median Rs 7,250 (60 markets) -> Rs 7,312 (77 markets), change Rs 62 (+0.8%). Like-for-like on 35 matched market(s): median change Rs 0.
 
 ## Price history (hero-clean median modal Rs/quintal; descriptive only, no trend claimed)
 
@@ -46,27 +48,28 @@ Hero-clean only (Onion Green / unit-suspect excluded). Headline figures are late
 | 2026-12-22 | 1,800 (25 mkt) | 1,250 (24 mkt) | 7,250 (84 mkt) |
 | 2026-12-24 | 1,650 (24 mkt) | 1,100 (25 mkt) | 7,200 (83 mkt) |
 | 2026-12-26 | 1,675 (16 mkt) | 1,250 (21 mkt) | 7,250 (60 mkt) |
+| 2026-12-28 | 1,825 (22 mkt) | 1,200 (19 mkt) | 7,312 (77 mkt) |
 
 ## Focus-mandi reporting reliability
 
 | Focus mandi | Days reported | Onion | Tomato | Soybean |
 |---|---:|---:|---:|---:|
-| Pune | 4/4 (100%) | 4 | 4 | 0 |
-| Kopargaon | 3/4 (75%) | 2 | 0 | 3 |
-| Lasalgaon | 3/4 (75%) | 3 | 0 | 2 |
-| Mumbai | 3/4 (75%) | 3 | 2 | 0 |
-| Nashik | 3/4 (75%) | 3 | 0 | 0 |
-| Pimpalgaon | 2/4 (50%) | 2 | 0 | 0 |
-| Solapur | 2/4 (50%) | 0 | 0 | 2 |
-| Ahilyanagar | 0/4 (0%) | 0 | 0 | 0 |
+| Pune | 5/5 (100%) | 5 | 5 | 0 |
+| Lasalgaon | 4/5 (80%) | 4 | 0 | 3 |
+| Mumbai | 4/5 (80%) | 4 | 3 | 0 |
+| Nashik | 4/5 (80%) | 4 | 0 | 0 |
+| Kopargaon | 3/5 (60%) | 2 | 0 | 3 |
+| Pimpalgaon | 3/5 (60%) | 3 | 0 | 0 |
+| Solapur | 3/5 (60%) | 0 | 0 | 3 |
+| Ahilyanagar | 0/5 (0%) | 0 | 0 | 0 |
 
 ## Momentum (matched-market, guarded at 5+ pull days)
-- Onion: No momentum claimed from 4 pull day(s); needs 5+.
-- Tomato: No momentum claimed from 4 pull day(s); needs 5+.
-- Soybean: No momentum claimed from 4 pull day(s); needs 5+.
+- Onion: flat, latest matched change Rs 0/quintal, two-pull momentum Rs 0, volatility Rs 127. Matched-market median changes between consecutive pulls; indicative only.
+- Tomato: flat, latest matched change Rs 0/quintal, two-pull momentum Rs 0, volatility Rs 11. Matched-market median changes between consecutive pulls; indicative only.
+- Soybean: flat, latest matched change Rs 0/quintal, two-pull momentum Rs 50, volatility Rs 25. Matched-market median changes between consecutive pulls; indicative only.
 
 ## Forecast baselines (next pull, reference only)
-- Onion (4 points): naive Rs 1,675 (backtest MAE Rs 192), moving_average_3 Rs 1,708 (backtest MAE Rs 319), linear_trend Rs 1,400 (backtest MAE Rs 331). Best backtest: naive. Baselines on hero-clean medians across pull days; few points, coverage varies — reference only, not a price prediction.
-- Tomato (4 points): naive Rs 1,250 (backtest MAE Rs 117), moving_average_3 Rs 1,200 (backtest MAE Rs 81), linear_trend Rs 1,200 (backtest MAE Rs 139). Best backtest: moving_average_3. Baselines on hero-clean medians across pull days; few points, coverage varies — reference only, not a price prediction.
-- Soybean (3 points): naive Rs 7,250 (backtest MAE Rs 50), moving_average_3 Rs 7,234 (backtest MAE Rs 38), linear_trend Rs 7,234 (backtest MAE Rs 75). Best backtest: moving_average_3. Baselines on hero-clean medians across pull days; few points, coverage varies — reference only, not a price prediction.
-- Momentum/volatility: needs more pulls — only 4 pull day(s) so far; no trend claimed.
+- Onion (5 points): naive Rs 1,825 (backtest MAE Rs 181), moving_average_3 Rs 1,717 (backtest MAE Rs 269), linear_trend Rs 1,568 (backtest MAE Rs 354). Best backtest: naive. Baselines on hero-clean medians across pull days; few points, coverage varies — reference only, not a price prediction.
+- Tomato (5 points): naive Rs 1,200 (backtest MAE Rs 100), moving_average_3 Rs 1,183 (backtest MAE Rs 60), linear_trend Rs 1,200 (backtest MAE Rs 104). Best backtest: moving_average_3. Baselines on hero-clean medians across pull days; few points, coverage varies — reference only, not a price prediction.
+- Soybean (4 points): naive Rs 7,312 (backtest MAE Rs 54), moving_average_3 Rs 7,254 (backtest MAE Rs 51), linear_trend Rs 7,312 (backtest MAE Rs 76). Best backtest: moving_average_3. Baselines on hero-clean medians across pull days; few points, coverage varies — reference only, not a price prediction.
+- Momentum/volatility: 5 pull days accumulated; momentum/volatility can now be assessed.

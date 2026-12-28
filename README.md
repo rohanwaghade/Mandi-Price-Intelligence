@@ -4,7 +4,7 @@ An end-to-end data analytics system that helps a Maharashtra farmer decide wheth
 
 > **Live dashboard:** https://rohanwaghade.github.io/Mandi-Price-Intelligence/ (auto-updates after every pull)
 >
-> Status: Pull #4 landed 26 Dec 2026 (evening); MSP benchmark, focus-mandi table, variety comparison, price history and reporting reliability refreshed on it. Findings below are only from data actually pulled and validated.
+> Status: Pull #5 landed 28 Dec 2026 (evening); MSP benchmark, focus-mandi table, variety comparison, price history, reporting reliability and momentum/volatility (now at 5 pull days) refreshed on it. Findings below are only from data actually pulled and validated.
 
 ## Why this project
 
@@ -108,6 +108,16 @@ PostgreSQL star schema (sql/)  fact_prices · dim_market · dim_commodity · dim
 - **Soybean vs MSP:** the 26 Dec median ₹7,250/quintal sits **₹1,542 (+27.0%) above MSP** of ₹5,708/quintal (Soybean Yellow, Kharif Marketing Season 2026–27, CCEA/PIB, 13 May 2026), with 60/60 rows (100.0%) above the floor; Kopargaon, the only focus mandi with hero-clean soybean in this pull, was +26.9% (1 market). Modal price is not net realisation after moisture, transport and commission.
 - Data-quality flags on 26 Dec: onion 10 wide-range rows, 4 non-hero (Onion Green) rows and 1 unit-suspect row. Headline figures use hero-clean rows only.
 - Focus-mandi coverage (hero-clean, across onion/tomato/soybean): **5/8** — Kopargaon, Lasalgaon, Mumbai, Nashik and Pune reported; Pimpalgaon, Ahilyanagar and Solapur missing from hero-clean (Pimpalgaon and Solapur onion rows were present in the raw pull but wide-range flagged). Reporting reliability across 4 pull days: Pune 4/4; Kopargaon, Lasalgaon, Mumbai and Nashik 3/4; Pimpalgaon and Solapur 2/4; Ahilyanagar 0/4.
+
+**Fifth pull — 28 Dec 2026 (evening):** Onion 50 rows / 43 markets, Tomato 26 rows / 25 markets, Soybean 78 rows / 77 markets.
+
+- Hero-clean onion: **23 rows / 22 markets, median modal ₹1,825/quintal**, range ₹1,150 (APMC Chattrapati Sambhajinagar) – ₹4,000 (APMC Karad, Halva), a ₹2,850/quintal best–worst spread before transport/commission. Vs 26 Dec, the median moved ₹1,675/quintal (16 markets) → ₹1,825/quintal (22 markets), +₹150 (+9.0%); like-for-like across 11 matched markets, the median change was ₹0/quintal, so the headline rise reflects which markets reported, not a matched-market rise.
+- Hero-clean tomato: **20 rows / 19 markets, median modal ₹1,200/quintal**, vs ₹1,250/quintal (21 markets) on 26 Dec, −₹50 (−4.0%); like-for-like across 15 matched markets, the median change was ₹0/quintal.
+- Hero-clean soybean: **78 rows across 77 markets, median modal ₹7,312/quintal** (Yellow ₹7,325 across 52 markets/53 rows; Other ₹7,284 across 25 markets), vs ₹7,250/quintal (60 markets) on 26 Dec, +₹62 (+0.8%); like-for-like across 35 matched markets, the median change was ₹0/quintal. No data-quality flags on the soybean rows.
+- **Soybean vs MSP:** the 28 Dec median ₹7,312/quintal sits **₹1,604 (+28.1%) above MSP** of ₹5,708/quintal (Soybean Yellow, Kharif Marketing Season 2026–27, CCEA/PIB, 13 May 2026), with 77/78 rows (98.7%) above the floor; focus mandis Lasalgaon +31.4% (3 markets), Solapur +28.8% (1 market). Modal price is not net realisation after moisture, transport and commission.
+- **Momentum (5 pull days, indicative only):** all three crops flat on the latest matched-market change (₹0/quintal); two-pull momentum onion ₹0, tomato ₹0, soybean +₹50; volatility onion ₹127, tomato ₹11, soybean ₹25.
+- Data-quality flags on 28 Dec: onion 21 wide-range rows, 6 non-hero (Onion Green) rows, 2 duplicate-key rows and 2 unit-suspect rows; tomato 6 wide-range rows. Headline figures use hero-clean rows only.
+- Focus-mandi coverage (hero-clean, across onion/tomato/soybean): **6/8** — Lasalgaon, Mumbai, Nashik, Pimpalgaon, Pune and Solapur reported; Ahilyanagar and Kopargaon missing from hero-clean. Reporting reliability across 5 pull days: Pune 5/5; Lasalgaon, Mumbai and Nashik 4/5; Kopargaon, Pimpalgaon and Solapur 3/5; Ahilyanagar 0/5.
 
 ## Author
 
