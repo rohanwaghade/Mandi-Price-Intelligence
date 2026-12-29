@@ -2,7 +2,7 @@
 
 An end-to-end data analytics system that helps a Maharashtra farmer decide whether to **sell today, hold, or move produce to another mandi**, based on daily Agmarknet prices, price spreads, volatility, forecasts, and net realisation after transport and commission.
 
-> **Status:** Core build complete (Day 10, 29 Dec 2026). Pull #5 landed 28 Dec 2026; automated pulls continue every 2 days at 8 pm IST. Dashboard runs locally from `dashboard/index.html`; GitHub Pages entry point is committed but Pages hosting is not yet enabled, so no public live link is claimed. Power BI package is ready in `dashboard/powerbi/`; the `.pbix` will be authored in Power BI Desktop after wrap-up. Findings below are only from data actually pulled and validated.
+> **Status:** Core build complete (Day 10, 29 Dec 2026). Pull #5 landed 28 Dec 2026; automated pulls continue every 2 days at 8 pm IST. **Live dashboard: https://rohanwaghade.github.io/Mandi-Price-Intelligence/** (GitHub Pages, auto-updates after every pull push; verified live 29 Dec 2026). Power BI package is ready in `dashboard/powerbi/`; the `.pbix` will be authored in Power BI Desktop after wrap-up. Findings below are only from data actually pulled and validated.
 
 ## Why this project
 
@@ -62,7 +62,7 @@ Star schema (SQLite mirror + SQL in sql/)  fact_prices · dim_market · dim_comm
 - Day 8: momentum/volatility engine (`etl/momentum.py`) + Sell/Hold/Move signal rules, guarded below 5 pull days so no trend is claimed early; activates automatically at pull #5; 29 tests
 - Day 7: net-realisation calculator (`etl/net_realisation.py`) — transport/commission/deduction-adjusted net price, MOVE/STAY verdict and break-even modal price, wired into the Streamlit app; 24 tests
 - Day 9: forecasting baselines (`etl/forecast.py` — naive, 3-pull moving average, linear trend, each with backtest MAE and caveat) and the real Sell/Hold/Move signal wired into the Streamlit app; 35 tests
-- Day 10: wrap-up — README findings from 5 pull days, interview cheat-sheet, resume bullets; core complete. Remaining: Power BI `.pbix` in Desktop and GitHub Pages enablement (both owner steps, parked by choice)
+- Day 10: wrap-up — README findings from 5 pull days, interview cheat-sheet, resume bullets; core complete. Remaining: Power BI `.pbix` in Desktop (owner step, parked by choice); GitHub Pages enabled by owner 29 Dec 2026
 
 ## Findings after 5 pull days (20–28 Dec 2026)
 
