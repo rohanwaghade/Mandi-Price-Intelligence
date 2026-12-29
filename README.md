@@ -2,9 +2,7 @@
 
 An end-to-end data analytics system that helps a Maharashtra farmer decide whether to **sell today, hold, or move produce to another mandi**, based on daily Agmarknet prices, price spreads, volatility, forecasts, and net realisation after transport and commission.
 
-> **Live dashboard:** https://rohanwaghade.github.io/Mandi-Price-Intelligence/ (auto-updates after every pull)
->
-> Status: Pull #5 landed 28 Dec 2026 (evening); MSP benchmark, focus-mandi table, variety comparison, price history, reporting reliability and momentum/volatility (now at 5 pull days) refreshed on it. Findings below are only from data actually pulled and validated.
+> **Status:** Core build complete (Day 10, 29 Dec 2026). Pull #5 landed 28 Dec 2026; automated pulls continue every 2 days at 8 pm IST. Dashboard runs locally from `dashboard/index.html`; GitHub Pages entry point is committed but Pages hosting is not yet enabled, so no public live link is claimed. Power BI package is ready in `dashboard/powerbi/`; the `.pbix` will be authored in Power BI Desktop after wrap-up. Findings below are only from data actually pulled and validated.
 
 ## Why this project
 
@@ -23,7 +21,7 @@ Maharashtra is India's onion belt, yet prices in producing markets such as Lasal
 - **Known limitation:** this feed has no arrivals quantity, weather, or MSP. Arrivals are a v2 enrichment from MSAMB/Agmarknet reports and will be labelled as such. No arrivals analysis is claimed in v1.
 - API key is read from `.env` (`DATA_GOV_IN_API_KEY`) and is never committed.
 
-## Architecture (planned)
+## Architecture
 
 ```text
 data.gov.in Agmarknet API
@@ -32,10 +30,10 @@ data.gov.in Agmarknet API
 data/raw/  →  cleaning & data-quality checks  →  data/processed/
         │
         ▼
-PostgreSQL star schema (sql/)  fact_prices · dim_market · dim_commodity · dim_date
+Star schema (SQLite mirror + SQL in sql/)  fact_prices · dim_market · dim_commodity · dim_date
         │
         ├── SQL analytics: volatility, moving averages, mandi spreads, seasonality
-        ├── Forecasting (models/): naive baseline vs Random Forest, 7/14-day, MAPE
+        ├── Forecasting baselines (etl/forecast.py): naive / moving average / trend, backtest MAE
         └── Decision engine: sell / hold / move on net realisation
                 ├── Power BI dashboard (dashboard/)
                 └── Streamlit app (app/)
@@ -57,17 +55,22 @@ PostgreSQL star schema (sql/)  fact_prices · dim_market · dim_commodity · dim
 
 ## Roadmap (10–14 days)
 
-- Days 1–2: ingestion, cleaning, PostgreSQL star schema
+- Days 1–2: ingestion, cleaning, star schema
 - Days 3–4: SQL analytics, dashboard v1 (soybean + focus-coverage cards), Streamlit skeleton, cleaner regression tests
 - Day 5: soybean MSP benchmark, SQL analytics v2 (focus-mandi table, variety comparison), dashboard v2
 - Day 6: price-history table across pull days (descriptive only, gaps shown, no trend claimed), focus-mandi reporting-reliability score, dashboard v3, analytics v3, 18 tests
-- Day 9: forecasting baselines (`etl/forecast.py` — naive, 3-pull moving average, linear trend, each with backtest MAE and caveat) and the real Sell/Hold/Move signal wired into the Streamlit app; 35 tests
 - Day 8: momentum/volatility engine (`etl/momentum.py`) + Sell/Hold/Move signal rules, guarded below 5 pull days so no trend is claimed early; activates automatically at pull #5; 29 tests
 - Day 7: net-realisation calculator (`etl/net_realisation.py`) — transport/commission/deduction-adjusted net price, MOVE/STAY verdict and break-even modal price, wired into the Streamlit app; 24 tests
-- Days 6–7: forecasting with honest baselines (once 5+ pull days exist)
-- Days 8–9: sell/hold/move decision engine
-- Days 10–12: Power BI dashboard + Streamlit app
-- Days 13–14: README polish, screenshots, decision memo
+- Day 9: forecasting baselines (`etl/forecast.py` — naive, 3-pull moving average, linear trend, each with backtest MAE and caveat) and the real Sell/Hold/Move signal wired into the Streamlit app; 35 tests
+- Day 10: wrap-up — README findings from 5 pull days, interview cheat-sheet, resume bullets; core complete. Remaining: Power BI `.pbix` in Desktop and GitHub Pages enablement (both owner steps, parked by choice)
+
+## Findings after 5 pull days (20–28 Dec 2026)
+
+- **Headline medians move with coverage; matched markets tell the truth.** Onion headline rose ₹1,675 → ₹1,825/quintal on 28 Dec (+9.0%), yet the 11 markets present in both pulls changed ₹0 — the "rise" was which mandis reported. Every comparison in this project therefore shows matched-market change beside the headline.
+- **Soybean trades well above MSP.** 28 Dec median ₹7,312/quintal (77 markets) is +28.1% over the ₹5,708/quintal MSP (Soybean Yellow, KMS 2026–27); 77/78 rows above the floor. Modal price is not net realisation after moisture, transport and commission.
+- **Momentum is flat, volatility differs.** At 5 pull days: onion/tomato/soybean all flat on matched markets; volatility onion ₹127, tomato ₹11, soybean ₹25/quintal — onion is the risk crop, soybean the stable one.
+- **Reporting reliability is a finding, not a footnote.** Pune reported 5/5 pull days; Lasalgaon/Mumbai/Nashik 4/5; Ahilyanagar 0/5. Any "Maharashtra price" that hides coverage is misleading.
+- **Forecast baselines stay humble.** Best backtest: onion naive (MAE ₹181), tomato 3-pull moving average (MAE ₹60), soybean moving average (MAE ₹51). Reference only, not predictions.
 
 ## Key findings
 
