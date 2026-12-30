@@ -5,6 +5,8 @@ set -e
 export TZ=Asia/Kolkata
 DATE=$(date +%Y%m%d)
 echo "Pull date (IST): $DATE"
+if [ -z "$DATA_GOV_IN_API_KEY" ]; then echo "ERROR: DATA_GOV_IN_API_KEY secret is empty/missing"; exit 1; fi
+echo "API key secret present (length ${#DATA_GOV_IN_API_KEY})"
 pip install -q pandas requests python-dotenv
 python etl/fetch_agmarknet.py --state Maharashtra --commodity Onion
 python etl/fetch_agmarknet.py --state Maharashtra --commodity Tomato

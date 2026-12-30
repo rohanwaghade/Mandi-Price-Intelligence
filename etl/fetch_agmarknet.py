@@ -49,6 +49,8 @@ def fetch(api_key: str, filters: dict) -> list[dict]:
 
         response = requests.get(ENDPOINT, params=params, timeout=60,
                                 headers={"User-Agent": "Mozilla/5.0"})
+        if not response.ok:
+            print(f"API error {response.status_code}: {response.text[:300]}")
         response.raise_for_status()
         payload = response.json()
 
