@@ -27,7 +27,7 @@ from dotenv import load_dotenv
 
 RESOURCE_ID = "9ef84268-d588-465a-a308-a864a43d0070"
 ENDPOINT = f"https://api.data.gov.in/resource/{RESOURCE_ID}"
-PAGE_SIZE = 1000  # API maximum per page
+PAGE_SIZE = 10  # larger pages returned 502s from this API (verified Dec 2026)
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = REPO_ROOT / "data" / "raw"
@@ -47,7 +47,8 @@ def fetch(api_key: str, filters: dict) -> list[dict]:
         for key, value in filters.items():
             params[f"filters[{key}]"] = value
 
-        response = requests.get(ENDPOINT, params=params, timeout=60)
+        response = requests.get(ENDPOINT, params=params, timeout=60,
+                                headers={"User-Agent": "Mozilla/5.0"})
         response.raise_for_status()
         payload = response.json()
 
