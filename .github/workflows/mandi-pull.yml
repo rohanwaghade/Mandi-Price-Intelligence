@@ -1,0 +1,66 @@
+name: Mandi data pull
+
+# Fully automatic: pull Agmarknet data, clean, rebuild analytics,
+# commit processed outputs back to main. No manual approval needed.
+# Requires repo secret DATA_GOV_IN_API_KEY (Settings -> Secrets and
+# variables -> Actions). The key is never committed.
+on:
+  schedule:
+    # 14:30 UTC = 20:00 IST, every 2 days
+    - cron: "30 14 */2 * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mandi-pull
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Kolkata
+      DATA_GOV_IN_API_KEY: ${{ secrets.DATA_GOV_IN_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install pipeline dependencies
+        run: pip install pandas requests python-dotenv
+      - name: Pull onion, tomato, soybean (feed spelling: Soyabean)
+        run: |
+          set -e
+          DATE=$(date +%Y%m%d)
+          echo "Pull date (IST): $DATE"
+          python etl/fetch_agmarknet.py --state Maharashtra --commodity Onion
+          python etl/fetch_agmarknet.py --state Maharashtra --commodity Tomato
+          python etl/fetch_agmarknet.py --state Maharashtra --commodity Soyabean
+          for f in data/raw/agmarknet_maharashtra_onion_*.json; do
+            python etl/clean_agmarknet.py "$f" --stem "maharashtra_onion_${DATE}"
+          done
+          for f in data/raw/agmarknet_maharashtra_tomato_*.json; do
+            python etl/clean_agmarknet.py "$f" --stem "maharashtra_tomato_${DATE}"
+          done
+          for f in data/raw/agmarknet_maharashtra_soyabean_*.json; do
+            python etl/clean_agmarknet.py "$f" --stem "maharashtra_soybean_${DATE}"
+          done
+      - name: Rebuild star schema, analytics, Power BI CSVs
+        run: |
+          python etl/load_star_schema.py
+          python etl/run_analytics.py
+          python etl/export_powerbi_csvs.py
+          python -m unittest discover -s tests
+      - name: Commit processed outputs
+        run: |
+          git config user.name "mandi-pull-bot"
+          git config user.email "actions@github.com"
+          git add data/processed dashboard/dashboard_data.json docs/day3_analytics.md dashboard/powerbi/data
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Automated mandi pull $(date +%F): refresh processed data, analytics, dashboard, Power BI CSVs"
+            git push
+          fi
