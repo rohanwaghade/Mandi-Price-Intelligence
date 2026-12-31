@@ -118,8 +118,13 @@ def variety_comparison(rows):
 
 dates = [r['date_key'] for r in q(
     "SELECT DISTINCT date_key FROM vw_clean_prices ORDER BY date_key")]
-latest_date = dates[-1] if dates else None
-previous_date = dates[-2] if len(dates) > 1 else None
+# Guard against thin/partial pulls (e.g. a morning test run before mandis
+# report: 31 Dec 2026 had 1 tomato row, 0 onion/soybean, which blanked the
+# dashboard). Headline as_of is the latest date with real onion coverage.
+usable_dates = [d for d in dates
+                if len({r['market_name'] for r in rows_for('Onion', d)}) >= 10]
+latest_date = usable_dates[-1] if usable_dates else (dates[-1] if dates else None)
+previous_date = usable_dates[-2] if len(usable_dates) > 1 else None
 
 onion = rows_for('Onion', latest_date)
 tomato = rows_for('Tomato', latest_date)
@@ -142,7 +147,7 @@ rows_by_date = {
 data = {
     'as_of': latest_date,
     'previous_pull_date': previous_date,
-    'pull_days': len(dates),
+    'pull_days': len(usable_dates),
     'onion': summarise(onion),
     'tomato': summarise(tomato),
     'soybean': {

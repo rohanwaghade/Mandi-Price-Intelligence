@@ -4,6 +4,7 @@
 set -e
 export TZ=Asia/Kolkata
 DATE=$(date +%Y%m%d)
+export DATE
 echo "Pull date (IST): $DATE"
 if [ -z "$DATA_GOV_IN_API_KEY" ]; then echo "ERROR: DATA_GOV_IN_API_KEY secret is empty/missing"; exit 1; fi
 echo "API key secret present (length ${#DATA_GOV_IN_API_KEY})"
@@ -11,6 +12,27 @@ pip install -q pandas requests python-dotenv
 python etl/fetch_agmarknet.py --state Maharashtra --commodity Onion
 python etl/fetch_agmarknet.py --state Maharashtra --commodity Tomato
 python etl/fetch_agmarknet.py --state Maharashtra --commodity Soyabean
+
+# Thin-pull guard: a morning/partial pull (mandis not yet reporting) must not
+# overwrite the dashboard. Evening pulls return 100+ rows across crops.
+TOTAL=$(python - <<'PYEOF'
+import glob, json, os
+total = 0
+for f in glob.glob(f"data/raw/agmarknet_maharashtra_*_{os.environ.get('DATE','')}*.json"):
+    try:
+        d = json.load(open(f))
+        total += len(d.get('records', d if isinstance(d, list) else []))
+    except Exception:
+        pass
+print(total)
+PYEOF
+)
+echo "Fetched records today: $TOTAL"
+if [ "$TOTAL" -lt 20 ]; then
+  echo "Thin pull (<20 records) - skipping clean/analytics/commit to protect dashboard."
+  exit 0
+fi
+
 for f in data/raw/agmarknet_maharashtra_onion_*.json; do
   python etl/clean_agmarknet.py "$f" --stem "maharashtra_onion_${DATE}" || echo "Skipping empty onion pull"
 done
