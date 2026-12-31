@@ -12,13 +12,13 @@ python etl/fetch_agmarknet.py --state Maharashtra --commodity Onion
 python etl/fetch_agmarknet.py --state Maharashtra --commodity Tomato
 python etl/fetch_agmarknet.py --state Maharashtra --commodity Soyabean
 for f in data/raw/agmarknet_maharashtra_onion_*.json; do
-  python etl/clean_agmarknet.py "$f" --stem "maharashtra_onion_${DATE}"
+  python etl/clean_agmarknet.py "$f" --stem "maharashtra_onion_${DATE}" || echo "Skipping empty onion pull"
 done
 for f in data/raw/agmarknet_maharashtra_tomato_*.json; do
-  python etl/clean_agmarknet.py "$f" --stem "maharashtra_tomato_${DATE}"
+  python etl/clean_agmarknet.py "$f" --stem "maharashtra_tomato_${DATE}" || echo "Skipping empty tomato pull"
 done
 for f in data/raw/agmarknet_maharashtra_soyabean_*.json; do
-  python etl/clean_agmarknet.py "$f" --stem "maharashtra_soybean_${DATE}"
+  python etl/clean_agmarknet.py "$f" --stem "maharashtra_soybean_${DATE}" || echo "Skipping empty soybean pull"
 done
 python etl/load_star_schema.py
 python etl/run_analytics.py

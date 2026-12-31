@@ -89,6 +89,9 @@ def load_records(paths: list[Path]) -> pd.DataFrame:
         frames.append(frame)
     if not frames:
         raise SystemExit("No raw JSON files found. Run etl/fetch_agmarknet.py first.")
+    frames = [f for f in frames if not f.empty]
+    if not frames:
+        raise SystemExit("EMPTY_PULL: raw file(s) contained zero records.")
     return pd.concat(frames, ignore_index=True)
 
 
