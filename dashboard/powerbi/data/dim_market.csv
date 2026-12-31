@@ -16,183 +16,183 @@ market_key,market_name,district,state,focus_mandi,is_focus_mandi
 17,Pune(Manjri),Pune,Maharashtra,Pune,1
 19,Pune(Moshi),Pune,Maharashtra,Pune,1
 21,Pune(Pimpri),Pune,Maharashtra,Pune,1
-24,APMC Islampur,Sangli,Maharashtra,,0
-27,APMC Panvel,Raigad,Maharashtra,,0
-30,APMC Rahuri,Ahilyanagar,Maharashtra,,0
-33,APMC Vai,Satara,Maharashtra,,0
-59,APMC Akola,Akola,Maharashtra,,0
-60,APMC Akole,Ahilyanagar,Maharashtra,,0
-63,APMC Chandwad,Nashik,Maharashtra,,0
-65,APMC Devala,Nashik,Maharashtra,,0
-66,APMC Dhule,Dhule,Maharashtra,,0
-67,APMC Hingna,Nagpur,Maharashtra,,0
-69,APMC Jalgaon,Jalgaon,Maharashtra,,0
-70,APMC Kalvan,Nashik,Maharashtra,,0
-73,APMC Karad,Satara,Maharashtra,,0
-74,APMC Karjat,Ahilyanagar,Maharashtra,,0
-75,APMC Khed,Pune,Maharashtra,,0
-76,APMC Kolhapur,Kolhapur,Maharashtra,,0
-77,APMC Kopargaon,Ahilyanagar,Maharashtra,Kopargaon,1
-79,APMC Lasalgaon,Nashik,Maharashtra,Lasalgaon,1
-80,APMC Malkapur,Buldhana,Maharashtra,,0
-81,APMC Manmad,Nashik,Maharashtra,,0
-82,APMC Mumbai,Mumbai,Maharashtra,Mumbai,1
-83,APMC Nagpur,Nagpur,Maharashtra,,0
-85,APMC Nampur,Nashik,Maharashtra,,0
-86,APMC Nasik,Nashik,Maharashtra,Nashik,1
-87,APMC Navapur,Nandurbar,Maharashtra,,0
-88,APMC Pimpalgaon Baswant,Nashik,Maharashtra,Pimpalgaon,1
-94,APMC Sinner,Nashik,Maharashtra,,0
-95,APMC Solapur,Solapur,Maharashtra,Solapur,1
-96,Amrawati(Frui & Veg. Market),Amarawati,Maharashtra,,0
-97,Chandrapur(Ganjwad),Chandrapur,Maharashtra,,0
-98,Khed(Chakan),Pune,Maharashtra,,0
-99,Lasalgaon(Niphad),Nashik,Maharashtra,Lasalgaon,1
-100,Lasalgaon(Vinchur),Nashik,Maharashtra,Lasalgaon,1
-101,Mumbai-Onion & Potato Market,Mumbai,Maharashtra,Mumbai,1
-102,Pimpalgaon Baswant(Saykheda),Nashik,Maharashtra,Pimpalgaon,1
-109,"Sangli(Phale, Bhajipala Market)",Sangli,Maharashtra,,0
-126,APMC Ahilyanagar,Ahilyanagar,Maharashtra,Ahilyanagar,1
-131,APMC Kalmeshwar,Nagpur,Maharashtra,,0
-140,APMC Pandharpur,Solapur,Maharashtra,,0
-142,APMC Patan,Satara,Maharashtra,,0
-149,APMC Vita,Sangli,Maharashtra,,0
-346,AGRICALTUR PRODUCE MARKET COMMITEE SUB YARD ANSING,Washim,Maharashtra,,0
-348,APMC Akhadabalapur,Hingoli,Maharashtra,,0
-350,APMC Amalner,Jalgaon,Maharashtra,,0
-351,APMC Amarawati,Amarawati,Maharashtra,,0
-352,APMC Ambad (Vadigodri),Jalna,Maharashtra,,0
-353,APMC Ambejogai,Beed,Maharashtra,,0
-354,APMC Arvi,Wardha,Maharashtra,,0
-355,APMC Ashti,Wardha,Maharashtra,,0
-356,APMC Aurad Shahajani,Latur,Maharashtra,,0
-357,APMC Babhulgaon,Yavatmal,Maharashtra,,0
-358,APMC Baramati,Pune,Maharashtra,,0
-360,APMC Bhokar,Nanded,Maharashtra,,0
-361,APMC Chakur,Latur,Maharashtra,,0
-362,APMC Chandrapur,Chandrapur,Maharashtra,,0
-363,APMC Chandur Railway,Amarawati,Maharashtra,,0
-365,APMC Chikali,Buldhana,Maharashtra,,0
-366,APMC Chopda,Jalgaon,Maharashtra,,0
-367,APMC Devani,Latur,Maharashtra,,0
-368,APMC Digras,Yavatmal,Maharashtra,,0
-369,APMC Gevrai,Beed,Maharashtra,,0
-370,APMC Ghatanji,Yavatmal,Maharashtra,,0
-371,APMC Hinganghat,Wardha,Maharashtra,,0
-372,APMC Jalana,Jalna,Maharashtra,,0
-374,APMC Jalgaon(Jamod),Buldhana,Maharashtra,,0
-375,APMC Jamkhed,Ahilyanagar,Maharashtra,,0
-376,APMC Karanja,Washim,Maharashtra,,0
-377,APMC Katol,Nagpur,Maharashtra,,0
-378,APMC Khamgaon,Buldhana,Maharashtra,,0
-379,APMC Kinwat,Nanded,Maharashtra,,0
-382,APMC Latur,Latur,Maharashtra,,0
-383,APMC Majalgaon,Beed,Maharashtra,,0
-384,APMC Malegaon,Nashik,Maharashtra,,0
-386,APMC Mangrulpeer,Washim,Maharashtra,,0
-387,APMC Manora,Washim,Maharashtra,,0
-388,APMC Murtizapur,Akola,Maharashtra,,0
-389,APMC Murum,Dharashiv,Maharashtra,,0
-391,APMC Pachora,Jalgaon,Maharashtra,,0
-392,APMC Paithan,Chattrapati Sambhajinagar,Maharashtra,,0
-393,APMC Palam,Parbhani,Maharashtra,,0
-394,APMC Pandhakawada,Yavatmal,Maharashtra,,0
-395,APMC Patoda,Beed,Maharashtra,,0
-396,APMC Pulgaon,Wardha,Maharashtra,,0
-398,APMC Rajura,Chandrapur,Maharashtra,,0
-399,APMC Ralegaon,Yavatmal,Maharashtra,,0
-400,APMC Savner,Nagpur,Maharashtra,,0
-401,APMC Sengoan,Hingoli,Maharashtra,,0
-402,APMC Sillod,Chattrapati Sambhajinagar,Maharashtra,,0
-403,APMC Sindi,Wardha,Maharashtra,,0
-406,APMC Tadkalas,Parbhani,Maharashtra,,0
-407,APMC Tasgaon,Sangli,Maharashtra,,0
-408,APMC Telhara,Akola,Maharashtra,,0
-409,APMC Tuljapur,Dharashiv,Maharashtra,,0
-410,APMC Udgir,Latur,Maharashtra,,0
-411,APMC Umarga,Dharashiv,Maharashtra,,0
-412,APMC Umarkhed,Yavatmal,Maharashtra,,0
-413,APMC Vaijpur,Chattrapati Sambhajinagar,Maharashtra,,0
-414,APMC Vani,Yavatmal,Maharashtra,,0
-415,APMC Varud,Amarawati,Maharashtra,,0
-416,APMC Wardha,Wardha,Maharashtra,,0
-417,APMC Yavatmal,Yavatmal,Maharashtra,,0
-418,Agriculture Produce Market Committee Washim,Washim,Maharashtra,,0
-420,Ashti(Karanja),Wardha,Maharashtra,,0
-421,Bori,Parbhani,Maharashtra,,0
-422,Jalgaon Jamod(Aasalgaon),Buldhana,Maharashtra,,0
-423,KISAN MARKET YARD,Yavatmal,Maharashtra,,0
-426,Latur(Murud),Latur,Maharashtra,,0
-427,"Maharaja Agresen Pvt Krushi Utappan Bazar Samati, Dist Buldhana",Buldhana,Maharashtra,,0
-428,"Mahesh Krushi Utpanna Bazar, Digras, Dist Yeotmal",Yavatmal,Maharashtra,,0
-429,"Sant Namdev Krushi Bazar, Tal Sengaon Dist Hingoli",Hingoli,Maharashtra,,0
-430,"Shekari Krushi Khajgi Bazar, Arni, Dist Yavatmal",Yavatmal,Maharashtra,,0
-431,Shivsiddha Govind Producer Company Ltd Sanchalit Khajgi Krushi Utpann Bajar Samati-Abhona-Kalwan,Nashik,Maharashtra,,0
-432,Umarked(Danki),Yavatmal,Maharashtra,,0
-556,APMC Dharashiv,Dharashiv,Maharashtra,,0
-559,APMC Gangapur,Chattrapati Sambhajinagar,Maharashtra,,0
-565,APMC Junnar,Pune,Maharashtra,,0
-572,APMC Lonand,Satara,Maharashtra,,0
-582,APMC Paranda,Dharashiv,Maharashtra,,0
-587,APMC Sangamner,Ahilyanagar,Maharashtra,,0
-588,APMC Satana,Nashik,Maharashtra,,0
-593,APMC Umrane,Nashik,Maharashtra,,0
-594,APMC Vadgaonpeth,Kolhapur,Maharashtra,,0
-598,APMC Yawal,Jalgaon,Maharashtra,,0
-599,APMC Yeola,Nashik,Maharashtra,,0
-612,Rahuri(Vambori),Ahilyanagar,Maharashtra,,0
-702,APMC Ahmedpur,Latur,Maharashtra,,0
-710,APMC Barshi,Solapur,Maharashtra,,0
-719,APMC Ghansawangi,Jalna,Maharashtra,,0
-722,APMC Hingoli,Hingoli,Maharashtra,,0
-726,APMC Jintur,Parbhani,Maharashtra,,0
-733,APMC Loha,Nanded,Maharashtra,,0
-734,APMC Mahagaon,Yavatmal,Maharashtra,,0
-736,APMC Malegaon(Washim),Washim,Maharashtra,,0
-740,APMC Mehekar,Buldhana,Maharashtra,,0
-741,APMC Morshi,Amarawati,Maharashtra,,0
-745,APMC Naigaon,Nanded,Maharashtra,,0
-746,APMC Nandgaon Khandeshwar,Amarawati,Maharashtra,,0
-749,APMC Pathari,Parbhani,Maharashtra,,0
-754,APMC Shegaon,Buldhana,Maharashtra,,0
-755,APMC Shirur,Pune,Maharashtra,,0
-757,APMC Sindkhed Raja,Buldhana,Maharashtra,,0
-763,APMC Umared,Nagpur,Maharashtra,,0
-770,Buldhana(Dhad),Buldhana,Maharashtra,,0
-771,Hingoli(Kanegoan Naka),Hingoli,Maharashtra,,0
-776,"Mahavira Agricare Pvt Ltd, Lalguda, Wani, Dist Yevatmal",Yavatmal,Maharashtra,,0
-778,Naigaon(Kuntur),Nanded,Maharashtra,,0
-782,Sindi (Selu),Wardha,Maharashtra,,0
-830,APMC Akluj,Solapur,Maharashtra,,0
-846,APMC Phaltan,Satara,Maharashtra,,0
-850,APMC Ratnagiri (Nachane),Ratnagiri,Maharashtra,,0
-852,APMC Shrirampur,Ahilyanagar,Maharashtra,,0
-1015,APMC Vaduj,Satara,Maharashtra,,0
-1023,Newasa(Ghodegaon),Ahilyanagar,Maharashtra,,0
-1198,APMC Achalpur,Amarawati,Maharashtra,,0
-1205,APMC BHOKARDAN,Jalna,Maharashtra,,0
-1224,APMC Lasur Station,Chattrapati Sambhajinagar,Maharashtra,,0
-1231,APMC Ner Parasopant,Yavatmal,Maharashtra,,0
-1233,APMC Partur,Jalna,Maharashtra,,0
-1238,APMC Risod,Washim,Maharashtra,,0
-1241,APMC Shevgaon,Ahilyanagar,Maharashtra,,0
-1247,APMC Washi (Dharashiv),Dharashiv,Maharashtra,,0
-1249,Jalgaon(Masawat),Jalgaon,Maharashtra,,0
-1254,"Shree Salasar Krushi Bazar, Dist Parbhani",Parbhani,Maharashtra,,0
-1257,Varud(Rajura Bazar),Amarawati,Maharashtra,,0
-1347,APMC Palus,Sangli,Maharashtra,,0
-1561,Kurdwadi(Modnimb),Solapur,Maharashtra,,0
-1566,"Prasanna Krushi Market, Tal Parnet, Dist Ahilyanagar",Ahilyanagar,Maharashtra,Ahilyanagar,1
-1810,APMC Ausa,Latur,Maharashtra,,0
-1813,APMC Basmat,Hingoli,Maharashtra,,0
-1818,APMC Deoulgaon Raja,Buldhana,Maharashtra,,0
-1819,APMC Dhamngaon-Railway,Amarawati,Maharashtra,,0
-1820,APMC Dharmabad,Nanded,Maharashtra,,0
-1836,APMC Kille Dharur,Beed,Maharashtra,,0
-1845,APMC Mudkhed,Nanded,Maharashtra,,0
-1846,APMC Mukhed,Nanded,Maharashtra,,0
-1850,APMC Nandgaon,Nashik,Maharashtra,,0
-1851,APMC Nandura,Buldhana,Maharashtra,,0
-1872,"Krushna Krishi Bazar, Washim",Washim,Maharashtra,,0
-2263,Dindori(Vani),Nashik,Maharashtra,,0
-2272,"Shree Sairaj Krushi Market, Dist Ahilyanagar",Ahilyanagar,Maharashtra,Ahilyanagar,1
+22,APMC Akola,Akola,Maharashtra,,0
+23,APMC Akole,Ahilyanagar,Maharashtra,,0
+26,APMC Chandwad,Nashik,Maharashtra,,0
+28,APMC Devala,Nashik,Maharashtra,,0
+29,APMC Dhule,Dhule,Maharashtra,,0
+30,APMC Hingna,Nagpur,Maharashtra,,0
+32,APMC Jalgaon,Jalgaon,Maharashtra,,0
+33,APMC Kalvan,Nashik,Maharashtra,,0
+36,APMC Karad,Satara,Maharashtra,,0
+37,APMC Karjat,Ahilyanagar,Maharashtra,,0
+38,APMC Khed,Pune,Maharashtra,,0
+39,APMC Kolhapur,Kolhapur,Maharashtra,,0
+40,APMC Kopargaon,Ahilyanagar,Maharashtra,Kopargaon,1
+42,APMC Lasalgaon,Nashik,Maharashtra,Lasalgaon,1
+43,APMC Malkapur,Buldhana,Maharashtra,,0
+44,APMC Manmad,Nashik,Maharashtra,,0
+45,APMC Mumbai,Mumbai,Maharashtra,Mumbai,1
+46,APMC Nagpur,Nagpur,Maharashtra,,0
+48,APMC Nampur,Nashik,Maharashtra,,0
+49,APMC Nasik,Nashik,Maharashtra,Nashik,1
+50,APMC Navapur,Nandurbar,Maharashtra,,0
+51,APMC Pimpalgaon Baswant,Nashik,Maharashtra,Pimpalgaon,1
+57,APMC Sinner,Nashik,Maharashtra,,0
+58,APMC Solapur,Solapur,Maharashtra,Solapur,1
+59,Amrawati(Frui & Veg. Market),Amarawati,Maharashtra,,0
+60,Chandrapur(Ganjwad),Chandrapur,Maharashtra,,0
+61,Khed(Chakan),Pune,Maharashtra,,0
+62,Lasalgaon(Niphad),Nashik,Maharashtra,Lasalgaon,1
+63,Lasalgaon(Vinchur),Nashik,Maharashtra,Lasalgaon,1
+64,Mumbai-Onion & Potato Market,Mumbai,Maharashtra,Mumbai,1
+65,Pimpalgaon Baswant(Saykheda),Nashik,Maharashtra,Pimpalgaon,1
+72,"Sangli(Phale, Bhajipala Market)",Sangli,Maharashtra,,0
+78,APMC Dharashiv,Dharashiv,Maharashtra,,0
+81,APMC Gangapur,Chattrapati Sambhajinagar,Maharashtra,,0
+87,APMC Junnar,Pune,Maharashtra,,0
+94,APMC Lonand,Satara,Maharashtra,,0
+104,APMC Paranda,Dharashiv,Maharashtra,,0
+109,APMC Sangamner,Ahilyanagar,Maharashtra,,0
+110,APMC Satana,Nashik,Maharashtra,,0
+115,APMC Umrane,Nashik,Maharashtra,,0
+116,APMC Vadgaonpeth,Kolhapur,Maharashtra,,0
+118,APMC Vai,Satara,Maharashtra,,0
+119,APMC Vita,Sangli,Maharashtra,,0
+120,APMC Yawal,Jalgaon,Maharashtra,,0
+121,APMC Yeola,Nashik,Maharashtra,,0
+134,Rahuri(Vambori),Ahilyanagar,Maharashtra,,0
+155,APMC Vaduj,Satara,Maharashtra,,0
+163,Newasa(Ghodegaon),Ahilyanagar,Maharashtra,,0
+205,Kurdwadi(Modnimb),Solapur,Maharashtra,,0
+210,"Prasanna Krushi Market, Tal Parnet, Dist Ahilyanagar",Ahilyanagar,Maharashtra,Ahilyanagar,1
+218,APMC Akluj,Solapur,Maharashtra,,0
+257,Dindori(Vani),Nashik,Maharashtra,,0
+266,"Shree Sairaj Krushi Market, Dist Ahilyanagar",Ahilyanagar,Maharashtra,Ahilyanagar,1
+267,AGRICALTUR PRODUCE MARKET COMMITEE SUB YARD ANSING,Washim,Maharashtra,,0
+269,APMC Akhadabalapur,Hingoli,Maharashtra,,0
+271,APMC Amalner,Jalgaon,Maharashtra,,0
+272,APMC Amarawati,Amarawati,Maharashtra,,0
+273,APMC Ambad (Vadigodri),Jalna,Maharashtra,,0
+274,APMC Ambejogai,Beed,Maharashtra,,0
+275,APMC Arvi,Wardha,Maharashtra,,0
+276,APMC Ashti,Wardha,Maharashtra,,0
+277,APMC Aurad Shahajani,Latur,Maharashtra,,0
+278,APMC Babhulgaon,Yavatmal,Maharashtra,,0
+279,APMC Baramati,Pune,Maharashtra,,0
+281,APMC Bhokar,Nanded,Maharashtra,,0
+282,APMC Chakur,Latur,Maharashtra,,0
+283,APMC Chandrapur,Chandrapur,Maharashtra,,0
+284,APMC Chandur Railway,Amarawati,Maharashtra,,0
+286,APMC Chikali,Buldhana,Maharashtra,,0
+287,APMC Chopda,Jalgaon,Maharashtra,,0
+288,APMC Devani,Latur,Maharashtra,,0
+289,APMC Digras,Yavatmal,Maharashtra,,0
+290,APMC Gevrai,Beed,Maharashtra,,0
+291,APMC Ghatanji,Yavatmal,Maharashtra,,0
+292,APMC Hinganghat,Wardha,Maharashtra,,0
+293,APMC Jalana,Jalna,Maharashtra,,0
+295,APMC Jalgaon(Jamod),Buldhana,Maharashtra,,0
+296,APMC Jamkhed,Ahilyanagar,Maharashtra,,0
+297,APMC Karanja,Washim,Maharashtra,,0
+298,APMC Katol,Nagpur,Maharashtra,,0
+299,APMC Khamgaon,Buldhana,Maharashtra,,0
+300,APMC Kinwat,Nanded,Maharashtra,,0
+303,APMC Latur,Latur,Maharashtra,,0
+304,APMC Majalgaon,Beed,Maharashtra,,0
+305,APMC Malegaon,Nashik,Maharashtra,,0
+307,APMC Mangrulpeer,Washim,Maharashtra,,0
+308,APMC Manora,Washim,Maharashtra,,0
+309,APMC Murtizapur,Akola,Maharashtra,,0
+310,APMC Murum,Dharashiv,Maharashtra,,0
+312,APMC Pachora,Jalgaon,Maharashtra,,0
+313,APMC Paithan,Chattrapati Sambhajinagar,Maharashtra,,0
+314,APMC Palam,Parbhani,Maharashtra,,0
+315,APMC Pandhakawada,Yavatmal,Maharashtra,,0
+316,APMC Patoda,Beed,Maharashtra,,0
+317,APMC Pulgaon,Wardha,Maharashtra,,0
+319,APMC Rajura,Chandrapur,Maharashtra,,0
+320,APMC Ralegaon,Yavatmal,Maharashtra,,0
+321,APMC Savner,Nagpur,Maharashtra,,0
+322,APMC Sengoan,Hingoli,Maharashtra,,0
+323,APMC Sillod,Chattrapati Sambhajinagar,Maharashtra,,0
+324,APMC Sindi,Wardha,Maharashtra,,0
+327,APMC Tadkalas,Parbhani,Maharashtra,,0
+328,APMC Tasgaon,Sangli,Maharashtra,,0
+329,APMC Telhara,Akola,Maharashtra,,0
+330,APMC Tuljapur,Dharashiv,Maharashtra,,0
+331,APMC Udgir,Latur,Maharashtra,,0
+332,APMC Umarga,Dharashiv,Maharashtra,,0
+333,APMC Umarkhed,Yavatmal,Maharashtra,,0
+334,APMC Vaijpur,Chattrapati Sambhajinagar,Maharashtra,,0
+335,APMC Vani,Yavatmal,Maharashtra,,0
+336,APMC Varud,Amarawati,Maharashtra,,0
+337,APMC Wardha,Wardha,Maharashtra,,0
+338,APMC Yavatmal,Yavatmal,Maharashtra,,0
+339,Agriculture Produce Market Committee Washim,Washim,Maharashtra,,0
+341,Ashti(Karanja),Wardha,Maharashtra,,0
+342,Bori,Parbhani,Maharashtra,,0
+343,Jalgaon Jamod(Aasalgaon),Buldhana,Maharashtra,,0
+344,KISAN MARKET YARD,Yavatmal,Maharashtra,,0
+347,Latur(Murud),Latur,Maharashtra,,0
+348,"Maharaja Agresen Pvt Krushi Utappan Bazar Samati, Dist Buldhana",Buldhana,Maharashtra,,0
+349,"Mahesh Krushi Utpanna Bazar, Digras, Dist Yeotmal",Yavatmal,Maharashtra,,0
+350,"Sant Namdev Krushi Bazar, Tal Sengaon Dist Hingoli",Hingoli,Maharashtra,,0
+351,"Shekari Krushi Khajgi Bazar, Arni, Dist Yavatmal",Yavatmal,Maharashtra,,0
+352,Shivsiddha Govind Producer Company Ltd Sanchalit Khajgi Krushi Utpann Bajar Samati-Abhona-Kalwan,Nashik,Maharashtra,,0
+353,Umarked(Danki),Yavatmal,Maharashtra,,0
+355,APMC Ahmedpur,Latur,Maharashtra,,0
+363,APMC Barshi,Solapur,Maharashtra,,0
+372,APMC Ghansawangi,Jalna,Maharashtra,,0
+375,APMC Hingoli,Hingoli,Maharashtra,,0
+379,APMC Jintur,Parbhani,Maharashtra,,0
+386,APMC Loha,Nanded,Maharashtra,,0
+387,APMC Mahagaon,Yavatmal,Maharashtra,,0
+389,APMC Malegaon(Washim),Washim,Maharashtra,,0
+393,APMC Mehekar,Buldhana,Maharashtra,,0
+394,APMC Morshi,Amarawati,Maharashtra,,0
+398,APMC Naigaon,Nanded,Maharashtra,,0
+399,APMC Nandgaon Khandeshwar,Amarawati,Maharashtra,,0
+402,APMC Pathari,Parbhani,Maharashtra,,0
+407,APMC Shegaon,Buldhana,Maharashtra,,0
+408,APMC Shirur,Pune,Maharashtra,,0
+410,APMC Sindkhed Raja,Buldhana,Maharashtra,,0
+416,APMC Umared,Nagpur,Maharashtra,,0
+423,Buldhana(Dhad),Buldhana,Maharashtra,,0
+424,Hingoli(Kanegoan Naka),Hingoli,Maharashtra,,0
+429,"Mahavira Agricare Pvt Ltd, Lalguda, Wani, Dist Yevatmal",Yavatmal,Maharashtra,,0
+431,Naigaon(Kuntur),Nanded,Maharashtra,,0
+435,Sindi (Selu),Wardha,Maharashtra,,0
+437,APMC Achalpur,Amarawati,Maharashtra,,0
+444,APMC BHOKARDAN,Jalna,Maharashtra,,0
+463,APMC Lasur Station,Chattrapati Sambhajinagar,Maharashtra,,0
+470,APMC Ner Parasopant,Yavatmal,Maharashtra,,0
+472,APMC Partur,Jalna,Maharashtra,,0
+477,APMC Risod,Washim,Maharashtra,,0
+480,APMC Shevgaon,Ahilyanagar,Maharashtra,,0
+486,APMC Washi (Dharashiv),Dharashiv,Maharashtra,,0
+488,Jalgaon(Masawat),Jalgaon,Maharashtra,,0
+493,"Shree Salasar Krushi Bazar, Dist Parbhani",Parbhani,Maharashtra,,0
+496,Varud(Rajura Bazar),Amarawati,Maharashtra,,0
+503,APMC Ausa,Latur,Maharashtra,,0
+506,APMC Basmat,Hingoli,Maharashtra,,0
+511,APMC Deoulgaon Raja,Buldhana,Maharashtra,,0
+512,APMC Dhamngaon-Railway,Amarawati,Maharashtra,,0
+513,APMC Dharmabad,Nanded,Maharashtra,,0
+524,APMC Kalmeshwar,Nagpur,Maharashtra,,0
+529,APMC Kille Dharur,Beed,Maharashtra,,0
+538,APMC Mudkhed,Nanded,Maharashtra,,0
+539,APMC Mukhed,Nanded,Maharashtra,,0
+543,APMC Nandgaon,Nashik,Maharashtra,,0
+544,APMC Nandura,Buldhana,Maharashtra,,0
+565,"Krushna Krishi Bazar, Washim",Washim,Maharashtra,,0
+577,APMC Islampur,Sangli,Maharashtra,,0
+580,APMC Panvel,Raigad,Maharashtra,,0
+583,APMC Rahuri,Ahilyanagar,Maharashtra,,0
+591,APMC Ahilyanagar,Ahilyanagar,Maharashtra,Ahilyanagar,1
+605,APMC Pandharpur,Solapur,Maharashtra,,0
+607,APMC Patan,Satara,Maharashtra,,0
+637,APMC Phaltan,Satara,Maharashtra,,0
+641,APMC Ratnagiri (Nachane),Ratnagiri,Maharashtra,,0
+643,APMC Shrirampur,Ahilyanagar,Maharashtra,,0
+664,APMC Palus,Sangli,Maharashtra,,0
