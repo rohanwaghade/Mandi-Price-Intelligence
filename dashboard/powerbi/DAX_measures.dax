@@ -93,3 +93,27 @@ VAR LatestSoy =
     CALCULATE ( [Median Modal Price (Latest)], dim_commodity[commodity] = "Soybean" )
 RETURN
     DIVIDE ( LatestSoy - [Soybean MSP], [Soybean MSP] )
+
+Sell Hold Move Signal =
+VAR MedianPrice = [Median Modal Price (Latest)]
+VAR BestPrice = [Best Modal Price (Latest)]
+VAR GapPct = DIVIDE ( BestPrice - MedianPrice, MedianPrice )
+VAR Change = [Median Change vs Previous]
+RETURN
+    IF (
+        ISBLANK ( MedianPrice ),
+        "No data",
+        IF (
+            GapPct >= 0.15,
+            "MOVE - best market pays 15%+ over median; check net after transport",
+            IF (
+                Change < 0,
+                "SELL - median falling vs previous pull",
+                IF (
+                    Change > 0,
+                    "HOLD - median rising vs previous pull",
+                    "HOLD / SELL - median flat; sell if storage cost bites"
+                )
+            )
+        )
+    )
