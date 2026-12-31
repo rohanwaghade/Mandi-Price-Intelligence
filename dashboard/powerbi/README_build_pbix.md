@@ -1,18 +1,16 @@
 # Mandi Price Intelligence — build the .pbix in Power BI Desktop
 
-There is no .pbix yet: the dashboard built so far (Day 3) is the HTML
-skeleton in `dashboard/index.html`, fed by `dashboard_data.json`.
-Power BI was the locked design direction, not a built file.
-A .pbix can only be authored/saved by Power BI Desktop (Windows),
-so this package gives you everything to create it in ~15 minutes,
-then **File > Save As** produces the real `.pbix`.
+Built 31 Dec 2026 in Power BI Desktop: Page 1 "Sell, Hold, or Move?"
+(cards, best-paying markets bar, market table) and Page 2 "Trend & MSP"
+(median trend line, soybean MSP Rs 5,708/quintal, premium card).
+Data loads directly from GitHub raw URLs (Get Data > Web), so Refresh
+pulls the latest auto-pull CSVs. Dark tech theme: `mandi_theme.json`
+(View > Themes > Browse for themes, apply before adding visuals).
+Note: dim_date has pull-day gaps, so it cannot be marked as a date table.
 
-## 1. Load the data (star schema, 20 Dec pull)
-Get Data > Text/CSV, load all four files from `data/`:
-- `fact_prices.csv` (37 rows)
-- `dim_market.csv` (21 rows)
-- `dim_commodity.csv` (8 rows)
-- `dim_date.csv` (1 row)
+## 1. Load the data (star schema)
+Get Data > Web, load all four CSVs from GitHub raw URLs under
+`dashboard/powerbi/data/` (fact_prices, dim_market, dim_commodity, dim_date).
 
 Set types: `date_key` = Date, prices = Decimal Number,
 keys and flags = Whole Number.
@@ -21,7 +19,7 @@ keys and flags = Whole Number.
 - `fact_prices[market_key]` → `dim_market[market_key]` (many-to-one)
 - `fact_prices[commodity_key]` → `dim_commodity[commodity_key]` (many-to-one)
 - `fact_prices[date_key]` → `dim_date[date_key]` (many-to-one)
-Mark `dim_date` as the date table (Table tools > Mark as date table).
+Do not mark dim_date as a date table: pull days have gaps.
 
 ## 3. Measures
 Paste the measures from `DAX_measures.dax` (Modeling > New measure).

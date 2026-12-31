@@ -75,8 +75,21 @@ RETURN
         DISTINCTCOUNT ( dim_market[focus_mandi] ),
         fact_prices[date_key] = Latest,
         fact_prices[is_hero_clean] = 1,
-        dim_market[is_focus_mandi] = 1
+        dim_market[is_focus_mandi] = 1,
+        CROSSFILTER ( fact_prices[market_key], dim_market[market_key], BOTH )
     )
 
 Focus Coverage =
 [Focus Mandis Reporting (Latest)] & " / 8"
+
+Median Modal Price (Trend) =
+CALCULATE ( MEDIAN ( fact_prices[modal_price] ), fact_prices[is_hero_clean] = 1 )
+
+Soybean MSP =
+5708
+
+Premium over MSP % =
+VAR LatestSoy =
+    CALCULATE ( [Median Modal Price (Latest)], dim_commodity[commodity] = "Soybean" )
+RETURN
+    DIVIDE ( LatestSoy - [Soybean MSP], [Soybean MSP] )
