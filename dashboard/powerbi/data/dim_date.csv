@@ -5,4 +5,4 @@ date_key,day,month,month_name,year,week_of_year,day_of_week,is_weekend
 2026-12-26,26,12,December,2026,51,5,1
 2026-12-28,28,12,December,2026,52,0,0
 2026-12-30,30,12,December,2026,52,2,0
-2026-12-31,31,12,December,2026,52,3,0
+2027-01-01,1,1,January,2027,0,4,0
